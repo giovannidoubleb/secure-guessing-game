@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16251a"/>
+      <stop offset="1" stop-color="#070b08"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#b9f45c" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#b9f45c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0.36" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#f1ffd0"/>
+      <stop offset="0.42" stop-color="#b9f45c"/>
+      <stop offset="1" stop-color="#1f9a6e"/>
+    </radialGradient>
+    <radialGradient id="hl" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2fbf86"/>
+      <stop offset="1" stop-color="#7ef0a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <circle cx="512" cy="560" r="420" fill="url(#aura)"/>
+  <!-- scan brackets -->
+  <g fill="none" stroke="#b9f45c" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <path d="M196 340v-60a84 84 0 0 1 84-84h60"/>
+    <path d="M684 196h60a84 84 0 0 1 84 84v60"/>
+    <path d="M828 684v60a84 84 0 0 1-84 84h-60"/>
+    <path d="M340 828h-60a84 84 0 0 1-84-84v-60"/>
+  </g>
+  <!-- leaf -->
+  <path d="M520 318c10-70 70-118 150-120-8 80-62 132-150 120z" fill="url(#leaf)"/>
+  <path d="M520 318c30-40 70-70 112-88" stroke="#0f3a24" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <!-- orb (slightly squishy) -->
+  <path d="M512 330c138 0 232 92 236 220 4 132-96 222-236 222s-244-88-240-222c4-130 102-220 240-220z" fill="url(#orb)"/>
+  <ellipse cx="430" cy="430" rx="92" ry="62" transform="rotate(-34 430 430)" fill="url(#hl)"/>
+  <!-- face -->
+  <g fill="#0c180e">
+    <ellipse cx="446" cy="548" rx="26" ry="40"/>
+    <ellipse cx="578" cy="548" rx="26" ry="40"/>
+  </g>
+  <circle cx="455" cy="534" r="9" fill="#fff"/>
+  <circle cx="587" cy="534" r="9" fill="#fff"/>
+  <path d="M478 616q34 30 68 0" stroke="#0c180e" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <ellipse cx="384" cy="600" rx="26" ry="14" fill="#ff6e78" opacity="0.35"/>
+  <ellipse cx="640" cy="600" rx="26" ry="14" fill="#ff6e78" opacity="0.35"/>
+</svg>

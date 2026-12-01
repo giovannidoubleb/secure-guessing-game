@@ -1,0 +1,8 @@
+{
+  "appId": "app.ripe.foodscanner",
+  "appName": "Ripe",
+  "webDir": "public",
+  "backgroundColor": "#0a0f0b",
+  "ios": { "contentInset": "never" },
+  "android": { "backgroundColor": "#0a0f0b" }
+}

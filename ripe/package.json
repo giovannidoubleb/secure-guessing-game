@@ -1,0 +1,16 @@
+{
+  "name": "ripe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ripe – scan food, see nutrients and shelf life, get recipes to use it up. Voice mode + pokeable orb.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "icons": "node tools/render-assets.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0"
+  }
+}
