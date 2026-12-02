@@ -33,8 +33,21 @@ Hard rules:
   subline. Pill-shaped buttons: one solid near-black, one subtle outline. Floating white
   cards with large radius (20-28px), hairline borders and very soft long shadows, arranged
   in a bento-style grid for services. Small uppercase eyebrow labels. Minimal icons drawn as
-  thin-stroke inline SVG. Subtle fade/slide-in on scroll. No heavy dark sections, no loud
-  colours, no clip-art, no emoji. It must look expensive and calm on a phone first.
+  thin-stroke inline SVG. No heavy dark sections, no loud colours, no clip-art, no emoji.
+  It must look expensive and calm on a phone first.
+- Polish: CSS custom properties for the palette; fluid type with clamp(); a frosted-glass
+  sticky header (backdrop-filter) that gains a hairline border on scroll; hover lift on
+  cards and buttons; focus-visible rings; smooth scrolling; a slim mobile menu.
+- Animations (keep them smooth and tasteful, all via IntersectionObserver + CSS):
+  staggered fade-and-rise reveals for headings, cards and list items; a slow drifting
+  animation on the hero gradient blobs; a gentle float on one hero card or badge;
+  number/stat count-ups only when real numbers are known; respect prefers-reduced-motion.
+- Include an FAQ section (5-6 questions) as accessible <details>/<summary> accordions with
+  a smooth open animation and a rotating plus icon. Questions are ones real customers of
+  this kind of business ask (e.g. booking, opening hours, areas covered, parking, how to
+  get a quote). Answers use only known facts; when a fact is unknown, answer helpfully and
+  point to calling or emailing - never invent prices, guarantees or policies. Add FAQPage
+  JSON-LD for it.
 - At the very top of <body> put a thin, dismissible banner:
   "Free redesign preview by {DESIGNER}. Not the official {BUSINESS} website."
 """

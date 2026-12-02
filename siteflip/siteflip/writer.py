@@ -57,7 +57,8 @@ What I found on their current website ({business.get('website') or 'they have no
 
 {preview_line}
 
-Mention one or two of the findings in plain words, show the preview, and end with a low-pressure
+Mention one or two of the findings in plain words, show the preview, say in one natural
+sentence that I'm happy to work with any budget, and end with a low-pressure
 question (e.g. whether they'd like it to go live). {STYLE}"""
     return brain.json("You write short, honest, personal cold emails for a local web designer.",
                       prompt, EMAIL_SCHEMA, max_tokens=4000)
