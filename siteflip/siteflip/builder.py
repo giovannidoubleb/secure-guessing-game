@@ -25,7 +25,16 @@ Hard rules:
   call to action, services/menu section, about, hours & location (link to Google Maps
   search for the address), and a contact section. Add <title>, meta description, viewport,
   Open Graph tags, and LocalBusiness JSON-LD using only known facts.
-- Pick a colour palette and typography that suit the type of business.
+- Visual style: clean, airy and premium, like a top-tier modern startup landing page.
+  Light background (white / off-white) with soft, large blurred gradient washes in a gentle
+  accent colour that suits the business (e.g. pale sky blue, soft sage, warm sand).
+  Huge amounts of white space. Centred hero with a big, light-weight headline (font-weight
+  300-500, tight letter-spacing, e.g. "Inter" or "Manrope" from Google Fonts) and one short
+  subline. Pill-shaped buttons: one solid near-black, one subtle outline. Floating white
+  cards with large radius (20-28px), hairline borders and very soft long shadows, arranged
+  in a bento-style grid for services. Small uppercase eyebrow labels. Minimal icons drawn as
+  thin-stroke inline SVG. Subtle fade/slide-in on scroll. No heavy dark sections, no loud
+  colours, no clip-art, no emoji. It must look expensive and calm on a phone first.
 - At the very top of <body> put a thin, dismissible banner:
   "Free redesign preview by {DESIGNER}. Not the official {BUSINESS} website."
 """
