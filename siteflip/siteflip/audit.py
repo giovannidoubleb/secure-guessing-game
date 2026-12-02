@@ -77,7 +77,7 @@ def audit(business: dict) -> tuple[int, list[dict], dict]:
 
     final = r.url
     facts["final_url"] = final
-    html = r.text or ""
+    html = (r.text or "")[:1_500_000]  # cap huge pages so parsing stays fast
     soup = BeautifulSoup(html, "html.parser")
     for s in soup(["script", "style", "noscript"]):
         s.extract()
@@ -137,7 +137,7 @@ def audit(business: dict) -> tuple[int, list[dict], dict]:
 
 
 JUNK_EMAIL = re.compile(r"\.(png|jpe?g|gif|svg|webp)$|@(example\.(com|org|net)|domain\.com|email\.com|"
-                        r"yourdomain\.com)$|sentry|wixpress|godaddy", re.I)
+                        r"yourdomain\.com|mysite\.com|website\.com)$|^u00|^(press|marketing|people|careers|jobs|hr|privacy|gdpr|dpo|noreply|no-reply)@|sentry|wixpress|godaddy", re.I)
 
 
 def _plausible_email(e: str) -> bool:
