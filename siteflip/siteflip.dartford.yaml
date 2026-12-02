@@ -1,0 +1,49 @@
+# Ready-made config for Dartford, Kent. Copy it:  cp siteflip.dartford.yaml siteflip.yaml
+# then fill in every "FILL IN" line.
+
+me:
+  name: FILL IN your name
+  business: FILL IN your studio name
+  website: https://FILL-IN.co.uk
+  email: FILL IN you@your-sending-domain.co.uk     # the mailbox from docs/mail-setup.md
+  phone: "FILL IN 07..."
+  physical_address: "FILL IN street, town, postcode"   # a real postal address (UK law: you must identify yourself)
+  booking_link: https://cal.com/FILL-IN/15min
+  language: British English
+  offer: >
+    FILL IN, e.g. I build fast, mobile-friendly websites for local businesses in Kent,
+    from £___, including hosting and Google Business setup.
+
+search:
+  location: "Dartford, Kent, UK"
+  radius_miles: 40          # covers Kent, most of London and south Essex
+  # A 40-mile circle holds tens of thousands of businesses. Picking a few types keeps
+  # each run focused. Options: restaurant cafe bar dentist doctor vet salon barber gym
+  # auto contractor plumber electrician lawyer accountant realtor hotel retail
+  categories: [restaurant, cafe, salon, barber, contractor, auto, gym]
+  max_businesses: 400       # nearest first; raise it after the first run
+
+pipeline:
+  build_top: 5
+  min_score: 40
+  preview_base_url: ""      # e.g. https://previews.your-site.co.uk once out/sites is hosted
+
+brain:
+  backend: auto
+  model: claude-opus-5-5
+  effort: medium
+
+sending:
+  require_approval: true
+  daily_limit: 10           # brand-new mailbox: start at 10, go up slowly
+  skip_free_webmail: true   # gmail/hotmail/btinternet... are usually sole traders (PECR: need consent)
+  followup_days: [3, 7]
+  smtp:                     # Google Workspace; for Zoho use smtp.zoho.eu
+    host: smtp.gmail.com
+    port: 587
+    username: ""
+  imap:                     # Google Workspace; for Zoho use imap.zoho.eu
+    host: imap.gmail.com
+    port: 993
+    username: ""
+    folder: INBOX

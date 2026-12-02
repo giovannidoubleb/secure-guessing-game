@@ -28,7 +28,7 @@ def step_discover(cfg: dict, db: DB) -> int:
     s = cfg["search"]
     if not s.get("location"):
         raise SystemExit("Set search.location in siteflip.yaml (a city, address, or 'lat,lon').")
-    log(f"Searching OpenStreetMap within {s['radius_km']} km of {s['location']}...")
+    log(f"Searching OpenStreetMap within {s['radius_km']:.0f} km of {s['location']}...")
     found = discover.find_businesses(s["location"], s["radius_km"], s.get("categories") or [], s["max_businesses"])
     new = sum(db.upsert_business(b) for b in found)
     log(f"  {len(found)} businesses found, {new} new.")
@@ -42,6 +42,9 @@ def step_audit(cfg: dict, db: DB, limit: int | None = None) -> int:
     for i, b in enumerate(todo, 1):
         score, findings, facts = audit_mod.audit(b)
         email = b.get("email") or audit_mod.best_email(facts, b.get("website"))
+        if email and cfg["sending"].get("skip_free_webmail") and audit_mod.is_free_webmail(email):
+            facts["skipped_email"] = email  # likely a sole trader: call instead
+            email = None
         if score < min_score:
             status = "skipped"
         elif not email:

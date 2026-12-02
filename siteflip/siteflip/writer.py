@@ -35,7 +35,8 @@ STYLE = """Write like a real local freelancer, not a marketer:
 
 def _me(cfg: dict) -> str:
     me = cfg["me"]
-    return (f"Sender: {me.get('name', '')}, {me.get('business', '')} "
+    return (f"Write in {me.get('language') or 'English'}. "
+            f"Sender: {me.get('name', '')}, {me.get('business', '')} "
             f"({me.get('website', '')}). What they sell: {me.get('offer', 'website design')}. "
             f"Booking link: {me.get('booking_link') or 'none; ask for a good time to call'}.")
 

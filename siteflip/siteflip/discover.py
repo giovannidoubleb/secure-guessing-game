@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import re
 import time
 
@@ -61,7 +62,7 @@ def build_query(lat: float, lon: float, radius_m: int, categories: list[str]) ->
     filters = [CATEGORY_FILTERS.get(c, f'["shop"="{c}"]') for c in categories] if categories else DEFAULT_FILTERS
     around = f"(around:{radius_m},{lat},{lon})"
     parts = "\n".join(f'  nwr{around}["name"]{f};' for f in filters)
-    return f"[out:json][timeout:90];\n(\n{parts}\n);\nout center tags;"
+    return f"[out:json][timeout:180];\n(\n{parts}\n);\nout center tags;"
 
 
 def _category(tags: dict) -> str:
@@ -83,7 +84,7 @@ def find_businesses(location: str, radius_km: float, categories: list[str], limi
     data = None
     for url in OVERPASS:
         try:
-            r = requests.post(url, data={"data": q}, headers=UA, timeout=120)
+            r = requests.post(url, data={"data": q}, headers=UA, timeout=200)
             r.raise_for_status()
             data = r.json()
             break
@@ -109,4 +110,7 @@ def find_businesses(location: str, radius_km: float, categories: list[str], limi
             "lat": c.get("lat"),
             "lon": c.get("lon"),
         })
+    # Nearest first, so a big radius still starts close to home.
+    out.sort(key=lambda b: (b["lat"] - lat) ** 2 + ((b["lon"] - lon) * math.cos(math.radians(lat))) ** 2
+             if b["lat"] is not None else 1e9)
     return out[:limit]

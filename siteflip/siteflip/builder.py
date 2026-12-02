@@ -42,7 +42,7 @@ def build_site(brain: Brain, cfg: dict, business: dict, findings: list[dict], fa
     system = SYSTEM.replace("{DESIGNER}", designer).replace("{BUSINESS}", business["name"])
     safe_facts = {k: v for k, v in facts.items() if k != "text"}
     problems = "\n".join(f"- {f['plain']}" for f in findings) or "- (no major problems found)"
-    prompt = f"""Build a new website for this business.
+    prompt = f"""Build a new website for this business. Write the copy in {me.get('language') or 'English'}.
 
 Business: {business['name']}
 Type (OpenStreetMap tag): {business.get('category') or 'unknown'}

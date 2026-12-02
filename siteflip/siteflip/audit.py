@@ -18,7 +18,8 @@ from bs4 import BeautifulSoup
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-PHONE_RE = re.compile(r"(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}")
+PHONE_RE = re.compile(r"(?:\+44\s?\(?0?\)?\s?|\b0)\d{2,4}[\s-]?\d{3,4}[\s-]?\d{3,4}"  # UK
+                      r"|(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}")  # US
 FREE_BUILDERS = ("wixsite.com", "weebly.com", "godaddysites.com", "business.site", "sites.google.com",
                  "squarespace.com", "webnode.", "jimdosite.com", "wordpress.com", "blogspot.com")
 SOCIAL_ONLY = ("facebook.com", "instagram.com", "yelp.com", "linktr.ee", "tiktok.com")
@@ -190,6 +191,15 @@ def _find_contact_email(soup: BeautifulSoup, base: str, facts: dict) -> None:
     found = {a["href"][7:].split("?")[0] for a in s.find_all("a", href=re.compile(r"^mailto:", re.I))}
     found |= {e for e in EMAIL_RE.findall(r.text or "") if _plausible_email(e)}
     facts["emails"] = sorted(found)[:5]
+
+
+FREE_WEBMAIL = ("gmail.", "googlemail.", "hotmail.", "outlook.", "live.", "yahoo.", "aol.", "icloud.",
+                "me.com", "btinternet.", "sky.com", "talktalk.", "virginmedia.", "ntlworld.", "msn.")
+
+
+def is_free_webmail(email: str) -> bool:
+    domain = email.lower().rsplit("@", 1)[-1]
+    return any(domain.startswith(f) or domain == f for f in FREE_WEBMAIL)
 
 
 def best_email(facts: dict, website: str | None) -> str | None:

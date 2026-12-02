@@ -85,6 +85,9 @@ A `preview.png` is then saved next to each site.
 
 ## Good practice
 
+**In the UK?** Start from [`siteflip.dartford.yaml`](siteflip.dartford.yaml) (miles, British English,
+skips sole-trader webmail) and follow [docs/mail-setup.md](docs/mail-setup.md) for the mailbox and PECR rules.
+
 - Use a **separate sending domain** (e.g. `yourstudio-mail.com`) and warm the mailbox up
   before sending cold email. Start with `daily_limit: 10-20`.
 - Leave `require_approval: true` until you trust the drafts. Replies to real people

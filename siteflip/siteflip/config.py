@@ -9,12 +9,13 @@ import yaml
 
 DEFAULTS = {
     "me": {},
-    "search": {"location": "", "radius_km": 3, "categories": [], "max_businesses": 300},
+    "search": {"location": "", "radius_km": 3, "radius_miles": None, "categories": [], "max_businesses": 300},
     "pipeline": {"build_top": 5, "min_score": 35, "preview_base_url": ""},
     "brain": {"backend": "auto", "model": "claude-opus-5-5", "effort": "medium"},
     "sending": {
         "require_approval": True,
         "daily_limit": 20,
+        "skip_free_webmail": True,
         "followup_days": [3, 7],
         "smtp": {"host": "", "port": 587, "username": ""},
         "imap": {"host": "", "port": 993, "username": "", "folder": "INBOX"},
@@ -50,6 +51,8 @@ def load(path: str = "siteflip.yaml") -> dict:
     base = p.parent.resolve()
     cfg["data_dir"] = str((base / cfg["data_dir"]).resolve())
     cfg["out_dir"] = str((base / cfg["out_dir"]).resolve())
+    if cfg["search"].get("radius_miles"):
+        cfg["search"]["radius_km"] = float(cfg["search"]["radius_miles"]) * 1.609
     cfg["_exists"] = p.exists()
     return cfg
 
