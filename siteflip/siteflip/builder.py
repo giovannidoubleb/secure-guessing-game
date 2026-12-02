@@ -35,6 +35,20 @@ Hard rules:
   in a bento-style grid for services. Small uppercase eyebrow labels. Minimal icons drawn as
   thin-stroke inline SVG. No heavy dark sections, no loud colours, no clip-art, no emoji.
   It must look expensive and calm on a phone first.
+- Signature hero (most important): a full-bleed hero filling the first screen in ONE soft,
+  confident colour that suits the business (e.g. sage green, dusty blue, warm terracotta,
+  soft plum), not white. Centred on it, the business name in a big flowing handwritten
+  script (Google Font such as "Yellowtail", "Pacifico" or "Dancing Script" weight 700),
+  white, set in an inline SVG <text> that DRAWS ITSELF on load: animate stroke-dasharray /
+  stroke-dashoffset on the outline over ~2.2s, then fade the white fill in. Around and in
+  front of the word, 2-3 soft puffy white clouds built from layered blurred radial
+  gradients / rounded shapes with a subtle 3D shading, drifting slowly. Small clean nav on
+  top (business name left, 3-4 lowercase links right). Under the word, one short line of
+  small text and the primary call-to-action pill.
+- Section after the hero: a soft off-white panel with large rounded corners overlapping the
+  hero slightly, a short headline on the left, and 2-3 white cards slightly rotated
+  (-6deg to 6deg) and overlapping like scattered notes, each with a thin line icon and one
+  real fact (service, hours, area); they straighten and settle as they scroll into view.
 - Polish: CSS custom properties for the palette; fluid type with clamp(); a frosted-glass
   sticky header (backdrop-filter) that gains a hairline border on scroll; hover lift on
   cards and buttons; focus-visible rings; smooth scrolling; a slim mobile menu.
