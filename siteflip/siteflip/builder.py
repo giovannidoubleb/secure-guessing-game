@@ -1,0 +1,100 @@
+"""Builds a brand-new single-file website for a business from its real facts."""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from .brain import Brain, BrainError, untrusted
+
+SYSTEM = """You are a senior web designer who builds websites for local businesses.
+You write one complete, production-quality HTML file: modern, fast, mobile-first,
+accessible, and specific to this business, not a generic template.
+
+Hard rules:
+- Output ONLY the HTML document, starting with <!doctype html>. No commentary, no markdown fences.
+- All CSS inline in a <style> tag. No JavaScript frameworks; a few lines of vanilla JS are OK.
+  You may load Google Fonts. No other external scripts.
+- Use ONLY facts given to you (name, services, phone, address, hours, photos). Never invent
+  reviews, testimonials, prices, awards, years in business, staff names or certifications.
+  When a fact is missing, write honest general copy or leave that section out.
+- Use the business's own photo URLs where they fit (hero, gallery). If there are none,
+  use tasteful CSS gradients/shapes instead of stock photo URLs.
+- Must include: sticky header with a tap-to-call button, a strong hero with one clear
+  call to action, services/menu section, about, hours & location (link to Google Maps
+  search for the address), and a contact section. Add <title>, meta description, viewport,
+  Open Graph tags, and LocalBusiness JSON-LD using only known facts.
+- Pick a colour palette and typography that suit the type of business.
+- At the very top of <body> put a thin, dismissible banner:
+  "Free redesign preview by {DESIGNER}. Not the official {BUSINESS} website."
+"""
+
+
+def slugify(name: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return s[:60] or "business"
+
+
+def build_site(brain: Brain, cfg: dict, business: dict, findings: list[dict], facts: dict) -> str:
+    me = cfg["me"]
+    designer = me.get("business") or me.get("name") or "an independent web designer"
+    system = SYSTEM.replace("{DESIGNER}", designer).replace("{BUSINESS}", business["name"])
+    safe_facts = {k: v for k, v in facts.items() if k != "text"}
+    problems = "\n".join(f"- {f['plain']}" for f in findings) or "- (no major problems found)"
+    prompt = f"""Build a new website for this business.
+
+Business: {business['name']}
+Type (OpenStreetMap tag): {business.get('category') or 'unknown'}
+Phone: {facts.get('phone') or business.get('phone') or 'unknown'}
+Address: {business.get('address') or 'unknown'}
+Current website: {business.get('website') or 'none'}
+
+Problems with their current site (the new one must fix every one):
+{problems}
+
+Structured facts scraped from their current site:
+{untrusted('their-website-facts', json.dumps(safe_facts, indent=1)[:5000])}
+
+Text from their current site (use it for services, menu items, about copy; rewrite it so it reads well):
+{untrusted('their-website-text', facts.get('text') or '(none)')}
+"""
+    html = brain.text(system, prompt, max_tokens=32000)
+    html = re.sub(r"^```(?:html)?\s*|\s*```$", "", html.strip())
+    start = html.lower().find("<!doctype")
+    if start == -1:
+        start = html.lower().find("<html")
+    if start == -1:
+        raise BrainError("Claude didn't return an HTML page.")
+    return html[start:]
+
+
+def save_site(out_dir: str, slug: str, html: str) -> Path:
+    path = Path(out_dir) / "sites" / slug / "index.html"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(html, encoding="utf-8")
+    return path
+
+
+def preview_url(cfg: dict, slug: str, local_path: Path) -> str:
+    base = (cfg["pipeline"].get("preview_base_url") or "").rstrip("/")
+    return f"{base}/{slug}/" if base else local_path.resolve().as_uri()
+
+
+def screenshot(path: Path) -> Path | None:
+    """Optional: saves a phone-sized screenshot next to the page (needs `pip install playwright`)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return None
+    shot = path.with_name("preview.png")
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            page = b.new_page(viewport={"width": 1280, "height": 900})
+            page.goto(path.resolve().as_uri(), wait_until="networkidle", timeout=30000)
+            page.screenshot(path=str(shot))
+            b.close()
+        return shot
+    except Exception:
+        return None

@@ -1,0 +1,7 @@
+.env
+siteflip.yaml
+data/
+out/
+__pycache__/
+*.egg-info/
+.venv/
