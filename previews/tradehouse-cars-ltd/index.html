@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradehouse Cars Ltd | Car Sales: Call +44 7768 957325</title>
+<meta name="description" content="Tradehouse Cars Ltd is a car dealer. Call +44 7768 957325 or email tradehousecars@outlook.com to ask about current stock and arrange a viewing.">
+<meta name="theme-color" content="#0f1b2d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tradehouse Cars Ltd | Car Sales">
+<meta property="og:description" content="Looking for your next car? Call Tradehouse Cars Ltd on +44 7768 957325 to ask about current stock and arrange a viewing.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Tradehouse Cars Ltd">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoDealer",
+  "name": "Tradehouse Cars Ltd",
+  "telephone": "+44 7768 957325",
+  "email": "tradehousecars@outlook.com"
+}
+</script>
+<style>
+  :root{
+    --navy:#0f1b2d;
+    --navy-2:#16263d;
+    --steel:#2a3b55;
+    --amber:#f2a516;
+    --amber-dark:#d48c05;
+    --ink:#1a2230;
+    --muted:#5b6678;
+    --paper:#f5f6f8;
+    --white:#ffffff;
+    --radius:14px;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:1rem;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--amber);color:var(--navy);padding:.6rem 1rem;z-index:100;font-weight:600}
+  .skip:focus{left:1rem;top:1rem}
+  :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+  /* Preview banner */
+  .preview{background:#fff7e3;color:#5a4300;font-size:.82rem;border-bottom:1px solid #f0dca6}
+  .preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.45rem 0}
+  .preview button{background:none;border:0;font-size:1.25rem;line-height:1;cursor:pointer;color:inherit;padding:.15rem .45rem;border-radius:6px}
+  .preview button:hover{background:#f6e6b8}
+  .preview[hidden]{display:none}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(15,27,45,.96);backdrop-filter:saturate(140%) blur(8px);color:var(--white);border-bottom:1px solid rgba(255,255,255,.07)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+  .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+  .brand-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--amber),#ffcb5c);display:grid;place-items:center;color:var(--navy);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.2rem}
+  .brand-name{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.35rem;text-transform:uppercase;letter-spacing:.03em}
+  .brand-name span{color:var(--amber)}
+  nav.main{display:none}
+  nav.main a{text-decoration:none;color:#c9d2e0;font-weight:500;font-size:.95rem;padding:.4rem .7rem;border-radius:8px}
+  nav.main a:hover{color:var(--white);background:rgba(255,255,255,.06)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-weight:600;text-decoration:none;border-radius:999px;padding:.8rem 1.35rem;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-amber{background:var(--amber);color:var(--navy)}
+  .btn-amber:hover{background:#ffb935;transform:translateY(-1px)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.35);color:var(--white)}
+  .btn-ghost:hover{border-color:var(--white);background:rgba(255,255,255,.06)}
+  .call-head{padding:.6rem 1rem;font-size:.95rem}
+  .call-head .num{display:none}
+  @media (min-width:560px){.call-head .num{display:inline}}
+  @media (min-width:880px){nav.main{display:flex;gap:.2rem}}
+
+  /* Hero */
+  .hero{position:relative;color:var(--white);background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(242,165,22,.22),transparent 60%),
+      linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 55%,var(--steel) 100%);
+    overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:auto -10% -2px -10%;height:46%;background:
+      repeating-linear-gradient(90deg,transparent 0 60px,rgba(255,255,255,.035) 60px 62px);
+    transform:perspective(500px) rotateX(60deg);transform-origin:bottom}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--amber) 0 48px,transparent 48px 80px);opacity:.85}
+  .hero .wrap{position:relative;padding:4.5rem 0 5.5rem;display:grid;gap:2.5rem}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+  .hero h1{font-size:clamp(2.7rem,9vw,5.2rem);font-weight:800;max-width:14ch}
+  .hero h1 em{font-style:normal;color:var(--amber)}
+  .hero p.lede{margin-top:1.2rem;font-size:1.12rem;color:#cdd6e4;max-width:52ch}
+  .hero-ctas{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-ctas .btn{padding:1rem 1.6rem;font-size:1.05rem}
+  .hero-note{margin-top:1rem;font-size:.9rem;color:#9fb0c8}
+  .hero-card{align-self:end;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.5rem;max-width:380px}
+  .hero-card h2{font-size:1.4rem;margin-bottom:.8rem;color:var(--white)}
+  .hero-card ol{list-style:none;counter-reset:s;display:grid;gap:.75rem}
+  .hero-card li{counter-increment:s;display:flex;gap:.8rem;align-items:flex-start;color:#d6deea;font-size:.95rem}
+  .hero-card li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--amber);color:var(--navy);font-weight:700;display:grid;place-items:center;font-size:.85rem}
+  @media (min-width:900px){.hero .wrap{grid-template-columns:1.4fr 1fr;align-items:center;padding:6rem 0 7rem}.hero-card{justify-self:end}}
+
+  /* Sections */
+  section{padding:4.5rem 0}
+  .section-head{max-width:640px;margin-bottom:2.5rem}
+  .section-head .eyebrow{color:var(--amber-dark)}
+  .section-head h2{font-size:clamp(2.1rem,5.5vw,3.2rem);color:var(--navy)}
+  .section-head p{margin-top:.8rem;color:var(--muted);font-size:1.05rem}
+
+  .services{display:grid;gap:1.2rem}
+  @media (min-width:700px){.services{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--white);border-radius:var(--radius);padding:1.8rem;box-shadow:0 1px 2px rgba(15,27,45,.06),0 8px 24px rgba(15,27,45,.06);border-top:4px solid var(--amber)}
+  .card .icon{width:48px;height:48px;border-radius:12px;background:#fff3d6;color:var(--amber-dark);display:grid;place-items:center;margin-bottom:1rem}
+  .card .icon svg{width:26px;height:26px}
+  .card h3{font-size:1.55rem;color:var(--navy);margin-bottom:.5rem}
+  .card p{color:var(--muted)}
+
+  /* About */
+  .about{background:var(--white)}
+  .about-grid{display:grid;gap:2.5rem;align-items:center}
+  @media (min-width:860px){.about-grid{grid-template-columns:1fr 1fr}}
+  .about-visual{aspect-ratio:4/3;border-radius:var(--radius);background:
+      linear-gradient(180deg,transparent 62%,rgba(0,0,0,.25) 62%),
+      radial-gradient(circle at 26% 74%,var(--navy) 0 9%,transparent 9.5%),
+      radial-gradient(circle at 74% 74%,var(--navy) 0 9%,transparent 9.5%),
+      linear-gradient(135deg,var(--navy-2),var(--steel));
+    position:relative;overflow:hidden}
+  .about-visual::before{content:"";position:absolute;left:12%;right:12%;top:38%;height:30%;background:linear-gradient(180deg,var(--amber),var(--amber-dark));border-radius:40px 60px 14px 14px}
+  .about-visual::after{content:"";position:absolute;left:30%;right:28%;top:24%;height:22%;background:linear-gradient(180deg,#ffcb5c,var(--amber));border-radius:40px 50px 0 0}
+  .about-text p{color:var(--muted);margin-bottom:1rem;font-size:1.05rem}
+  .about-text p strong{color:var(--ink)}
+  .ticks{list-style:none;display:grid;gap:.6rem;margin-top:1.4rem}
+  .ticks li{display:flex;gap:.65rem;align-items:flex-start;font-weight:500}
+  .ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:.1rem;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f1b2d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+
+  /* Visit */
+  .visit-grid{display:grid;gap:1.2rem}
+  @media (min-width:760px){.visit-grid{grid-template-columns:1fr 1fr}}
+  .info{background:var(--white);border-radius:var(--radius);padding:1.8rem;box-shadow:0 8px 24px rgba(15,27,45,.06)}
+  .info h3{font-size:1.5rem;color:var(--navy);margin-bottom:.6rem}
+  .info p{color:var(--muted)}
+  .info .btn{margin-top:1.2rem}
+  .btn-navy{background:var(--navy);color:var(--white)}
+  .btn-navy:hover{background:var(--steel);transform:translateY(-1px)}
+
+  /* Contact */
+  .contact{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:var(--white)}
+  .contact .section-head h2{color:var(--white)}
+  .contact .section-head p{color:#b9c5d8}
+  .contact .section-head .eyebrow{color:var(--amber)}
+  .contact-grid{display:grid;gap:1.2rem}
+  @media (min-width:700px){.contact-grid{grid-template-columns:1fr 1fr}}
+  .contact-tile{display:flex;align-items:center;gap:1.1rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.5rem;text-decoration:none;transition:background .15s ease,border-color .15s ease}
+  .contact-tile:hover{background:rgba(255,255,255,.1);border-color:var(--amber)}
+  .contact-tile .icon{flex:none;width:54px;height:54px;border-radius:50%;background:var(--amber);color:var(--navy);display:grid;place-items:center}
+  .contact-tile .icon svg{width:24px;height:24px}
+  .contact-tile small{display:block;color:#9fb0c8;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+  .contact-tile strong{display:block;font-size:1.15rem;word-break:break-word}
+
+  footer{background:#0a1320;color:#8494ab;font-size:.88rem;padding:2rem 0 6rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between}
+  footer a{color:#c9d2e0}
+
+  /* Mobile sticky call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(15,27,45,.97);border-top:1px solid rgba(255,255,255,.08)}
+  .callbar .btn{width:100%;padding:.95rem;font-size:1.05rem}
+  @media (min-width:760px){.callbar{display:none}footer{padding-bottom:2rem}}
+</style>
+</head>
+<body>
+
+<div class="preview" id="preview" role="region" aria-label="Preview notice">
+  <div class="wrap">
+    <span>Free redesign preview by an independent web designer. Not the official Tradehouse Cars Ltd website.</span>
+    <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').hidden=true">&times;</button>
+  </div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tradehouse Cars Ltd, home">
+      <span class="brand-mark" aria-hidden="true">TC</span>
+      <span class="brand-name">Tradehouse <span>Cars</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-amber call-head" href="tel:+447768957325" aria-label="Call Tradehouse Cars on +44 7768 957325">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>Call</span><span class="num">&nbsp;07768 957325</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Tradehouse Cars Ltd &middot; Car Sales</span>
+        <h1 id="hero-title">Your next car is <em>one call</em> away</h1>
+        <p class="lede">Looking for a car? Speak directly to Tradehouse Cars. Ask what's currently in stock, get straight answers to your questions, and arrange a time to come and see it for yourself.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-amber" href="tel:+447768957325">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call +44 7768 957325
+          </a>
+        </div>
+        <p class="hero-note">Prefer to write? <a href="mailto:tradehousecars@outlook.com">Email tradehousecars@outlook.com</a></p>
+      </div>
+      <aside class="hero-card" aria-labelledby="how-title">
+        <h2 id="how-title">How it works</h2>
+        <ol>
+          <li>Call or email and tell us what you're looking for.</li>
+          <li>We'll let you know what's currently available.</li>
+          <li>Arrange a viewing at a time that suits you.</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What we do</span>
+        <h2 id="services-title">Buying a car, made simple</h2>
+        <p>Stock changes regularly, so the quickest way to find out what's available is to get in touch. Here's how we can help.</p>
+      </div>
+      <div class="services">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M3 13l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4a1 1 0 0 1-1 1h-1M4 18H3a1 1 0 0 1-1-1v-4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+          </div>
+          <h3>Car sales</h3>
+          <p>Tradehouse Cars Ltd sells cars. Tell us your budget and what you need from a car, and we'll tell you honestly what we have that fits.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Viewings by arrangement</h3>
+          <p>Ring ahead and we'll arrange a time for you to see the car in person, so it's ready and waiting when you arrive.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+          </div>
+          <h3>Straight answers</h3>
+          <p>Got a question about a particular car? Call or email and talk to the people selling it. No call centres, no runaround.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-visual" role="img" aria-label="Illustration of a car"></div>
+      <div class="about-text">
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <span class="eyebrow">About us</span>
+          <h2 id="about-title">A direct, personal way to buy</h2>
+        </div>
+        <p><strong>Tradehouse Cars Ltd</strong> is a car dealer that keeps things simple: you deal directly with us, from your first question through to driving away.</p>
+        <p>We'd rather have a proper conversation about what you need than push you towards something that doesn't suit you. Pick up the phone and see for yourself.</p>
+        <ul class="ticks">
+          <li>Speak directly to the business</li>
+          <li>Viewings arranged around you</li>
+          <li>Reach us by phone or email</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2 id="visit-title">Plan your visit</h2>
+        <p>Viewings are by arrangement, so please get in touch before travelling. That way we can make sure the car you're interested in is ready for you.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="info">
+          <h3>Opening times</h3>
+          <p>Please call to check when we're available and to book a viewing time that works for you.</p>
+          <a class="btn btn-navy" href="tel:+447768957325">Call to book a viewing</a>
+        </div>
+        <div class="info">
+          <h3>Where to find us</h3>
+          <p>We'll give you the address and directions when you arrange your viewing. Just ask when you call or email.</p>
+          <a class="btn btn-navy" href="mailto:tradehousecars@outlook.com?subject=Viewing%20enquiry">Email for directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Ask about current stock, a specific car, or arrange a viewing. Calling is the quickest way to reach us.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-tile" href="tel:+447768957325">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          </span>
+          <span><small>Phone</small><strong>+44 7768 957325</strong></span>
+        </a>
+        <a class="contact-tile" href="mailto:tradehousecars@outlook.com">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </span>
+          <span><small>Email</small><strong>tradehousecars@outlook.com</strong></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Tradehouse Cars Ltd</span>
+    <span><a href="tel:+447768957325">+44 7768 957325</a> &middot; <a href="mailto:tradehousecars@outlook.com">tradehousecars@outlook.com</a></span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-amber" href="tel:+447768957325">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call Tradehouse Cars
+  </a>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

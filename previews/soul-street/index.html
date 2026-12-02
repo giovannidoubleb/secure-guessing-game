@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soul Street | Restaurant on Main Road, Sidcup</title>
+<meta name="description" content="Soul Street is a restaurant at 87 Main Road, Sidcup, DA14 6ND. Call +44 20 3340 0627 to book a table or ask about today's menu.">
+<meta name="theme-color" content="#2a1420">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Soul Street | Restaurant in Sidcup">
+<meta property="og:description" content="A neighbourhood restaurant at 87 Main Road, Sidcup. Call +44 20 3340 0627 to book.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Soul Street">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Soul Street",
+  "telephone": "+44 20 3340 0627",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "87 Main Road",
+    "addressLocality": "Sidcup",
+    "postalCode": "DA14 6ND",
+    "addressCountry": "GB"
+  }
+}
+</script>
+<style>
+:root{
+  --plum:#2a1420;
+  --plum-2:#3d1d2e;
+  --gold:#e8a83a;
+  --gold-2:#f4c56a;
+  --rust:#c4532f;
+  --cream:#fbf4e8;
+  --ink:#24171d;
+  --muted:#6b5660;
+  --radius:18px;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:1.0625rem}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4.5vw,2.75rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--plum);padding:.6rem 1rem;z-index:100;font-weight:600}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Preview banner */
+.preview{background:#111;color:#f2f2f2;font-size:.8125rem;padding:.4rem 2.75rem .4rem 1rem;text-align:center;position:relative}
+.preview button{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);background:none;border:0;color:#f2f2f2;font-size:1.25rem;line-height:1;cursor:pointer;padding:.25rem .5rem}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(42,20,32,.96);backdrop-filter:saturate(140%) blur(8px);color:var(--cream);border-bottom:1px solid rgba(232,168,58,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{font-family:Fraunces,serif;font-weight:800;font-size:1.5rem;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--gold)}
+.links{display:none;gap:1.6rem;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;font-weight:500;font-size:.95rem;opacity:.9}
+.links a:hover{color:var(--gold-2);opacity:1}
+@media (min-width:820px){.links{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:none;border-radius:999px;padding:.8rem 1.4rem;transition:transform .15s ease,background .15s ease;border:2px solid transparent}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:var(--plum)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{border-color:rgba(251,244,232,.5);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+.btn-sm{padding:.55rem 1rem;font-size:.95rem}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--plum);color:var(--cream);padding:clamp(4rem,12vw,8rem) 0 clamp(4.5rem,12vw,7.5rem)}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.hero::before{width:min(70vw,620px);aspect-ratio:1;right:-12%;top:-20%;background:radial-gradient(circle at 35% 35%,var(--gold) 0%,var(--rust) 45%,transparent 70%);opacity:.55}
+.hero::after{width:min(50vw,420px);aspect-ratio:1;left:-10%;bottom:-30%;background:radial-gradient(circle,var(--plum-2) 0%,transparent 70%);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-bottom:1rem}
+.hero h1{font-size:clamp(2.8rem,9vw,5.6rem);max-width:12ch;font-weight:800}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:clamp(1.1rem,2.4vw,1.3rem);max-width:36ch;opacity:.92;margin-bottom:2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.hero-note{margin-top:1.4rem;font-size:.95rem;opacity:.8}
+.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--gold) 0 40px,var(--rust) 40px 80px,var(--plum-2) 80px 120px)}
+
+/* Sections */
+section{padding:clamp(3.5rem,9vw,6rem) 0}
+.section-intro{max-width:60ch;color:var(--muted);margin-bottom:2.5rem}
+.grid{display:grid;gap:1.25rem}
+@media (min-width:700px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border-radius:var(--radius);padding:1.75rem;box-shadow:0 1px 0 rgba(42,20,32,.06),0 10px 30px -18px rgba(42,20,32,.35);border-top:5px solid var(--gold)}
+.card:nth-child(2){border-top-color:var(--rust)}
+.card:nth-child(3){border-top-color:var(--plum-2)}
+.card p{color:var(--muted);margin:0}
+.icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--cream);color:var(--rust);margin-bottom:1rem}
+.icon svg{width:24px;height:24px}
+
+/* About */
+.about{background:var(--plum-2);color:var(--cream)}
+.about .section-intro{color:rgba(251,244,232,.8)}
+.about-art{border-radius:var(--radius);min-height:280px;background:
+  radial-gradient(circle at 30% 30%,var(--gold) 0 18%,transparent 19%),
+  radial-gradient(circle at 70% 65%,var(--rust) 0 24%,transparent 25%),
+  radial-gradient(circle at 75% 20%,var(--gold-2) 0 8%,transparent 9%),
+  linear-gradient(135deg,#4a2438,#2a1420);display:flex;align-items:flex-end;padding:1.5rem}
+.about-art span{font-family:Fraunces,serif;font-size:clamp(2rem,6vw,3.2rem);font-weight:800;font-style:italic;color:var(--cream);line-height:1}
+.about-copy p{color:rgba(251,244,232,.88)}
+@media (min-width:700px){.about .grid-2{align-items:center;gap:3rem}}
+
+/* Visit */
+.info{background:#fff;border-radius:var(--radius);padding:1.75rem;box-shadow:0 10px 30px -18px rgba(42,20,32,.35)}
+.info dl{margin:0}
+.info dt{font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-top:1.1rem}
+.info dt:first-child{margin-top:0}
+.info dd{margin:.25rem 0 0;font-size:1.1rem}
+.info a{color:var(--plum);font-weight:600}
+.map-card{border-radius:var(--radius);background:
+  linear-gradient(0deg,rgba(42,20,32,.82),rgba(42,20,32,.55)),
+  repeating-linear-gradient(0deg,transparent 0 38px,rgba(232,168,58,.25) 38px 40px),
+  repeating-linear-gradient(90deg,transparent 0 38px,rgba(232,168,58,.25) 38px 40px),
+  var(--plum);color:var(--cream);padding:2rem;display:flex;flex-direction:column;justify-content:center;min-height:260px}
+.pin{width:48px;height:48px;color:var(--gold);margin-bottom:1rem}
+
+/* Contact */
+.contact{background:var(--gold);color:var(--plum);text-align:center}
+.contact h2{font-size:clamp(2rem,6vw,3.4rem)}
+.contact p{max-width:46ch;margin:0 auto 1.8rem;font-size:1.1rem}
+.big-phone{display:inline-block;font-family:Fraunces,serif;font-weight:800;font-size:clamp(1.8rem,6vw,3rem);color:var(--plum);text-decoration:none;border-bottom:4px solid var(--plum);margin-bottom:1.6rem}
+.btn-plum{background:var(--plum);color:var(--cream)}
+.btn-plum:hover{background:var(--plum-2)}
+
+footer{background:var(--plum);color:rgba(251,244,232,.75);padding:2rem 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+footer a{color:var(--gold-2)}
+
+/* Mobile floating call */
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:60;box-shadow:0 10px 25px -8px rgba(0,0,0,.5)}
+@media (min-width:820px){.fab{display:none}}
+</style>
+</head>
+<body>
+
+<div class="preview" id="preview" role="note">
+  Free redesign preview by an independent web designer. Not the official Soul Street website.
+  <button type="button" aria-label="Dismiss this notice" onclick="document.getElementById('preview').remove()">&times;</button>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Soul Street, back to top">Soul<span>Street</span></a>
+    <nav aria-label="Main">
+      <ul class="links">
+        <li><a href="#food">Eat with us</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="tel:+442033400627" aria-label="Call Soul Street on 020 3340 0627">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <span class="eyebrow">Restaurant &middot; Main Road, Sidcup</span>
+      <h1 id="hero-title">Good food with <em>soul</em>, right on Main Road.</h1>
+      <p class="lead">Soul Street is a neighbourhood restaurant in the heart of Sidcup. Pick up the phone, book your table and come hungry.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:+442033400627">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Book a table: 020 3340 0627
+        </a>
+      </div>
+      <p class="hero-note">87 Main Road, Sidcup, DA14 6ND</p>
+    </div>
+  </section>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <section id="food" aria-labelledby="food-title">
+    <div class="wrap">
+      <h2 id="food-title">Eat with us</h2>
+      <p class="section-intro">Whether it's a quick bite, a catch-up with friends or a proper night out, give us a ring and we'll talk you through what's cooking today.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg></div>
+          <h3>Sit down &amp; dine</h3>
+          <p>Pull up a chair and let us look after you. Booking ahead by phone is the easiest way to make sure there's a table waiting.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+          <h3>Bring the crew</h3>
+          <p>Planning something for a bigger group? Call us first so we can chat through numbers and dates with you.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+          <h3>Ask about the menu</h3>
+          <p>Want to know what's on today, or have a dietary requirement? The team will happily answer your questions over the phone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap grid grid-2">
+      <div class="about-art" aria-hidden="true"><span>Sidcup&rsquo;s<br>Soul Street</span></div>
+      <div class="about-copy">
+        <h2 id="about-title">A local spot on Main Road</h2>
+        <p>Soul Street sits at 87 Main Road in Sidcup, easy to find whether you're local or just passing through.</p>
+        <p>We think eating out should feel relaxed and welcoming: good food, a warm atmosphere and people who are glad to see you.</p>
+        <p>The quickest way to reach us is by phone. Call to book, check today's opening times or ask anything at all.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <h2 id="visit-title">Hours &amp; location</h2>
+      <p class="section-intro">Opening times can change, so please give us a quick call before you set off.</p>
+      <div class="grid grid-2">
+        <div class="info">
+          <dl>
+            <dt>Address</dt>
+            <dd>87 Main Road<br>Sidcup<br>DA14 6ND</dd>
+            <dt>Opening hours</dt>
+            <dd>Please call to check today's opening times.</dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+442033400627">020 3340 0627</a></dd>
+          </dl>
+        </div>
+        <div class="map-card">
+          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <h3>Find us on Main Road</h3>
+          <p>87 Main Road, Sidcup, DA14 6ND</p>
+          <div><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">Get directions<span class="sr-only" style="position:absolute;left:-9999px"> (opens Google Maps in a new tab)</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Hungry? Give us a ring.</h2>
+      <p>For bookings, opening times, group enquiries or questions about the menu, call Soul Street directly.</p>
+      <a class="big-phone" href="tel:+442033400627">020 3340 0627</a>
+      <div><a class="btn btn-plum" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">87 Main Road, Sidcup, DA14 6ND</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Soul Street &middot; 87 Main Road, Sidcup, DA14 6ND</span>
+    <span><a href="tel:+442033400627">020 3340 0627</a></span>
+  </div>
+</footer>
+
+<a class="btn btn-gold fab" href="tel:+442033400627" aria-label="Call Soul Street now">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+  Call to book
+</a>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
