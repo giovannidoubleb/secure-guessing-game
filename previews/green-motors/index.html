@@ -2,290 +2,421 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Green Motors | Car Sales – Get in Touch</title>
-<meta name="description" content="Green Motors: car sales. Ask about current stock, arrange a viewing or put your questions to the team by email at info@greenmotors.co.uk.">
-<link rel="canonical" href="http://www.greenmotors.co.uk/">
-<meta name="theme-color" content="#0f3d2e">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Green Motors | Car Sales</title>
+<meta name="description" content="Green Motors is a car dealer. Get in touch by email to ask about the cars we have available, arrange a viewing or find out more.">
+<meta name="theme-color" content="#f7f8f5">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Green Motors | Car Sales">
-<meta property="og:description" content="Looking for your next car? Email Green Motors to ask about current stock and arrange a viewing.">
-<meta property="og:url" content="http://www.greenmotors.co.uk/">
+<meta property="og:description" content="Looking for your next car? Get in touch with Green Motors to ask about what we have available.">
+<meta property="og:url" content="http://www.greenmotors.co.uk">
 <meta property="og:site_name" content="Green Motors">
 <meta property="og:locale" content="en_GB">
+<link rel="canonical" href="http://www.greenmotors.co.uk">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AutoDealer",
   "name": "Green Motors",
-  "url": "http://www.greenmotors.co.uk/",
-  "email": "mailto:info@greenmotors.co.uk"
+  "url": "http://www.greenmotors.co.uk",
+  "email": "info@greenmotors.co.uk"
 }
 </script>
 <style>
-:root{
-  --green:#0f3d2e;
-  --green-2:#17573f;
-  --lime:#b8e05a;
-  --cream:#f6f3ea;
-  --ink:#16201b;
-  --muted:#4d5a53;
-  --line:#dcd7c8;
-  --radius:14px;
-  --wrap:1120px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:1.0625rem}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
-h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:800}
-h2{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:600}
-p{margin:0 0 1em}
-a{color:var(--green-2)}
-img{max-width:100%;display:block}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:100}
-.skip:focus{left:10px;top:10px}
-:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+  :root{
+    --bg:#f7f8f5;
+    --surface:#ffffff;
+    --ink:#121512;
+    --ink-2:#3d443e;
+    --muted:#6b736c;
+    --line:rgba(18,21,18,.08);
+    --sage:#cfe0cf;
+    --sage-2:#e3ede0;
+    --sand:#efe8da;
+    --accent:#4f7a58;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(18,21,18,.03),0 12px 40px -12px rgba(30,50,35,.10),0 40px 80px -40px rgba(30,50,35,.12);
+    --max:1120px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;z-index:100;text-decoration:none}
+  .skip:focus{top:12px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
 
-/* Preview banner */
-.preview{background:#111;color:#f1f1f1;font-size:.82rem;line-height:1.4}
-.preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px}
-.preview button{background:none;border:0;color:inherit;font-size:1.2rem;line-height:1;cursor:pointer;padding:4px 8px;border-radius:6px}
-.preview button:hover{background:#333}
+  /* Preview banner */
+  .preview{
+    position:relative;z-index:60;background:#eef2ec;border-bottom:1px solid var(--line);
+    font-size:12.5px;color:var(--ink-2);text-align:center;padding:8px 44px;line-height:1.4;
+  }
+  .preview button{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:30px;height:30px;border:0;background:transparent;border-radius:999px;cursor:pointer;color:var(--ink-2);
+    display:grid;place-items:center;
+  }
+  .preview button:hover{background:rgba(18,21,18,.06)}
 
-/* Header */
-header.site{position:sticky;top:0;z-index:50;background:rgba(15,61,46,.97);color:#fff;backdrop-filter:saturate(1.4) blur(6px)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Archivo,sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.01em}
-.logo-mark{width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--lime) 0 70%,#2c7a58 70% 100%);position:relative;flex:none}
-.logo-mark::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--green)}
-nav.main{display:none}
-nav.main a{color:#d9e6df;text-decoration:none;font-weight:500;margin:0 12px;font-size:.97rem}
-nav.main a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 22px;min-height:46px;transition:transform .15s ease,background .15s ease;border:2px solid transparent}
-.btn:hover{transform:translateY(-1px)}
-.btn-lime{background:var(--lime);color:var(--green)}
-.btn-lime:hover{background:#c8ec72}
-.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.08)}
-.btn-dark{background:var(--green);color:#fff}
-.btn-dark:hover{background:var(--green-2)}
-.btn svg{width:18px;height:18px;flex:none}
-header .btn{padding:9px 16px;min-height:42px;font-size:.95rem}
-@media (min-width:860px){nav.main{display:block}}
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,248,245,.78);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s ease;
+  }
+  header.site.scrolled{border-bottom-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:17px}
+  .brand-mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,#dbe9d8,#a9c7ab);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(18,21,18,.06)}
+  .links{display:none;gap:28px;font-size:14px;color:var(--ink-2)}
+  .links a{text-decoration:none}
+  .links a:hover{color:var(--ink)}
+  @media (min-width:860px){.links{display:flex}}
 
-/* Hero */
-.hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;right:-180px;top:-140px;width:620px;height:620px;border-radius:50%;border:70px solid rgba(184,224,90,.13)}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.06) 46px 92px);clip-path:polygon(0 70%,100% 30%,100% 100%,0 100%)}
-.hero .wrap{position:relative;z-index:1;padding-top:clamp(64px,12vw,128px);padding-bottom:clamp(90px,14vw,150px)}
-.eyebrow{display:inline-block;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--lime);margin-bottom:18px}
-.hero h1 span{color:var(--lime)}
-.hero p.lead{font-size:clamp(1.08rem,2.4vw,1.3rem);color:#d9e6df;max-width:36em;margin-bottom:30px}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:46px;padding:0 22px;border-radius:999px;font:inherit;font-weight:500;font-size:15px;
+    text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-dark{background:var(--ink);color:#fff;box-shadow:0 8px 24px -10px rgba(18,21,18,.45)}
+  .btn-dark:hover{background:#262b27}
+  .btn-ghost{background:rgba(255,255,255,.6);color:var(--ink);border-color:rgba(18,21,18,.14)}
+  .btn-ghost:hover{background:#fff}
+  .btn-sm{min-height:40px;padding:0 16px;font-size:14px}
 
-/* Sections */
-section{padding:clamp(60px,9vw,100px) 0}
-.section-head{max-width:640px;margin-bottom:40px}
-.section-head p{color:var(--muted)}
-.kicker{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--green-2);margin-bottom:10px;display:block}
+  /* Washes */
+  .wash{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:0;opacity:.85}
 
-.cards{display:grid;gap:18px;grid-template-columns:1fr}
-@media (min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:980px){.cards{grid-template-columns:repeat(3,1fr)}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
-.card .icon{width:48px;height:48px;border-radius:12px;background:var(--green);display:grid;place-items:center;margin-bottom:18px}
-.card .icon svg{width:24px;height:24px;stroke:var(--lime);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.card p{color:var(--muted);margin:0}
+  /* Hero */
+  .hero{position:relative;padding:96px 0 104px;text-align:center;overflow:hidden}
+  .hero .wash.a{width:520px;height:520px;background:var(--sage);top:-160px;left:50%;transform:translateX(-70%)}
+  .hero .wash.b{width:420px;height:420px;background:var(--sand);top:40px;left:50%;transform:translateX(10%)}
+  .hero .wash.c{width:300px;height:300px;background:var(--sage-2);bottom:-120px;left:10%}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);
+  }
+  .hero .eyebrow{background:rgba(255,255,255,.7);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1{
+    font-weight:300;letter-spacing:-.045em;line-height:1.04;
+    font-size:clamp(42px,10vw,88px);margin:26px auto 22px;max-width:14ch;
+  }
+  h1 em{font-style:normal;font-weight:500;color:var(--accent)}
+  .lead{font-size:clamp(17px,2.4vw,20px);color:var(--ink-2);max-width:34ch;margin:0 auto 36px;font-weight:400}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
-.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about-grid{display:grid;gap:40px;align-items:center}
-@media (min-width:880px){.about-grid{grid-template-columns:1.1fr .9fr}}
-.about-art{aspect-ratio:4/3;border-radius:var(--radius);background:
-  radial-gradient(circle at 30% 75%,var(--green) 0 13%,transparent 13.5%),
-  radial-gradient(circle at 30% 75%,#222 0 19%,transparent 19.5%),
-  radial-gradient(circle at 74% 75%,var(--green) 0 13%,transparent 13.5%),
-  radial-gradient(circle at 74% 75%,#222 0 19%,transparent 19.5%),
-  linear-gradient(160deg,var(--green-2),var(--green));position:relative;overflow:hidden}
-.about-art::before{content:"";position:absolute;left:10%;right:10%;top:34%;height:32%;background:var(--lime);border-radius:40% 48% 14% 14%/70% 70% 20% 20%;opacity:.95}
-.about-art::after{content:"";position:absolute;left:33%;right:30%;top:22%;height:22%;background:rgba(255,255,255,.85);border-radius:50% 50% 6% 6%/90% 90% 10% 10%}
-.about-art{isolation:isolate}
-.about-art > span{position:absolute;inset:0;background:inherit;z-index:2;-webkit-mask:radial-gradient(circle at 30% 75%,#000 19.5%,transparent 20%),radial-gradient(circle at 74% 75%,#000 19.5%,transparent 20%);mask:radial-gradient(circle at 30% 75%,#000 19.5%,transparent 20%),radial-gradient(circle at 74% 75%,#000 19.5%,transparent 20%)}
-.checks{list-style:none;padding:0;margin:22px 0 0}
-.checks li{padding-left:32px;position:relative;margin-bottom:10px}
-.checks li::before{content:"";position:absolute;left:0;top:.35em;width:20px;height:20px;border-radius:50%;background:var(--lime)}
-.checks li::after{content:"";position:absolute;left:7px;top:calc(.35em + 4px);width:5px;height:9px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  /* Sections */
+  section{position:relative}
+  .section{padding:96px 0}
+  .head{text-align:center;max-width:640px;margin:0 auto 52px}
+  h2{font-weight:400;letter-spacing:-.035em;line-height:1.1;font-size:clamp(32px,6vw,52px);margin:14px 0 14px}
+  .head p{color:var(--ink-2);margin:0;font-size:17px}
 
-.info-grid{display:grid;gap:18px}
-@media (min-width:800px){.info-grid{grid-template-columns:1fr 1fr}}
-.info{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px}
-.info p{color:var(--muted)}
-.info .note{font-size:.95rem;background:var(--cream);border-left:4px solid var(--lime);padding:12px 14px;border-radius:6px;color:var(--ink)}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:30px;position:relative;overflow:hidden;
+  }
+  .icon{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(160deg,#f2f6f0,#e3ede0);border:1px solid var(--line);color:var(--ink);margin-bottom:22px;
+  }
+  .icon svg{width:22px;height:22px}
+  .card h3{font-size:20px;font-weight:500;letter-spacing:-.02em;margin:0 0 8px}
+  .card p{margin:0;color:var(--ink-2);font-size:15.5px}
 
-.contact{background:var(--green);color:#fff}
-.contact .kicker{color:var(--lime)}
-.contact p{color:#d9e6df}
-.contact-box{display:grid;gap:30px;align-items:center}
-@media (min-width:880px){.contact-box{grid-template-columns:1.2fr .8fr}}
-.email-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:30px}
-.email-card a.addr{display:block;color:#fff;font-family:Archivo,sans-serif;font-weight:600;font-size:clamp(1.15rem,3.6vw,1.5rem);word-break:break-all;margin:6px 0 20px;text-decoration:none}
-.email-card a.addr:hover{text-decoration:underline}
-.tips{margin:0;padding-left:20px;color:#d9e6df}
-.tips li{margin-bottom:6px}
+  /* Bento */
+  .bento{display:grid;gap:16px;grid-template-columns:1fr}
+  @media (min-width:760px){
+    .bento{grid-template-columns:repeat(6,1fr);gap:18px}
+    .b-1{grid-column:span 4}
+    .b-2{grid-column:span 2}
+    .b-3{grid-column:span 2}
+    .b-4{grid-column:span 2}
+    .b-5{grid-column:span 2}
+  }
+  .b-1{min-height:260px;display:flex;flex-direction:column;justify-content:flex-end}
+  .b-1 .wash{width:320px;height:320px;background:var(--sage);top:-140px;right:-100px;opacity:.7;filter:blur(60px)}
+  .b-1 > *{position:relative;z-index:1}
+  .b-1 h3{font-size:clamp(24px,3.4vw,30px);font-weight:400;letter-spacing:-.03em}
+  .road{position:absolute;inset:auto 0 0 0;height:100%;z-index:0;opacity:.5}
 
-footer{background:#0a2a20;color:#a9bdb3;font-size:.92rem;padding:30px 0}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{color:#d9e6df}
+  /* About */
+  .about-grid{display:grid;gap:18px}
+  @media (min-width:860px){.about-grid{grid-template-columns:1.2fr 1fr;align-items:stretch}}
+  .about-copy{padding:40px}
+  .about-copy h2{text-align:left;margin-top:14px}
+  .about-copy p{font-size:17px;color:var(--ink-2);margin:0 0 16px}
+  .about-copy p:last-child{margin-bottom:0}
+  .about-visual{
+    min-height:280px;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);
+    background:
+      radial-gradient(120% 80% at 20% 10%,#e6efe3 0%,transparent 60%),
+      radial-gradient(100% 80% at 90% 90%,#efe8da 0%,transparent 60%),
+      #fbfcfa;
+    position:relative;overflow:hidden;display:grid;place-items:center;
+  }
+  .about-visual svg{width:78%;max-width:360px;height:auto;color:var(--ink)}
+  .list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+  .list li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-2);font-size:15.5px}
+  .list svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--accent)}
+
+  /* Visit */
+  .visit{display:grid;gap:16px}
+  @media (min-width:760px){.visit{grid-template-columns:1fr 1fr}}
+  .kv{display:grid;gap:4px;margin-top:6px}
+  .kv span{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:600}
+  .card a.inline{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:rgba(18,21,18,.25);text-underline-offset:4px}
+  .card a.inline:hover{text-decoration-color:var(--ink)}
+
+  /* Contact */
+  .contact{text-align:center;padding:64px 26px;overflow:hidden}
+  .contact .wash.a{width:380px;height:380px;background:var(--sage);top:-180px;left:-80px;opacity:.7}
+  .contact .wash.b{width:340px;height:340px;background:var(--sand);bottom:-180px;right:-60px;opacity:.8}
+  .contact > *{position:relative;z-index:1}
+  .contact h2{margin-top:14px}
+  .contact p{color:var(--ink-2);max-width:42ch;margin:0 auto 30px;font-size:17px}
+  .email-big{display:block;font-size:clamp(20px,4.6vw,30px);font-weight:400;letter-spacing:-.02em;margin:0 0 30px;text-decoration:none;word-break:break-word}
+  .email-big:hover{color:var(--accent)}
+
+  footer{padding:40px 0 56px;color:var(--muted);font-size:13.5px}
+  .foot{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:28px}
+  .foot a{text-decoration:none}
+  .foot a:hover{color:var(--ink)}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .no-js .reveal{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  @media (max-width:480px){
+    .hero{padding:72px 0 84px}
+    .section{padding:76px 0}
+    .card{padding:26px}
+    .about-copy{padding:30px 26px}
+    .cta-row .btn{width:100%}
+    .nav .btn-sm span.long{display:none}
+  }
 </style>
 </head>
-<body>
-
-<div class="preview" id="preview" role="region" aria-label="Preview notice">
-  <div class="wrap">
-    <span>Free redesign preview by an independent web designer. Not the official Green Motors website.</span>
-    <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">&times;</button>
-  </div>
+<body class="no-js">
+<div class="preview" id="preview" role="note">
+  Free redesign preview by an independent web designer. Not the official Green Motors website.
+  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
 </div>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Green Motors home"><span class="logo-mark" aria-hidden="true"></span>Green Motors</a>
-    <nav class="main" aria-label="Main">
-      <a href="#services">How we help</a>
+<header class="site" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Green Motors home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2a1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l1.6-4.8A2 2 0 0 1 7.5 9h9a2 2 0 0 1 1.9 1.2L20 15"/><path d="M3 15h18v3H3z"/><circle cx="7.5" cy="18" r="1.3"/><circle cx="16.5" cy="18" r="1.3"/></svg>
+      </span>
+      Green Motors
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">What we do</a>
       <a href="#about">About</a>
-      <a href="#visit">Hours &amp; location</a>
+      <a href="#visit">Visit</a>
       <a href="#contact">Contact</a>
     </nav>
-    <!-- No phone number is on record, so the header contact button opens email instead of tap-to-call. -->
-    <a class="btn btn-lime" href="mailto:info@greenmotors.co.uk?subject=Enquiry%20from%20your%20website">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-      Email us
+    <a class="btn btn-dark btn-sm" href="mailto:info@greenmotors.co.uk" aria-label="Email Green Motors">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+      Email <span class="long">&nbsp;us</span>
     </a>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wash a" aria-hidden="true"></div>
+    <div class="wash b" aria-hidden="true"></div>
+    <div class="wash c" aria-hidden="true"></div>
     <div class="wrap">
-      <span class="eyebrow">Car sales</span>
-      <h1 id="hero-title">Find your next car with <span>Green&nbsp;Motors</span></h1>
-      <p class="lead">Whether you know exactly what you want or you&rsquo;re just starting to look, drop us a line. Tell us what you&rsquo;re after and we&rsquo;ll get back to you with what we can offer.</p>
-      <div class="actions">
-        <a class="btn btn-lime" href="mailto:info@greenmotors.co.uk?subject=Car%20enquiry">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <span class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Car sales</span>
+      <h1 id="hero-title" class="reveal">Your next car, <em>without the fuss.</em></h1>
+      <p class="lead reveal">Tell us what you’re looking for and we’ll get back to you with honest, straightforward answers.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-dark" href="mailto:info@greenmotors.co.uk?subject=Car%20enquiry">
           Send an enquiry
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#services">How we can help</a>
+        <a class="btn btn-ghost" href="#services">See how we can help</a>
       </div>
     </div>
   </section>
 
-  <section id="services" aria-labelledby="services-title">
+  <section class="section" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">How we help</span>
-        <h2 id="services-title">Buying a car, made straightforward</h2>
-        <p>Choosing a car is a big decision. These are the kinds of questions we&rsquo;re happy to help with. Just email us and ask.</p>
+      <div class="head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2 id="services-title">Buying a car, made simple</h2>
+        <p>A clear, unhurried way to find a car that suits you.</p>
       </div>
-      <div class="cards">
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-6h9L18 17"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div>
-          <h3>Ask about current stock</h3>
-          <p>Stock changes, so the quickest way to find out what&rsquo;s available is to ask. Let us know the type of car, budget and features you have in mind.</p>
+
+      <div class="bento">
+        <article class="card b-1 reveal">
+          <div class="wash" aria-hidden="true"></div>
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l1.6-4.8A2 2 0 0 1 7.5 9h9a2 2 0 0 1 1.9 1.2L20 15"/><path d="M3 15h18v3H3z"/><circle cx="7.5" cy="18" r="1.3"/><circle cx="16.5" cy="18" r="1.3"/></svg>
+          </div>
+          <h3>Cars for sale</h3>
+          <p>Green Motors sells cars. Get in touch to ask what’s currently available and we’ll talk you through the options.</p>
         </article>
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+
+        <article class="card b-2 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg>
+          </div>
+          <h3>Ask about a car</h3>
+          <p>Have something specific in mind? Tell us and we’ll let you know what we can do.</p>
+        </article>
+
+        <article class="card b-3 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+          </div>
           <h3>Arrange a viewing</h3>
-          <p>Seen something you like? Get in touch to arrange a time to come and see the car in person before you make up your mind.</p>
+          <p>Drop us an email to agree a convenient time to come and see a car in person.</p>
         </article>
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></div>
-          <h3>Get your questions answered</h3>
-          <p>History, condition, running costs, what&rsquo;s included &ndash; ask whatever you need to know and we&rsquo;ll reply as clearly as we can.</p>
+
+        <article class="card b-4 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18l-1 3 3.5-1.5A8 8 0 1 0 5 18z"/><path d="M9 11h6M9 14h4"/></svg>
+          </div>
+          <h3>Straight answers</h3>
+          <p>Questions about a car or the buying process? Ask away and we’ll reply in plain English.</p>
+        </article>
+
+        <article class="card b-5 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+          </div>
+          <h3>Easy to reach</h3>
+          <p>One email is all it takes: <a class="inline" href="mailto:info@greenmotors.co.uk">info@greenmotors.co.uk</a></p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="about" id="about" aria-labelledby="about-title">
+  <section class="section" id="about" aria-labelledby="about-title" style="padding-top:24px">
     <div class="wrap about-grid">
-      <div>
-        <span class="kicker">About us</span>
-        <h2 id="about-title">A car shop that keeps things simple</h2>
-        <p>Green Motors is a car shop focused on helping people find a car that suits them. We&rsquo;d rather talk through what you actually need than push you towards something that doesn&rsquo;t fit.</p>
-        <p>The best way to start is a short email telling us what you&rsquo;re looking for. From there we can point you in the right direction.</p>
-        <ul class="checks">
-          <li>Clear answers to your questions</li>
-          <li>No pressure to decide on the spot</li>
-          <li>Easy to reach by email</li>
+      <div class="card about-copy reveal">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">A calmer way to choose a car</h2>
+        <p>Buying a car is a big decision, and it should feel like one you’ve made on your own terms. At Green Motors, we’d rather answer your questions properly than rush you into anything.</p>
+        <p>Whether you know exactly what you want or you’re just starting to look, send us a message and we’ll take it from there.</p>
+        <ul class="list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Clear, honest conversations</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No pressure, at your own pace</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Simple to get in touch</li>
         </ul>
       </div>
-      <div class="about-art" role="img" aria-label="Illustration of a car"><span></span></div>
+      <div class="about-visual reveal" aria-hidden="true">
+        <svg viewBox="0 0 320 160" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 112h272" stroke-opacity=".18"/>
+          <path d="M48 104c0-8 4-14 12-16l34-8 28-24c6-5 13-8 21-8h52c9 0 17 4 23 10l22 22 34 6c10 2 18 10 18 20v6H48z" stroke-opacity=".85"/>
+          <path d="M126 80l22-20c3-3 7-4 11-4h22v24zM189 56h12c5 0 10 2 13 6l16 18h-41z" stroke-opacity=".55"/>
+          <circle cx="98" cy="112" r="17" fill="#fbfcfa" stroke-opacity=".85"/>
+          <circle cx="98" cy="112" r="6" stroke-opacity=".5"/>
+          <circle cx="236" cy="112" r="17" fill="#fbfcfa" stroke-opacity=".85"/>
+          <circle cx="236" cy="112" r="6" stroke-opacity=".5"/>
+          <path d="M14 136h60M110 136h40M190 136h70" stroke-opacity=".12"/>
+        </svg>
+      </div>
     </div>
   </section>
 
-  <section id="visit" aria-labelledby="visit-title">
+  <section class="section" id="visit" aria-labelledby="visit-title" style="padding-top:40px">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Hours &amp; location</span>
+      <div class="head reveal">
+        <span class="eyebrow">Hours &amp; location</span>
         <h2 id="visit-title">Planning a visit?</h2>
-        <p>Please get in touch before you travel so we can confirm when and where to meet you.</p>
+        <p>Please get in touch before you travel so we can confirm opening times and make sure we’re ready for you.</p>
       </div>
-      <div class="info-grid">
-        <div class="info">
+      <div class="visit">
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </div>
           <h3>Opening hours</h3>
-          <p>Our current opening hours aren&rsquo;t listed here yet.</p>
-          <p class="note">Email <a href="mailto:info@greenmotors.co.uk?subject=Opening%20hours">info@greenmotors.co.uk</a> and we&rsquo;ll let you know when we&rsquo;re available.</p>
+          <p>Email us and we’ll confirm when we’re open, or agree a time that suits you for a viewing.</p>
+          <div class="kv" style="margin-top:18px"><span>Ask us</span><a class="inline" href="mailto:info@greenmotors.co.uk?subject=Opening%20hours">Request opening hours</a></div>
         </div>
-        <div class="info">
-          <h3>Where to find us</h3>
-          <p>Our address isn&rsquo;t listed here yet.</p>
-          <p class="note">Ask us by <a href="mailto:info@greenmotors.co.uk?subject=Directions">email</a> for directions and we&rsquo;ll send you everything you need to find us.</p>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          </div>
+          <h3>Finding us</h3>
+          <p>We’ll send you our address and directions when you get in touch, so you arrive at the right place first time.</p>
+          <div class="kv" style="margin-top:18px"><span>Ask us</span><a class="inline" href="mailto:info@greenmotors.co.uk?subject=Directions">Request directions</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap contact-box">
-      <div>
-        <span class="kicker">Contact</span>
-        <h2 id="contact-title">Get in touch with Green Motors</h2>
-        <p>Email is the easiest way to reach us. Send a message with what you&rsquo;re looking for and we&rsquo;ll get back to you.</p>
-        <a class="btn btn-lime" href="mailto:info@greenmotors.co.uk?subject=Car%20enquiry">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          Email Green Motors
-        </a>
-      </div>
-      <div class="email-card">
-        <span class="kicker">Email</span>
-        <a class="addr" href="mailto:info@greenmotors.co.uk">info@greenmotors.co.uk</a>
-        <p style="margin-bottom:8px;color:#fff;font-weight:600">To help us reply quickly, include:</p>
-        <ul class="tips">
-          <li>The type of car you&rsquo;re after</li>
-          <li>Your rough budget</li>
-          <li>How best to get back to you</li>
-        </ul>
+  <section class="section" id="contact" aria-labelledby="contact-title" style="padding-top:40px">
+    <div class="wrap">
+      <div class="card contact reveal">
+        <div class="wash a" aria-hidden="true"></div>
+        <div class="wash b" aria-hidden="true"></div>
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Let’s find your next car</h2>
+        <p>Tell us what you’re after, roughly when you need it, and how best to reach you. We’ll be in touch.</p>
+        <a class="email-big" href="mailto:info@greenmotors.co.uk">info@greenmotors.co.uk</a>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="mailto:info@greenmotors.co.uk?subject=Car%20enquiry">Send an enquiry</a>
+          <button class="btn btn-ghost" type="button" id="copy">Copy email address</button>
+        </div>
+        <p class="sr-only" id="copy-status" aria-live="polite"></p>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap foot">
     <span>&copy; <span id="yr">2026</span> Green Motors</span>
-    <a href="mailto:info@greenmotors.co.uk">info@greenmotors.co.uk</a>
+    <span><a href="mailto:info@greenmotors.co.uk">info@greenmotors.co.uk</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></span>
   </div>
 </footer>
 
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+  document.body.classList.remove('no-js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var hdr = document.querySelector('header.site');
+  addEventListener('scroll', function(){ hdr.classList.toggle('scrolled', scrollY > 8); }, {passive:true});
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+  var copyBtn = document.getElementById('copy'), status = document.getElementById('copy-status');
+  copyBtn.addEventListener('click', function(){
+    var done = function(){ copyBtn.textContent = 'Copied'; status.textContent = 'Email address copied'; setTimeout(function(){ copyBtn.textContent = 'Copy email address'; }, 2000); };
+    if (navigator.clipboard) { navigator.clipboard.writeText('info@greenmotors.co.uk').then(done, function(){ location.href = 'mailto:info@greenmotors.co.uk'; }); }
+    else { location.href = 'mailto:info@greenmotors.co.uk'; }
+  });
+</script>
 </body>
 </html>

@@ -2,23 +2,26 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sterling Car Centre | Car Dealer on Southend Road, Grays</title>
-<meta name="description" content="Sterling Car Centre is a car dealer at 39 Southend Road, Grays, RM17 5NH. Call 01375 396006 or email sales@sterlingcarcentre.com to ask about cars currently for sale.">
-<meta name="theme-color" content="#0f1b2d">
+<meta name="description" content="Sterling Car Centre is a car dealer at 39 Southend Road, Grays, RM17 5NH. Call +44 1375 396006 or email sales@sterlingcarcentre.com to ask about a car or arrange a visit.">
+<meta name="theme-color" content="#f7f9fb">
+<link rel="canonical" href="https://www.sterlingcarcentre.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sterling Car Centre | Car Dealer in Grays, Essex">
-<meta property="og:description" content="Looking for your next car? Visit Sterling Car Centre at 39 Southend Road, Grays, or call 01375 396006.">
-<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Sterling Car Centre | Grays, Essex">
+<meta property="og:description" content="A local car dealer on Southend Road, Grays. Call +44 1375 396006 to ask about a car or arrange a visit.">
+<meta property="og:url" content="https://www.sterlingcarcentre.com/">
 <meta property="og:site_name" content="Sterling Car Centre">
+<meta property="og:locale" content="en_GB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AutoDealer",
   "name": "Sterling Car Centre",
+  "url": "https://www.sterlingcarcentre.com/",
   "telephone": "+44 1375 396006",
   "email": "sales@sterlingcarcentre.com",
   "address": {
@@ -32,286 +35,461 @@
 </script>
 <style>
   :root{
-    --navy:#0f1b2d;
-    --navy-2:#18294a;
-    --silver:#c9d1dc;
-    --silver-2:#eef1f5;
-    --ink:#1b2430;
-    --muted:#5b6778;
-    --accent:#e8a33d;
-    --accent-dark:#c7841f;
-    --white:#fff;
-    --radius:14px;
+    --bg:#f8f9fb;
+    --ink:#0f1115;
+    --ink-2:#3a3f48;
+    --muted:#6b7280;
+    --line:rgba(15,17,21,.08);
+    --card:#ffffff;
+    --accent:#c9d8ea;
+    --accent-2:#dfe6ef;
+    --accent-ink:#4b6584;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(15,17,21,.03), 0 24px 60px -24px rgba(30,50,80,.14);
     --max:1120px;
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-weight:400;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
   a{color:inherit}
-  img{max-width:100%;display:block}
-  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
-  .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--navy);padding:10px 14px;z-index:100;font-weight:600}
-  .skip:focus{left:10px;top:10px}
-  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  img,svg{display:block}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  :focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:8px}
 
   /* Preview banner */
-  .preview{background:#fff7e6;color:#5a3d0b;font-size:.82rem;border-bottom:1px solid #f1d9a8}
-  .preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px}
-  .preview button{background:none;border:0;font-size:1.2rem;line-height:1;cursor:pointer;color:inherit;padding:4px 8px;border-radius:6px}
-  .preview button:hover{background:rgba(0,0,0,.06)}
+  .preview{
+    position:relative;z-index:60;background:#eef2f7;color:var(--ink-2);
+    font-size:12.5px;line-height:1.4;text-align:center;padding:8px 44px;border-bottom:1px solid var(--line);
+  }
+  .preview button{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:30px;height:30px;border:0;background:transparent;border-radius:50%;cursor:pointer;color:var(--ink-2);
+    display:grid;place-items:center;
+  }
+  .preview button:hover{background:rgba(15,17,21,.06)}
 
   /* Header */
-  header.site{position:sticky;top:0;z-index:50;background:rgba(15,27,45,.96);backdrop-filter:saturate(140%) blur(8px);color:var(--white);border-bottom:1px solid rgba(255,255,255,.08)}
-  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Archivo",sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:.01em}
-  .brand-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#f4f6f9 0%,#aab4c2 55%,#7d8999 100%);display:grid;place-items:center;color:var(--navy);font-size:1rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
-  .brand small{display:block;font-family:"Inter",sans-serif;font-weight:500;font-size:.7rem;color:var(--silver);letter-spacing:.08em;text-transform:uppercase}
-  nav.main{display:none}
-  nav.main a{text-decoration:none;color:var(--silver);font-weight:500;font-size:.95rem;padding:8px 10px;border-radius:8px}
-  nav.main a:hover{color:var(--white);background:rgba(255,255,255,.06)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 22px;transition:transform .15s ease,background .15s ease;border:2px solid transparent;font-size:1rem}
-  .btn:hover{transform:translateY(-1px)}
-  .btn-accent{background:var(--accent);color:var(--navy)}
-  .btn-accent:hover{background:var(--accent-dark)}
-  .btn-ghost{border-color:rgba(255,255,255,.35);color:var(--white)}
-  .btn-ghost:hover{background:rgba(255,255,255,.08)}
-  .btn-call{padding:9px 16px;font-size:.95rem}
-  .btn svg{width:18px;height:18px;flex:none}
-  @media (min-width:860px){nav.main{display:flex;gap:4px}}
-  @media (max-width:420px){.btn-call .num{display:none}}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(248,249,251,.78);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:16px}
+  .mark{
+    width:30px;height:30px;border-radius:10px;
+    background:linear-gradient(135deg,#ffffff 0%,#dfe6ef 55%,#b9c7d8 100%);
+    border:1px solid var(--line);display:grid;place-items:center;
+  }
+  nav.links{display:none;gap:28px;font-size:14px;color:var(--ink-2)}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--ink)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    height:44px;padding:0 20px;border-radius:999px;font:inherit;font-size:14.5px;font-weight:500;
+    text-decoration:none;cursor:pointer;transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    white-space:nowrap;
+  }
+  .btn-dark{background:var(--ink);color:#fff;border:1px solid var(--ink);box-shadow:0 10px 24px -12px rgba(15,17,21,.5)}
+  .btn-dark:hover{transform:translateY(-1px);box-shadow:0 14px 30px -12px rgba(15,17,21,.55)}
+  .btn-ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid rgba(15,17,21,.14)}
+  .btn-ghost:hover{background:#fff}
+  .btn-sm{height:38px;padding:0 16px;font-size:13.5px}
+
+  /* Washes */
+  .wash{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:0}
 
   /* Hero */
-  .hero{position:relative;overflow:hidden;color:var(--white);background:
-      radial-gradient(1200px 500px at 85% -10%,rgba(232,163,61,.22),transparent 60%),
-      radial-gradient(900px 600px at -10% 110%,rgba(201,209,220,.18),transparent 60%),
-      linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%)}
-  .hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-2px;height:120px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.04));clip-path:polygon(0 70%,100% 20%,100% 100%,0 100%)}
-  .hero .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:96px;display:grid;gap:40px}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-  .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800;max-width:14ch}
-  .hero h1 span{background:linear-gradient(90deg,#ffffff,#c9d1dc 60%,#8f9bab);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p.lead{font-size:1.12rem;color:#d7dde6;max-width:52ch;margin:0 0 28px}
-  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-  .hero .ctas .sub{color:var(--silver);font-size:.92rem}
-  .hero .ctas .sub a{color:var(--white);font-weight:600}
-  .road{display:none}
-  @media (min-width:900px){
-    .hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center;padding-top:96px;padding-bottom:120px}
-    .road{display:block;position:relative;aspect-ratio:1/1;border-radius:28px;background:
-      linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);overflow:hidden}
-    .road::before{content:"";position:absolute;inset:18% -20% auto -20%;height:38%;background:linear-gradient(180deg,#26324a,#1a2438);transform:rotate(-12deg);box-shadow:0 0 0 6px rgba(201,209,220,.15)}
-    .road::after{content:"";position:absolute;left:-20%;right:-20%;top:36%;height:6px;background:repeating-linear-gradient(90deg,var(--accent) 0 38px,transparent 38px 70px);transform:rotate(-12deg);opacity:.85}
-    .road .pin{position:absolute;right:16%;bottom:16%;width:86px;height:86px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,#f4f6f9,#9aa6b6);box-shadow:0 12px 30px rgba(0,0,0,.35)}
-    .road .pin::after{content:"";position:absolute;inset:28px;border-radius:50%;background:var(--navy)}
-    .road .tag{position:absolute;left:24px;bottom:24px;background:rgba(15,27,45,.85);border:1px solid rgba(255,255,255,.12);padding:12px 16px;border-radius:12px;font-size:.9rem}
-    .road .tag strong{display:block;font-family:"Archivo",sans-serif;font-size:1rem}
+  .hero{position:relative;padding:96px 0 88px;text-align:center;overflow:hidden}
+  .hero .wash.a{width:520px;height:520px;background:var(--accent);opacity:.55;top:-160px;left:50%;transform:translateX(-70%)}
+  .hero .wash.b{width:420px;height:420px;background:#e8e2f3;opacity:.45;top:40px;left:50%;transform:translateX(10%)}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);
   }
+  .hero .eyebrow{background:rgba(255,255,255,.75);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+  .dot{width:6px;height:6px;border-radius:50%;background:#7fa0c4}
+  h1{
+    font-weight:300;letter-spacing:-.045em;line-height:1.04;
+    font-size:clamp(40px,10.5vw,84px);margin:26px auto 20px;max-width:13ch;
+  }
+  h1 em{font-style:normal;font-weight:500}
+  .sub{font-size:clamp(16px,4.2vw,19px);color:var(--ink-2);max-width:34ch;margin:0 auto 34px;font-weight:400}
+  .cta{display:flex;flex-direction:column;gap:12px;align-items:center}
+  .cta .btn{height:52px;padding:0 28px;font-size:15.5px;width:100%;max-width:300px}
+  .hero-note{margin-top:22px;font-size:13.5px;color:var(--muted)}
+
+  /* Hero visual */
+  .road{
+    position:relative;z-index:1;margin:64px auto 0;max-width:880px;height:180px;border-radius:28px;
+    background:
+      radial-gradient(120% 140% at 50% 120%, rgba(201,216,234,.9) 0%, rgba(255,255,255,0) 60%),
+      linear-gradient(180deg,#ffffff 0%,#f1f4f8 100%);
+    border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;
+  }
+  .road svg{position:absolute;inset:0;width:100%;height:100%}
 
   /* Sections */
-  section{padding:80px 0}
-  .section-head{max-width:640px;margin-bottom:40px}
-  .section-head h2{font-size:clamp(1.7rem,4vw,2.4rem)}
-  .section-head p{color:var(--muted);margin:0}
-  .alt{background:var(--silver-2)}
+  section{position:relative;padding:88px 0}
+  .head{text-align:center;max-width:620px;margin:0 auto 48px}
+  h2{font-weight:400;letter-spacing:-.035em;line-height:1.1;font-size:clamp(30px,7vw,48px);margin:14px 0 14px}
+  .head p{color:var(--ink-2);margin:0;font-size:16.5px}
 
-  .cards{display:grid;gap:20px}
-  @media (min-width:700px){.cards{grid-template-columns:repeat(3,1fr)}}
-  .card{background:var(--white);border:1px solid #e1e6ed;border-radius:var(--radius);padding:28px;box-shadow:0 1px 2px rgba(15,27,45,.04)}
-  .card .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:var(--accent);margin-bottom:18px}
-  .card .ico svg{width:24px;height:24px}
-  .card h3{font-size:1.2rem}
-  .card p{margin:0;color:var(--muted)}
+  /* Bento */
+  .bento{display:grid;grid-template-columns:1fr;gap:16px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:28px;position:relative;overflow:hidden;
+  }
+  .card h3{font-weight:500;letter-spacing:-.02em;font-size:20px;margin:18px 0 8px}
+  .card p{margin:0;color:var(--ink-2);font-size:15px}
+  .icon{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(180deg,#fff,#f2f5f9);border:1px solid var(--line);color:var(--ink);
+  }
+  .card.feature{padding:34px;min-height:280px;display:flex;flex-direction:column;justify-content:flex-end}
+  .card.feature .glow{position:absolute;width:340px;height:340px;border-radius:50%;background:var(--accent);filter:blur(70px);opacity:.6;top:-140px;right:-120px}
+  .card.feature > *{position:relative}
+  .card.feature h3{font-size:clamp(24px,5.5vw,30px);font-weight:400;letter-spacing:-.03em}
+  .card.feature .icon{position:absolute;top:30px;left:30px}
+  .link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:14.5px;font-weight:500;text-decoration:none;color:var(--ink)}
+  .link:hover{gap:10px}
+  .link{transition:gap .2s ease}
 
-  .about{display:grid;gap:40px;align-items:center}
-  @media (min-width:860px){.about{grid-template-columns:1fr 1fr}}
-  .about-art{border-radius:20px;aspect-ratio:4/3;background:
-      linear-gradient(0deg,rgba(15,27,45,.0),rgba(15,27,45,.0)),
-      repeating-linear-gradient(115deg,#dfe4eb 0 2px,transparent 2px 22px),
-      linear-gradient(135deg,#f6f8fb,#c9d1dc);position:relative;overflow:hidden;border:1px solid #dbe1e9}
-  .about-art::after{content:"Sterling";position:absolute;left:24px;bottom:16px;font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(2.5rem,8vw,4.5rem);color:rgba(15,27,45,.12);letter-spacing:-.02em}
-  .about p{color:#3a4555}
-  .checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
-  .checks li{display:flex;gap:10px;align-items:flex-start}
-  .checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f1b2d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat}
+  /* About */
+  .about{overflow:hidden}
+  .about .wash{width:480px;height:480px;background:#dfe9e4;opacity:.6;left:-180px;top:40px}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:20px;position:relative;z-index:1}
+  .about-copy h2{margin-top:14px}
+  .about-copy p{color:var(--ink-2);font-size:16.5px;margin:0 0 16px;max-width:52ch}
+  .points{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .points li{
+    display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+    border-radius:20px;padding:18px 20px;box-shadow:var(--shadow);font-size:15px;color:var(--ink-2)
+  }
+  .points strong{display:block;color:var(--ink);font-weight:500;font-size:15.5px;margin-bottom:2px}
+  .points svg{flex:none;margin-top:2px;color:var(--accent-ink)}
 
-  .visit{display:grid;gap:20px}
-  @media (min-width:800px){.visit{grid-template-columns:1fr 1fr}}
-  .panel{background:var(--white);border-radius:var(--radius);padding:30px;border:1px solid #e1e6ed}
-  .panel h3{font-size:1.25rem;display:flex;align-items:center;gap:10px}
-  .panel h3 svg{width:22px;height:22px;color:var(--accent-dark)}
-  .panel address{font-style:normal;font-size:1.08rem;margin-bottom:20px}
-  .panel p{color:var(--muted)}
-  .btn-dark{background:var(--navy);color:var(--white)}
-  .btn-dark:hover{background:var(--navy-2)}
+  /* Visit */
+  .visit-grid{display:grid;grid-template-columns:1fr;gap:16px}
+  .map-card{
+    min-height:260px;padding:0;display:flex;flex-direction:column;
+  }
+  .map-art{
+    flex:1;min-height:200px;position:relative;
+    background:
+      linear-gradient(90deg, rgba(15,17,21,.04) 1px, transparent 1px) 0 0/36px 36px,
+      linear-gradient(0deg, rgba(15,17,21,.04) 1px, transparent 1px) 0 0/36px 36px,
+      radial-gradient(60% 80% at 60% 40%, #e3ecf6 0%, #f7f9fb 70%);
+  }
+  .map-art svg{position:absolute;inset:0;width:100%;height:100%}
+  .pin{
+    position:absolute;left:58%;top:42%;transform:translate(-50%,-100%);
+    width:44px;height:44px;border-radius:50% 50% 50% 0;rotate:-45deg;background:var(--ink);
+    box-shadow:0 12px 24px -8px rgba(15,17,21,.45);display:grid;place-items:center;
+  }
+  .pin::after{content:"";width:14px;height:14px;border-radius:50%;background:#fff}
+  .map-foot{padding:22px 24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .addr{font-size:15.5px;line-height:1.5}
+  .addr strong{font-weight:500;display:block}
+  .kv{display:grid;gap:14px;margin-top:16px}
+  .kv div{display:flex;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:15px}
+  .kv div:last-child{border-bottom:0;padding-bottom:0}
+  .kv span:first-child{color:var(--muted)}
+  .kv a{text-decoration:none;font-weight:500}
 
-  .contact{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:var(--white)}
-  .contact .section-head p{color:var(--silver)}
-  .contact-grid{display:grid;gap:16px}
-  @media (min-width:700px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
-  .contact-item{display:block;text-decoration:none;padding:26px;border-radius:var(--radius);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .15s ease,border-color .15s ease}
-  a.contact-item:hover{background:rgba(255,255,255,.09);border-color:rgba(232,163,61,.6)}
-  .contact-item .label{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px}
-  .contact-item .value{font-family:"Archivo",sans-serif;font-size:1.15rem;font-weight:700;word-break:break-word}
+  /* Contact */
+  .contact{text-align:center;overflow:hidden}
+  .contact .wash.a{width:560px;height:560px;background:var(--accent);opacity:.5;left:50%;top:-80px;transform:translateX(-50%)}
+  .contact-card{
+    position:relative;z-index:1;max-width:720px;margin:0 auto;padding:48px 26px;
+    background:rgba(255,255,255,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  }
+  .contact-card h2{max-width:16ch;margin-left:auto;margin-right:auto}
+  .contact-card p{color:var(--ink-2);max-width:42ch;margin:0 auto 30px}
+  .big-tel{display:block;font-size:clamp(26px,7vw,40px);font-weight:300;letter-spacing:-.03em;text-decoration:none;margin:0 0 24px}
+  .contact .cta{flex-direction:column}
 
-  footer{background:#0a1320;color:#93a0b2;font-size:.88rem;padding:28px 0}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-  footer a{color:var(--silver)}
+  footer{padding:40px 0 56px;color:var(--muted);font-size:13.5px}
+  .foot{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;border-top:1px solid var(--line);padding-top:28px}
+  .foot a{text-decoration:none}
 
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn,.link{transition:none}
+  }
+
+  @media (min-width:640px){
+    .cta{flex-direction:row;justify-content:center}
+    .cta .btn{width:auto}
+    .bento{grid-template-columns:repeat(2,1fr)}
+    .card.feature{grid-column:span 2}
+    .road{height:220px}
+  }
+  @media (min-width:900px){
+    nav.links{display:flex}
+    .hero{padding:136px 0 104px}
+    section{padding:120px 0}
+    .bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(220px,auto)}
+    .card.feature{grid-column:span 2;grid-row:span 2;min-height:auto}
+    .card.wide{grid-column:span 2}
+    .about-grid{grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+    .visit-grid{grid-template-columns:1.4fr 1fr}
+    .contact-card{padding:72px 56px}
+  }
 </style>
 </head>
 <body>
 
 <div class="preview" id="preview" role="region" aria-label="Preview notice">
-  <div class="wrap">
-    <span>Free redesign preview by an independent web designer. Not the official Sterling Car Centre website.</span>
-    <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">&times;</button>
-  </div>
+  Free redesign preview by an independent web designer. Not the official Sterling Car Centre website.
+  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
 </div>
 
-<a class="skip" href="#main">Skip to content</a>
-
 <header class="site">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Sterling Car Centre home">
-      <span class="brand-mark" aria-hidden="true">S</span>
-      <span>Sterling Car Centre<small>Grays, Essex</small></span>
+  <div class="wrap bar">
+    <a href="#top" class="brand" aria-label="Sterling Car Centre, back to top">
+      <span class="mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0f1115" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l1.6-4.6A2 2 0 0 1 7.5 9h9a2 2 0 0 1 1.9 1.4L20 15"/><path d="M3 15h18v3H3z"/><circle cx="7" cy="18" r="1.2"/><circle cx="17" cy="18" r="1.2"/></svg>
+      </span>
+      Sterling Car Centre
     </a>
-    <nav class="main" aria-label="Main">
-      <a href="#services">Cars</a>
+    <nav class="links" aria-label="Main">
+      <a href="#cars">Buying</a>
       <a href="#about">About</a>
       <a href="#visit">Visit</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-accent btn-call" href="tel:+441375396006" aria-label="Call Sterling Car Centre on 01375 396006">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span class="num">01375 396006</span>
+    <a class="btn btn-dark btn-sm" href="tel:+441375396006" aria-label="Call Sterling Car Centre on 01375 396006">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      Call
     </a>
   </div>
 </header>
 
-<main id="main">
-  <section class="hero" id="top" style="padding:0">
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wash a" aria-hidden="true"></div>
+    <div class="wash b" aria-hidden="true"></div>
     <div class="wrap">
-      <div>
-        <span class="eyebrow">Car dealer &middot; Southend Road, Grays</span>
-        <h1>Find your next car at <span>Sterling</span></h1>
-        <p class="lead">Sterling Car Centre is a local car dealer on Southend Road in Grays. Give us a ring to ask what&rsquo;s on the forecourt right now, talk through what you&rsquo;re looking for, or arrange a time to come and see a car in person.</p>
-        <div class="ctas">
-          <a class="btn btn-accent" href="tel:+441375396006">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-            Call 01375 396006
-          </a>
-          <span class="sub">or email <a href="mailto:sales@sterlingcarcentre.com">sales@sterlingcarcentre.com</a></span>
-        </div>
+      <span class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Southend Road, Grays</span>
+      <h1 id="hero-title" class="reveal">Your next car, <em>close to home.</em></h1>
+      <p class="sub reveal">A local car dealer in Grays. Call us to ask about a car or arrange a visit.</p>
+      <div class="cta reveal">
+        <a class="btn btn-dark" href="tel:+441375396006">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          Call 01375 396006
+        </a>
+        <a class="btn btn-ghost" href="#visit">Find us</a>
       </div>
-      <div class="road" aria-hidden="true">
-        <span class="pin"></span>
-        <div class="tag"><strong>39 Southend Road</strong>Grays, RM17 5NH</div>
+      <p class="hero-note reveal">39 Southend Road, Grays, RM17 5NH</p>
+
+      <div class="road reveal" aria-hidden="true">
+        <svg viewBox="0 0 880 220" preserveAspectRatio="xMidYMid slice" fill="none">
+          <path d="M0 170 C 220 150, 660 150, 880 170" stroke="rgba(15,17,21,.10)" stroke-width="1"/>
+          <path d="M0 190 C 220 172, 660 172, 880 190" stroke="rgba(15,17,21,.06)" stroke-width="1" stroke-dasharray="10 12"/>
+          <g transform="translate(330 78)" stroke="#0f1115" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 70 L10 56 C10 50 14 46 20 45 L58 40 L88 18 C94 14 100 12 108 12 L156 12 C166 12 174 16 180 24 L196 42 L206 44 C214 46 220 52 220 60 L220 70"/>
+            <path d="M92 40 L108 22 L150 22 L150 40 Z"/>
+            <path d="M160 22 L176 40 L160 40 Z"/>
+            <circle cx="50" cy="72" r="14"/>
+            <circle cx="50" cy="72" r="5"/>
+            <circle cx="180" cy="72" r="14"/>
+            <circle cx="180" cy="72" r="5"/>
+            <path d="M64 72 L166 72"/>
+            <path d="M194 72 L220 72"/>
+            <path d="M10 72 L36 72"/>
+          </g>
+        </svg>
       </div>
     </div>
   </section>
 
-  <section id="services">
+  <section id="cars" aria-labelledby="cars-title">
     <div class="wrap">
-      <div class="section-head">
+      <div class="head reveal">
         <span class="eyebrow">How we can help</span>
-        <h2>Buying a car, made straightforward</h2>
-        <p>Stock changes regularly, so the quickest way to find out what&rsquo;s available is to get in touch directly.</p>
+        <h2 id="cars-title">Straightforward car buying.</h2>
+        <p>Talk to a person, see the car for yourself and take your time deciding.</p>
       </div>
-      <div class="cards">
-        <article class="card">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M3 13l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-4h18"/></svg></div>
-          <h3>Cars for sale</h3>
-          <p>Ask us what&rsquo;s currently in stock. We&rsquo;re happy to run through the details of any car over the phone or by email.</p>
+
+      <div class="bento">
+        <article class="card feature reveal">
+          <div class="glow" aria-hidden="true"></div>
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l1.6-4.6A2 2 0 0 1 7.5 9h9a2 2 0 0 1 1.9 1.4L20 15"/><path d="M3 15h18v3H3z"/><circle cx="7" cy="18" r="1.2"/><circle cx="17" cy="18" r="1.2"/></svg>
+          </div>
+          <span class="eyebrow">Cars for sale</span>
+          <h3>Find the right car for the way you drive.</h3>
+          <p>Tell us what you need, whether that is a first car, a family car or something for the daily commute, and we will talk you through what is available.</p>
+          <a class="link" href="tel:+441375396006">Ask what is in stock
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </article>
-        <article class="card">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
-          <h3>Tell us what you&rsquo;re after</h3>
-          <p>Have a make, size or budget in mind? Let us know what matters to you and we&rsquo;ll tell you honestly what we can offer.</p>
-        </article>
-        <article class="card">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+          </div>
           <h3>See it in person</h3>
-          <p>Nothing beats seeing a car for yourself. Call ahead and we&rsquo;ll make sure the car you&rsquo;re interested in is ready when you arrive.</p>
+          <p>Arrange a time to come to Southend Road and look over a car properly before you commit.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 3z"/><path d="M8 10h8M8 13h5"/></svg>
+          </div>
+          <h3>Ask anything</h3>
+          <p>Questions about a particular car? Ring or email and get a straight answer from the team.</p>
+        </article>
+
+        <article class="card wide reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg>
+          </div>
+          <h3>Prefer to write?</h3>
+          <p>Send the details of the car you are after to <a href="mailto:sales@sterlingcarcentre.com">sales@sterlingcarcentre.com</a> and we will come back to you.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          </div>
+          <h3>Local to Grays</h3>
+          <p>Easy to reach from across Thurrock, right on Southend Road.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="about" class="alt">
-    <div class="wrap about">
-      <div class="about-art" role="img" aria-label="Decorative silver graphic"></div>
-      <div>
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wash" aria-hidden="true"></div>
+    <div class="wrap about-grid">
+      <div class="about-copy reveal">
         <span class="eyebrow">About us</span>
-        <h2>Your local car dealer in Grays</h2>
-        <p>Sterling Car Centre is based at 39 Southend Road in Grays, easy to reach from across Thurrock. Buying a car is a big decision, and we think it should be a clear, friendly conversation rather than a hard sell.</p>
-        <p>Whether you&rsquo;ve already spotted a car or you&rsquo;re just starting to look, speak to us directly and you&rsquo;ll get straight answers.</p>
-        <ul class="checks">
-          <li>A local business you can visit in person</li>
-          <li>Talk to us by phone or email before you travel</li>
-          <li>Straightforward answers to your questions</li>
-        </ul>
+        <h2 id="about-title">A local dealer you can actually talk to.</h2>
+        <p>Sterling Car Centre is a car dealer based at 39 Southend Road in Grays. Buying a car is a big decision, so we keep things simple: pick up the phone, tell us what you are looking for, and come and see the car for yourself.</p>
+        <p>No pressure and no jargon. Just honest conversation and the time you need to make the right choice.</p>
       </div>
+      <ul class="points">
+        <li class="reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+          <span><strong>Speak to a real person</strong>Call us directly on 01375 396006.</span>
+        </li>
+        <li class="reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+          <span><strong>See before you buy</strong>Visit us in Grays and look over the car in person.</span>
+        </li>
+        <li class="reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+          <span><strong>Your pace, your decision</strong>Take the time you need to choose well.</span>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section id="visit">
+  <section id="visit" aria-labelledby="visit-title">
     <div class="wrap">
-      <div class="section-head">
+      <div class="head reveal">
         <span class="eyebrow">Hours &amp; location</span>
-        <h2>Visit Sterling Car Centre</h2>
+        <h2 id="visit-title">Come and see us.</h2>
+        <p>Find us on Southend Road in Grays, Essex.</p>
       </div>
-      <div class="visit">
-        <div class="panel">
-          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Find us</h3>
-          <address>Sterling Car Centre<br>39 Southend Road<br>Grays<br>RM17 5NH</address>
-          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=39%20Southend%20Road%2C%20Grays%2C%20RM17%205NH" target="_blank" rel="noopener">Open in Google Maps</a>
+
+      <div class="visit-grid">
+        <div class="card map-card reveal">
+          <div class="map-art" aria-hidden="true">
+            <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" fill="none">
+              <path d="M-20 190 C 140 160, 260 120, 620 90" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+              <path d="M-20 190 C 140 160, 260 120, 620 90" stroke="rgba(15,17,21,.08)" stroke-width="1"/>
+              <path d="M200 -20 C 230 80, 260 160, 300 300" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+              <path d="M420 -20 C 410 80, 380 160, 360 300" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+            </svg>
+            <div class="pin"></div>
+          </div>
+          <div class="map-foot">
+            <p class="addr" style="margin:0">
+              <strong>Sterling Car Centre</strong>
+              39 Southend Road, Grays, RM17 5NH
+            </p>
+            <a class="btn btn-dark btn-sm" href="https://www.google.com/maps/search/?api=1&query=Sterling%20Car%20Centre%2C%2039%20Southend%20Road%2C%20Grays%2C%20RM17%205NH" target="_blank" rel="noopener">
+              Open in Google Maps
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="panel">
-          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opening hours</h3>
-          <p>Please call us on <a href="tel:+441375396006"><strong>01375 396006</strong></a> for current opening times, especially if you&rsquo;re planning to visit to see a particular car.</p>
-          <a class="btn btn-accent" href="tel:+441375396006">Call before you visit</a>
+
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Opening hours</h3>
+          <p>Please call before you travel to check we are open and to make sure the car you are interested in is ready to view.</p>
+          <div class="kv">
+            <div><span>Phone</span><a href="tel:+441375396006">01375 396006</a></div>
+            <div><span>Email</span><a href="mailto:sales@sterlingcarcentre.com">sales@sterlingcarcentre.com</a></div>
+            <div><span>Postcode</span><span>RM17 5NH</span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wash a" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="section-head">
+      <div class="card contact-card reveal">
         <span class="eyebrow">Contact</span>
-        <h2>Get in touch</h2>
-        <p>Call for a quick answer, or email us with the details of the car you&rsquo;re interested in.</p>
-      </div>
-      <div class="contact-grid">
-        <a class="contact-item" href="tel:+441375396006">
-          <span class="label">Phone</span>
-          <span class="value">01375 396006</span>
-        </a>
-        <a class="contact-item" href="mailto:sales@sterlingcarcentre.com">
-          <span class="label">Email</span>
-          <span class="value">sales@sterlingcarcentre.com</span>
-        </a>
-        <a class="contact-item" href="https://www.google.com/maps/search/?api=1&amp;query=39%20Southend%20Road%2C%20Grays%2C%20RM17%205NH" target="_blank" rel="noopener">
-          <span class="label">Address</span>
-          <span class="value">39 Southend Road, Grays, RM17 5NH</span>
-        </a>
+        <h2 id="contact-title">Looking for a car? Let&rsquo;s talk.</h2>
+        <p>The quickest way to reach us is by phone. You can also email the sales team and we will get back to you.</p>
+        <a class="big-tel" href="tel:+441375396006">01375 396006</a>
+        <div class="cta">
+          <a class="btn btn-dark" href="tel:+441375396006">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            Call now
+          </a>
+          <a class="btn btn-ghost" href="mailto:sales@sterlingcarcentre.com?subject=Car%20enquiry">Email the sales team</a>
+        </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>&copy; <span id="yr">2026</span> Sterling Car Centre &middot; 39 Southend Road, Grays, RM17 5NH</span>
-    <a href="tel:+441375396006">01375 396006</a>
+  <div class="wrap foot">
+    <strong style="color:var(--ink);font-weight:500">Sterling Car Centre</strong>
+    <span>39 Southend Road, Grays, RM17 5NH</span>
+    <span><a href="tel:+441375396006">+44 1375 396006</a> &middot; <a href="mailto:sales@sterlingcarcentre.com">sales@sterlingcarcentre.com</a></span>
+    <span>&copy; <span id="yr">2026</span> Sterling Car Centre</span>
   </div>
 </footer>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  })();
 </script>
 </body>
 </html>

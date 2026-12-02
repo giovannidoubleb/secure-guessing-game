@@ -2,20 +2,20 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crown Barbers | Barber Shop on Lodge Lane, Grays (RM17)</title>
-<meta name="description" content="Crown Barbers is a barber shop at 71 Lodge Lane, Grays, RM17 5RZ. Men's haircuts, fades, beard trims and shaves. Call 01375 402202 to check availability.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crown Barbers | Barber Shop on Lodge Lane, Grays RM17</title>
+<meta name="description" content="Crown Barbers is a local barber shop at 71 Lodge Lane, Grays, RM17 5RZ. Men's haircuts, fades and beard trims. Call 01375 402202 to book or check today's opening times.">
+<meta name="theme-color" content="#faf8f4">
 <link rel="canonical" href="https://www.crownbarbers.co.uk/">
-<meta name="theme-color" content="#14161c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Crown Barbers | Barber Shop in Grays">
-<meta property="og:description" content="A local barber shop at 71 Lodge Lane, Grays. Call 01375 402202.">
+<meta property="og:description" content="Your local barber on Lodge Lane, Grays. Call 01375 402202 to book.">
 <meta property="og:url" content="https://www.crownbarbers.co.uk/">
 <meta property="og:site_name" content="Crown Barbers">
 <meta property="og:locale" content="en_GB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,291 +34,465 @@
 }
 </script>
 <style>
-:root{
-  --ink:#14161c;
-  --ink-2:#1d2029;
-  --ink-3:#272b36;
-  --gold:#c9a24a;
-  --gold-soft:#e4c983;
-  --cream:#f6f1e7;
-  --text:#2a2a2a;
-  --muted:#6b6b6b;
-  --radius:14px;
-  --max:1120px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
-.wrap{width:min(100% - 2.5rem,var(--max));margin-inline:auto}
-.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ink);padding:.6rem 1rem;z-index:100}
-.skip:focus{left:1rem;top:1rem}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  :root{
+    --bg:#faf8f4;
+    --card:#ffffff;
+    --ink:#16150f;
+    --ink-2:#4a473f;
+    --muted:#8a857a;
+    --line:rgba(22,21,15,.08);
+    --accent:#c9a46a;
+    --accent-soft:#efe2c9;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(22,21,15,.03),0 24px 60px -24px rgba(80,60,20,.14);
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-weight:400;color:var(--ink);background:var(--bg);line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit}
+  img,svg{display:block}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:999px;z-index:100}
+  .skip:focus{left:1rem;top:1rem}
 
-/* Preview banner */
-.preview{background:#000;color:#ddd;font-size:.8rem;text-align:center;padding:.45rem 2.75rem .45rem 1rem;position:relative}
-.preview button{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);background:none;border:0;color:#ddd;font-size:1.2rem;line-height:1;cursor:pointer;padding:.25rem .5rem}
-.preview button:hover{color:#fff}
+  /* Banner */
+  .notice{
+    position:relative;z-index:60;background:#fff;border-bottom:1px solid var(--line);
+    font-size:.78rem;color:var(--ink-2);text-align:center;padding:.55rem 2.75rem .55rem 1rem;
+  }
+  .notice button{
+    position:absolute;right:.5rem;top:50%;transform:translateY(-50%);
+    width:32px;height:32px;border:0;background:transparent;border-radius:999px;cursor:pointer;color:var(--muted);
+    display:grid;place-items:center;
+  }
+  .notice button:hover{background:var(--bg);color:var(--ink)}
 
-/* Header */
-header.site{position:sticky;top:0;z-index:50;background:rgba(20,22,28,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,74,.25)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:#fff;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:1.25rem}
-.brand svg{width:30px;height:30px;flex:none}
-nav.main ul{display:none;list-style:none;margin:0;padding:0;gap:1.75rem}
-nav.main a{color:#d8d8d8;text-decoration:none;font-size:.95rem;font-weight:500}
-nav.main a:hover{color:var(--gold-soft)}
-.call{display:inline-flex;align-items:center;gap:.5rem;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:600;padding:.65rem 1.05rem;border-radius:999px;font-size:.95rem;white-space:nowrap;transition:background .2s}
-.call:hover{background:var(--gold-soft)}
-.call svg{width:18px;height:18px}
-@media (min-width:860px){nav.main ul{display:flex}}
+  /* Washes */
+  .wash{position:absolute;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.75;z-index:0}
+  .wash.a{width:560px;height:560px;background:var(--accent-soft);top:-160px;left:50%;transform:translateX(-70%)}
+  .wash.b{width:420px;height:420px;background:#f3ead9;top:80px;right:-140px}
+  .wash.c{width:380px;height:380px;background:#e9eef0;top:260px;left:-160px;opacity:.6}
 
-/* Hero */
-.hero{position:relative;overflow:hidden;background:
-  radial-gradient(ellipse at 85% 10%,rgba(201,162,74,.22),transparent 55%),
-  radial-gradient(ellipse at 0% 100%,rgba(201,162,74,.10),transparent 50%),
-  linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 60%,var(--ink-3) 100%);
-  color:#fff;padding:5rem 0 5.5rem}
-.hero::after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:150px;opacity:.12;
-  background:repeating-linear-gradient(135deg,#c0392b 0 18px,#fff 18px 36px,#1f4fa3 36px 54px,#fff 54px 72px);transform:skewX(-8deg)}
-.hero .wrap{position:relative;z-index:1}
-.eyebrow{display:inline-block;color:var(--gold-soft);text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:600;margin-bottom:1.1rem}
-.hero h1{font-size:clamp(2.5rem,8vw,4.75rem);font-weight:800;max-width:13ch}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p.lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:#cfcfcf;max-width:38rem;margin:0 0 2rem}
-.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:1rem 1.6rem;border-radius:999px;font-size:1.05rem;transition:transform .15s,background .2s}
-.btn:hover{background:var(--gold-soft);transform:translateY(-1px)}
-.btn svg{width:20px;height:20px}
-.hero .sub{display:block;margin-top:1rem;color:#a9a9a9;font-size:.92rem}
-.hero .sub a{color:#e8e8e8}
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,248,244,.78);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);
+    border-bottom:1px solid transparent;transition:border-color .3s var(--ease);
+  }
+  header.site.scrolled{border-bottom-color:var(--line)}
+  .nav{max-width:1120px;margin:0 auto;padding:.85rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:1.05rem}
+  .brand-mark{width:34px;height:34px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow)}
+  .links{display:none;gap:2rem;font-size:.9rem;color:var(--ink-2)}
+  .links a{text-decoration:none}
+  .links a:hover{color:var(--ink)}
 
-/* Sections */
-section{padding:4.5rem 0}
-.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:600;margin-bottom:.6rem;display:block}
-h2{font-size:clamp(1.9rem,5vw,2.75rem);color:var(--ink)}
-.intro{max-width:40rem;color:var(--muted);margin:0 0 2.5rem}
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    min-height:48px;padding:0 1.5rem;border-radius:999px;font:inherit;font-weight:500;font-size:.95rem;
+    text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s;
+    letter-spacing:-.01em;white-space:nowrap;
+  }
+  .btn-dark{background:var(--ink);color:#fff;border:1px solid var(--ink);box-shadow:0 10px 30px -12px rgba(22,21,15,.45)}
+  .btn-dark:hover{transform:translateY(-1px);box-shadow:0 16px 36px -14px rgba(22,21,15,.5)}
+  .btn-ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+  .btn-ghost:hover{background:#fff}
+  .btn-sm{min-height:40px;padding:0 1.05rem;font-size:.88rem}
 
-/* Services */
-.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
-@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:980px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border-radius:var(--radius);padding:1.6rem;border:1px solid #ece4d2;box-shadow:0 1px 2px rgba(0,0,0,.03)}
-.card .ico{width:46px;height:46px;border-radius:12px;background:var(--ink);display:grid;place-items:center;margin-bottom:1rem}
-.card .ico svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:1.25rem;color:var(--ink)}
-.card p{margin:0;color:var(--muted);font-size:.96rem}
-.note{margin-top:1.5rem;font-size:.92rem;color:var(--muted)}
-.note a{color:var(--ink);font-weight:600}
+  /* Layout */
+  main{position:relative}
+  section{position:relative;padding:5.5rem 1.25rem}
+  .wrap{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem;
+  }
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1,h2,h3{margin:0;letter-spacing:-.035em;font-weight:400;line-height:1.08}
+  h2{font-size:clamp(2rem,6vw,3.1rem);font-weight:300}
+  .lead{color:var(--ink-2);font-size:1.05rem;max-width:36rem}
+  .center{text-align:center}
+  .center .lead{margin-left:auto;margin-right:auto}
 
-/* About */
-.about{background:var(--ink);color:#d9d9d9}
-.about h2{color:#fff}
-.about-grid{display:grid;gap:2.5rem;align-items:center}
-@media (min-width:860px){.about-grid{grid-template-columns:1.1fr .9fr}}
-.about p{margin:0 0 1rem;max-width:36rem}
-.emblem{aspect-ratio:1/1;max-width:340px;width:100%;margin-inline:auto;border-radius:50%;display:grid;place-items:center;
-  background:radial-gradient(circle at 50% 40%,var(--ink-3),var(--ink) 70%);border:2px solid rgba(201,162,74,.45);box-shadow:0 0 0 12px rgba(201,162,74,.06),0 0 0 24px rgba(201,162,74,.03)}
-.emblem div{text-align:center}
-.emblem svg{width:96px;height:96px;margin:0 auto .75rem}
-.emblem strong{display:block;font-family:Fraunces,Georgia,serif;font-size:1.75rem;color:#fff}
-.emblem span{color:var(--gold-soft);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem}
-.points{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.7rem}
-.points li{display:flex;gap:.7rem;align-items:flex-start}
-.points li::before{content:"";flex:none;width:8px;height:8px;margin-top:.55em;background:var(--gold);transform:rotate(45deg)}
+  /* Hero */
+  .hero{padding:5rem 1.25rem 4.5rem;overflow:hidden;text-align:center}
+  .hero h1{font-size:clamp(2.6rem,10vw,5.4rem);font-weight:300;letter-spacing:-.05em;max-width:14ch;margin:0 auto}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.sub{font-size:1.1rem;color:var(--ink-2);max-width:30rem;margin:1.5rem auto 2.25rem}
+  .cta-row{display:flex;flex-direction:column;gap:.75rem;align-items:center;justify-content:center}
+  .hero-meta{
+    margin:3rem auto 0;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.25rem;
+    font-size:.85rem;color:var(--muted);
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:.4rem}
+  .hero-card{
+    margin:3.5rem auto 0;max-width:760px;aspect-ratio:16/9;border-radius:28px;
+    background:
+      radial-gradient(120% 90% at 20% 10%,#fff 0%,rgba(255,255,255,0) 55%),
+      radial-gradient(80% 70% at 85% 90%,var(--accent-soft) 0%,rgba(239,226,201,0) 70%),
+      linear-gradient(160deg,#f6f1e7,#ece4d4);
+    border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .hero-card svg.pole{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:38%;max-width:260px;opacity:.9}
+  .hero-card .tag{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.8rem;color:var(--ink-2)
+  }
 
-/* Visit */
-.visit-grid{display:grid;gap:1.25rem}
-@media (min-width:860px){.visit-grid{grid-template-columns:1fr 1fr}}
-.panel{background:#fff;border:1px solid #ece4d2;border-radius:var(--radius);padding:2rem}
-.panel h3{font-size:1.4rem;color:var(--ink)}
-.panel address{font-style:normal;font-size:1.1rem;margin-bottom:1.25rem}
-.link-btn{display:inline-flex;align-items:center;gap:.5rem;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;padding:.7rem 1.2rem;border-radius:999px;transition:background .2s,color .2s}
-.link-btn:hover{background:var(--ink);color:#fff}
-.map-art{margin-top:1.5rem;height:150px;border-radius:10px;background:
-  linear-gradient(90deg,transparent 48%,#e2d7bf 48% 52%,transparent 52%),
-  linear-gradient(0deg,transparent 45%,#e2d7bf 45% 55%,transparent 55%),
-  linear-gradient(30deg,transparent 70%,#ebe2cf 70% 74%,transparent 74%),
-  #f3ecdd;position:relative}
-.map-art::after{content:"";position:absolute;left:50%;top:50%;width:22px;height:22px;background:var(--gold);border:3px solid var(--ink);border-radius:50% 50% 50% 0;transform:translate(-50%,-80%) rotate(-45deg)}
+  /* Bento */
+  .bento{display:grid;gap:1rem;margin-top:3rem;grid-template-columns:1fr}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:1.75rem;position:relative;overflow:hidden;
+  }
+  .card h3{font-size:1.3rem;font-weight:500;margin:1.25rem 0 .5rem;letter-spacing:-.02em}
+  .card p{margin:0;color:var(--ink-2);font-size:.96rem}
+  .icon{width:44px;height:44px;border-radius:14px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)}
+  .card.feature{background:linear-gradient(165deg,#fff 30%,#f7f0e3)}
+  .card.feature h3{font-size:1.65rem;font-weight:400}
+  .card.feature::after{
+    content:"";position:absolute;right:-80px;bottom:-80px;width:240px;height:240px;border-radius:50%;
+    background:var(--accent-soft);filter:blur(50px);opacity:.8;
+  }
+  .card.cta{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem}
+  .note{font-size:.85rem;color:var(--muted);margin-top:1.75rem;text-align:center}
 
-/* Contact */
-.contact{background:linear-gradient(160deg,#efe6d2,var(--cream))}
-.contact-grid{display:grid;gap:1.1rem}
-@media (min-width:720px){.contact-grid{grid-template-columns:1fr 1fr}}
-.contact a.tile{display:flex;align-items:center;gap:1rem;background:var(--ink);color:#fff;text-decoration:none;border-radius:var(--radius);padding:1.5rem;transition:transform .15s}
-.contact a.tile:hover{transform:translateY(-2px)}
-.tile .ico{width:52px;height:52px;flex:none;border-radius:50%;background:var(--gold);display:grid;place-items:center}
-.tile .ico svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.tile small{display:block;color:#aaa;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}
-.tile strong{font-size:1.15rem;font-weight:600;word-break:break-word}
+  /* About */
+  .about-grid{display:grid;gap:2.5rem;align-items:start}
+  .values{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
+  .values li{
+    display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+    border-radius:20px;padding:1.1rem 1.25rem;box-shadow:var(--shadow)
+  }
+  .values strong{display:block;font-weight:500;letter-spacing:-.01em}
+  .values span{color:var(--ink-2);font-size:.93rem}
 
-footer{background:#0e0f13;color:#8f8f8f;padding:2rem 0 6rem;font-size:.88rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
-footer a{color:#cfcfcf}
-@media (min-width:860px){footer{padding-bottom:2rem}}
+  /* Visit */
+  .visit-grid{display:grid;gap:1rem;margin-top:3rem}
+  .map-card{
+    min-height:260px;padding:0;display:flex;flex-direction:column;justify-content:flex-end;
+    background:
+      linear-gradient(transparent 0 0),
+      repeating-linear-gradient(0deg,rgba(22,21,15,.035) 0 1px,transparent 1px 44px),
+      repeating-linear-gradient(90deg,rgba(22,21,15,.035) 0 1px,transparent 1px 44px),
+      radial-gradient(70% 60% at 50% 40%,#f5ecdc,#fbf9f5);
+  }
+  .pin{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%)}
+  .pin::before{
+    content:"";position:absolute;left:50%;top:50%;width:90px;height:90px;transform:translate(-50%,-50%);
+    border-radius:50%;background:rgba(201,164,106,.18);animation:pulse 3s ease-out infinite
+  }
+  @keyframes pulse{0%{transform:translate(-50%,-50%) scale(.4);opacity:1}100%{transform:translate(-50%,-50%) scale(1.4);opacity:0}}
+  .map-foot{position:relative;margin:1rem;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .map-foot address{font-style:normal;font-size:.95rem}
+  dl.rows{margin:1.25rem 0 0;display:grid;gap:0}
+  dl.rows div{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-top:1px solid var(--line);font-size:.95rem}
+  dl.rows dt{color:var(--muted)}
+  dl.rows dd{margin:0;text-align:right}
 
-/* Mobile sticky call bar */
-.mobile-call{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(20,22,28,.97);border-top:1px solid rgba(201,162,74,.3)}
-.mobile-call a{display:flex;justify-content:center;align-items:center;gap:.5rem;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:.9rem;border-radius:999px}
-.mobile-call svg{width:20px;height:20px}
-@media (min-width:860px){.mobile-call{display:none}}
+  /* Contact */
+  .contact{padding-bottom:6.5rem;overflow:hidden}
+  .contact .card{max-width:720px;margin:2.5rem auto 0;text-align:center;padding:2.5rem 1.5rem}
+  .contact-list{display:grid;gap:.75rem;margin:2rem 0 0}
+  .contact-list a{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;text-decoration:none;
+    border:1px solid var(--line);border-radius:18px;padding:1rem 1.15rem;background:var(--bg);transition:background .2s
+  }
+  .contact-list a:hover{background:#fff}
+  .contact-list .k{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:left}
+  .contact-list .v{font-weight:500;letter-spacing:-.01em;word-break:break-word;text-align:left}
 
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  footer{border-top:1px solid var(--line);padding:2rem 1.25rem 6.5rem;font-size:.82rem;color:var(--muted)}
+  footer .wrap{display:flex;flex-direction:column;gap:.5rem;align-items:center;text-align:center}
+
+  /* Mobile call bar */
+  .callbar{
+    position:fixed;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:55;
+    display:flex;transform:translateY(140%);transition:transform .4s var(--ease)
+  }
+  .callbar.show{transform:none}
+  .callbar .btn{flex:1;min-height:54px}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .pin::before{animation:none}
+    .callbar{transition:none}
+  }
+
+  @media (min-width:640px){
+    .cta-row{flex-direction:row}
+    .bento{grid-template-columns:repeat(2,1fr)}
+    .card.feature{grid-column:span 2}
+  }
+  @media (min-width:900px){
+    section{padding:7.5rem 2rem}
+    .hero{padding:7rem 2rem 5rem}
+    .links{display:flex}
+    .bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(220px,auto)}
+    .card.feature{grid-column:span 2;grid-row:span 2;padding:2.5rem}
+    .card.feature h3{font-size:2.1rem}
+    .about-grid{grid-template-columns:1fr 1fr;gap:4rem}
+    .visit-grid{grid-template-columns:1.4fr 1fr}
+    .callbar{display:none}
+    footer{padding-bottom:2rem}
+  }
 </style>
 </head>
 <body>
 
-<div class="preview" id="preview" role="note">
+<div class="notice" id="notice" role="region" aria-label="Preview notice">
   Free redesign preview by an independent web designer. Not the official Crown Barbers website.
-  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">&times;</button>
+  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('notice').remove()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
 </div>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Crown Barbers home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h24l2-14-7 5-7-9-7 9-7-5z" fill="#c9a24a"/><rect x="4" y="25.5" width="24" height="3" rx="1" fill="#c9a24a"/></svg>
+<header class="site" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Crown Barbers, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16150f" stroke-width="1.5" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 10H5L3 8z"/></svg>
+      </span>
       Crown Barbers
     </a>
-    <nav class="main" aria-label="Main">
-      <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#visit">Find us</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <a class="call" href="tel:+441375402202" aria-label="Call Crown Barbers on 01375 402202">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span>01375 402202</span>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-dark btn-sm" href="tel:+441375402202" aria-label="Call Crown Barbers on 01375 402202">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      Call
     </a>
-  </div>
+  </nav>
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wash a" aria-hidden="true"></div>
+    <div class="wash b" aria-hidden="true"></div>
+    <div class="wash c" aria-hidden="true"></div>
     <div class="wrap">
-      <span class="eyebrow">Barber shop &middot; Lodge Lane, Grays</span>
-      <h1>Sharp cuts, <em>right here</em> in Grays.</h1>
-      <p class="lead">Crown Barbers is your local barber shop at 71 Lodge Lane. Pop in or give us a ring to find out when we can fit you in.</p>
-      <a class="btn" href="tel:+441375402202">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-        Call to book: 01375 402202
-      </a>
-      <span class="sub">Or find us at <a href="https://www.google.com/maps/search/?api=1&amp;query=71+Lodge+Lane%2C+Grays%2C+RM17+5RZ" target="_blank" rel="noopener">71 Lodge Lane, RM17 5RZ</a></span>
+      <p class="eyebrow reveal">Barber shop · Grays, Essex</p>
+      <h1 id="hero-title" class="reveal">A sharp cut, <em>right on</em> Lodge Lane.</h1>
+      <p class="sub reveal">Crown Barbers is your local barber in Grays. Give us a ring to book your next cut.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-dark" href="tel:+441375402202">Call 01375 402202</a>
+        <a class="btn btn-ghost" href="#visit">Find the shop</a>
+      </div>
+      <div class="hero-meta reveal">
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          71 Lodge Lane, Grays RM17 5RZ
+        </span>
+      </div>
+      <div class="hero-card reveal" aria-hidden="true">
+        <svg class="pole" viewBox="0 0 200 200" fill="none" stroke="#16150f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="70" cy="140" r="22"/>
+          <circle cx="130" cy="140" r="22"/>
+          <path d="M86 124L150 40M114 124L50 40"/>
+          <circle cx="100" cy="100" r="2.5" fill="#16150f"/>
+          <path d="M60 30l10 8 10-14 10 14 10-8-4 18H64z" stroke="#c9a46a" transform="translate(30 -10)"/>
+        </svg>
+        <span class="tag">Crown Barbers · Grays</span>
+      </div>
     </div>
   </section>
 
-  <section id="services" aria-labelledby="services-h">
+  <section id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <span class="kicker">What we do</span>
-      <h2 id="services-h">Barbering, done properly</h2>
-      <p class="intro">Whether you want a quick tidy-up or a complete change of style, tell us what you're after and we'll take it from there.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
-          <h3>Haircuts</h3>
-          <p>Classic and modern men's cuts, from a short back and sides to something longer on top.</p>
+      <div class="center">
+        <p class="eyebrow reveal">Services</p>
+        <h2 id="services-title" class="reveal">Everyday barbering, done properly.</h2>
+        <p class="lead reveal" style="margin-top:1rem">The classic barber's chair, close to home. Call the shop to check what's on offer and to book a time that suits you.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card feature reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.1 15.9L20 4M15.9 15.9L4 4"/></svg>
+          </div>
+          <h3>Men's haircuts</h3>
+          <p>Whether you want a tidy-up or a fresh new look, tell us how you like it and we'll take it from there. Not sure what to go for? Just ask in the chair.</p>
         </article>
-        <article class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M7 7h10M10 2v5M14 2v5"/></svg></div>
-          <h3>Fades &amp; clipper work</h3>
-          <p>Clean, blended fades and clipper cuts, finished neatly around the ears and neckline.</p>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16h12"/><path d="M8 12h8"/><path d="M10 8h4"/></svg>
+          </div>
+          <h3>Fades &amp; tapers</h3>
+          <p>Clean, blended sides and back to keep your cut looking sharp.</p>
         </article>
-        <article class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9c0 6 3 11 7 11s7-5 7-11"/><path d="M9 13c1 1 2 1.5 3 1.5s2-.5 3-1.5"/></svg></div>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9c0 6 2.7 10 6 10s6-4 6-10"/><path d="M9 13c1 .7 2 1 3 1s2-.3 3-1"/></svg>
+          </div>
           <h3>Beard trims</h3>
-          <p>Shaping and tidying so your beard looks deliberate, not just grown out.</p>
+          <p>Shape, line-up and tidy your beard so it sits just right.</p>
         </article>
-        <article class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21H3z"/><path d="M14 6l4 4"/></svg></div>
-          <h3>Shaves &amp; line-ups</h3>
-          <p>Crisp edges and a clean finish to sharpen up any cut.</p>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+          </div>
+          <h3>Regular tidy-ups</h3>
+          <p>Pop back between cuts to keep things neat around the edges.</p>
+        </article>
+
+        <article class="card cta reveal">
+          <div>
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            </div>
+            <h3>Book your chair</h3>
+            <p>The quickest way to get booked in is a quick phone call.</p>
+          </div>
+          <a class="btn btn-dark btn-sm" href="tel:+441375402202">Call to book</a>
         </article>
       </div>
-      <p class="note">Services and availability can vary, so please <a href="tel:+441375402202">call 01375 402202</a> to check before you visit.</p>
+      <p class="note reveal">Please call for the full list of services and current prices.</p>
     </div>
   </section>
 
-  <section class="about" id="about" aria-labelledby="about-h">
+  <section id="about" aria-labelledby="about-title">
     <div class="wrap about-grid">
       <div>
-        <span class="kicker">About us</span>
-        <h2 id="about-h">Your barber on Lodge Lane</h2>
-        <p>Crown Barbers is a neighbourhood barber shop in Grays, just off the beaten track at 71 Lodge Lane. It's the kind of place you can walk to, sit down, and leave looking sharper than when you came in.</p>
-        <p>We keep things straightforward: listen to what you want, cut it with care, and make sure you're happy before you go.</p>
-        <ul class="points">
-          <li>Local to Grays and the RM17 area</li>
-          <li>Easy to reach by phone or email</li>
-          <li>Friendly advice on what suits you</li>
-        </ul>
+        <p class="eyebrow reveal">About</p>
+        <h2 id="about-title" class="reveal">Your neighbourhood barber in Grays.</h2>
+        <p class="lead reveal" style="margin-top:1.25rem">Crown Barbers sits on Lodge Lane in Grays, a straightforward local barber shop for anyone who wants to walk out looking and feeling sharper than when they walked in.</p>
+        <p class="lead reveal" style="margin-top:1rem">No fuss, no jargon. Have a chat about what you're after, sit back and let us look after the rest.</p>
       </div>
-      <div class="emblem" aria-hidden="true">
-        <div>
-          <svg viewBox="0 0 32 32"><path d="M4 24h24l2-14-7 5-7-9-7 9-7-5z" fill="#c9a24a"/><rect x="4" y="25.5" width="24" height="3" rx="1" fill="#c9a24a"/></svg>
-          <strong>Crown Barbers</strong>
-          <span>Grays &middot; Essex</span>
-        </div>
-      </div>
+      <ul class="values">
+        <li class="reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <div><strong>Local to Grays</strong><span>Easy to reach on Lodge Lane, RM17.</span></div>
+        </li>
+        <li class="reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div><strong>Cut the way you want it</strong><span>Tell us what you like and we'll listen.</span></div>
+        </li>
+        <li class="reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          </div>
+          <div><strong>Simple to book</strong><span>One call and you're in the diary.</span></div>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section id="visit" aria-labelledby="visit-h">
+  <section id="visit" aria-labelledby="visit-title">
     <div class="wrap">
-      <span class="kicker">Hours &amp; location</span>
-      <h2 id="visit-h">Come and see us</h2>
+      <div class="center">
+        <p class="eyebrow reveal">Hours &amp; location</p>
+        <h2 id="visit-title" class="reveal">Come and see us.</h2>
+      </div>
       <div class="visit-grid">
-        <div class="panel">
-          <h3>Address</h3>
-          <address>Crown Barbers<br>71 Lodge Lane<br>Grays<br>RM17 5RZ</address>
-          <a class="link-btn" href="https://www.google.com/maps/search/?api=1&amp;query=71+Lodge+Lane%2C+Grays%2C+RM17+5RZ" target="_blank" rel="noopener">Open in Google Maps &rarr;</a>
-          <div class="map-art" role="img" aria-label="Illustrative map pin marking 71 Lodge Lane"></div>
+        <div class="card map-card reveal">
+          <div class="pin" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff" stroke="#16150f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="position:relative"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5" fill="#c9a46a" stroke="none"/></svg>
+          </div>
+          <div class="map-foot">
+            <address>
+              <strong style="font-weight:500">Crown Barbers</strong><br>
+              71 Lodge Lane, Grays, RM17 5RZ
+            </address>
+            <a class="btn btn-dark btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=71%20Lodge%20Lane%2C%20Grays%2C%20RM17%205RZ" target="_blank" rel="noopener">Get directions</a>
+          </div>
         </div>
-        <div class="panel">
-          <h3>Opening hours</h3>
-          <p>Our opening times may change through the week and over bank holidays. The quickest way to check when we're open, or whether there's a chair free, is to give us a call.</p>
-          <a class="link-btn" href="tel:+441375402202">Call 01375 402202</a>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Opening times</h3>
+          <p>Opening hours can change, so please give us a call before you head over and we'll let you know when we're open.</p>
+          <dl class="rows">
+            <div><dt>Phone</dt><dd><a href="tel:+441375402202">01375 402202</a></dd></div>
+            <div><dt>Address</dt><dd>71 Lodge Lane, RM17 5RZ</dd></div>
+            <div><dt>Town</dt><dd>Grays, Essex</dd></div>
+          </dl>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact" aria-labelledby="contact-h">
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wash a" aria-hidden="true" style="top:auto;bottom:-260px"></div>
     <div class="wrap">
-      <span class="kicker">Get in touch</span>
-      <h2 id="contact-h">Book your next cut</h2>
-      <p class="intro">Phone is best for bookings and same-day questions. For anything else, drop us an email.</p>
-      <div class="contact-grid">
-        <a class="tile" href="tel:+441375402202">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-          <span><small>Call us</small><strong>01375 402202</strong></span>
-        </a>
-        <a class="tile" href="mailto:info@crownbarbers.co.uk">
-          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
-          <span><small>Email us</small><strong>info@crownbarbers.co.uk</strong></span>
-        </a>
+      <div class="center">
+        <p class="eyebrow reveal">Contact</p>
+        <h2 id="contact-title" class="reveal">Ready for a fresh cut?</h2>
+        <p class="lead reveal" style="margin-top:1rem">Call the shop to book, or drop us an email with any questions.</p>
+      </div>
+      <div class="card reveal">
+        <a class="btn btn-dark" href="tel:+441375402202" style="width:100%;max-width:320px">Call 01375 402202</a>
+        <div class="contact-list">
+          <a href="tel:+441375402202">
+            <span><span class="k">Phone</span><br><span class="v">+44 1375 402202</span></span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="mailto:info@crownbarbers.co.uk">
+            <span><span class="k">Email</span><br><span class="v">info@crownbarbers.co.uk</span></span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=71%20Lodge%20Lane%2C%20Grays%2C%20RM17%205RZ" target="_blank" rel="noopener">
+            <span><span class="k">Visit</span><br><span class="v">71 Lodge Lane, Grays, RM17 5RZ</span></span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; <span id="yr">2026</span> Crown Barbers &middot; 71 Lodge Lane, Grays, RM17 5RZ</span>
-    <span><a href="tel:+441375402202">01375 402202</a> &middot; <a href="mailto:info@crownbarbers.co.uk">info@crownbarbers.co.uk</a></span>
+    <span>Crown Barbers · 71 Lodge Lane, Grays, RM17 5RZ · <a href="tel:+441375402202">01375 402202</a></span>
+    <span>&copy; <span id="yr">2026</span> Crown Barbers</span>
   </div>
 </footer>
 
-<div class="mobile-call">
-  <a href="tel:+441375402202">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    Tap to call Crown Barbers
+<div class="callbar" id="callbar">
+  <a class="btn btn-dark" href="tel:+441375402202" aria-label="Call Crown Barbers on 01375 402202">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    Tap to call 01375 402202
   </a>
 </div>
 
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+  (function(){
+    var header=document.querySelector('header.site'),bar=document.getElementById('callbar');
+    function onScroll(){var y=window.scrollY;header.classList.toggle('scrolled',y>8);bar.classList.toggle('show',y>500);}
+    window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+    document.getElementById('yr').textContent=new Date().getFullYear();
+    var els=document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
 </body>
 </html>

@@ -2,18 +2,18 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Soul Street | Restaurant on Main Road, Sidcup</title>
-<meta name="description" content="Soul Street is a restaurant at 87 Main Road, Sidcup, DA14 6ND. Call +44 20 3340 0627 to book a table or ask about today's menu.">
-<meta name="theme-color" content="#2a1420">
-<meta property="og:type" content="restaurant">
+<meta name="description" content="Soul Street is a restaurant at 87 Main Road, Sidcup, DA14 6ND. Call +44 20 3340 0627 to book a table, ask about the menu or check today's opening times.">
+<meta name="theme-color" content="#fbf8f4">
+<meta property="og:type" content="restaurant.restaurant">
 <meta property="og:title" content="Soul Street | Restaurant in Sidcup">
 <meta property="og:description" content="A neighbourhood restaurant at 87 Main Road, Sidcup. Call +44 20 3340 0627 to book.">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="Soul Street">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,251 +30,463 @@
 }
 </script>
 <style>
-:root{
-  --plum:#2a1420;
-  --plum-2:#3d1d2e;
-  --gold:#e8a83a;
-  --gold-2:#f4c56a;
-  --rust:#c4532f;
-  --cream:#fbf4e8;
-  --ink:#24171d;
-  --muted:#6b5660;
-  --radius:18px;
-  --max:1120px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:1.0625rem}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
-h2{font-size:clamp(1.9rem,4.5vw,2.75rem)}
-h3{font-size:1.3rem}
-p{margin:0 0 1em}
-a{color:inherit}
-img{max-width:100%;display:block}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
-.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--plum);padding:.6rem 1rem;z-index:100;font-weight:600}
-.skip:focus{left:1rem;top:1rem}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+  :root{
+    --bg:#fbf8f4;
+    --ink:#16130f;
+    --ink-2:#4a443d;
+    --muted:#857c71;
+    --line:rgba(22,19,15,.08);
+    --card:#ffffff;
+    --accent:#e9c9a6;
+    --accent-2:#f3dcc4;
+    --accent-3:#efd3c9;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(22,19,15,.03), 0 24px 60px -24px rgba(60,40,20,.14);
+    --max:1120px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-weight:400;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img,svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+  .skip{position:absolute;left:-9999px;top:0}
+  .skip:focus{left:12px;top:12px;z-index:100;background:#fff;padding:10px 16px;border-radius:999px}
 
-/* Preview banner */
-.preview{background:#111;color:#f2f2f2;font-size:.8125rem;padding:.4rem 2.75rem .4rem 1rem;text-align:center;position:relative}
-.preview button{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);background:none;border:0;color:#f2f2f2;font-size:1.25rem;line-height:1;cursor:pointer;padding:.25rem .5rem}
+  /* Preview banner */
+  .notice{
+    position:relative;z-index:60;background:#f1ebe3;color:var(--ink-2);
+    font-size:12.5px;line-height:1.4;padding:9px 44px 9px 16px;text-align:center;
+    border-bottom:1px solid var(--line);
+  }
+  .notice button{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:30px;height:30px;border:0;background:transparent;border-radius:999px;
+    cursor:pointer;color:var(--ink-2);display:grid;place-items:center;
+  }
+  .notice button:hover{background:rgba(22,19,15,.06)}
+  .notice[hidden]{display:none}
 
-/* Header */
-header.site{position:sticky;top:0;z-index:50;background:rgba(42,20,32,.96);backdrop-filter:saturate(140%) blur(8px);color:var(--cream);border-bottom:1px solid rgba(232,168,58,.25)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
-.logo{font-family:Fraunces,serif;font-weight:800;font-size:1.5rem;text-decoration:none;letter-spacing:-.02em}
-.logo span{color:var(--gold)}
-.links{display:none;gap:1.6rem;list-style:none;margin:0;padding:0}
-.links a{text-decoration:none;font-weight:500;font-size:.95rem;opacity:.9}
-.links a:hover{color:var(--gold-2);opacity:1}
-@media (min-width:820px){.links{display:flex}}
-.btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:none;border-radius:999px;padding:.8rem 1.4rem;transition:transform .15s ease,background .15s ease;border:2px solid transparent}
-.btn:hover{transform:translateY(-1px)}
-.btn-gold{background:var(--gold);color:var(--plum)}
-.btn-gold:hover{background:var(--gold-2)}
-.btn-ghost{border-color:rgba(251,244,232,.5);color:var(--cream)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
-.btn-sm{padding:.55rem 1rem;font-size:.95rem}
-.btn svg{width:18px;height:18px;flex:none}
+  /* Background washes */
+  .wash{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .wash span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75}
+  .wash .a{width:560px;height:560px;background:var(--accent-2);top:-160px;left:50%;transform:translateX(-80%)}
+  .wash .b{width:460px;height:460px;background:var(--accent-3);top:40px;left:50%;transform:translateX(10%);opacity:.6}
+  .wash .c{width:380px;height:380px;background:#f6ead8;top:320px;left:50%;transform:translateX(-30%);opacity:.7}
 
-/* Hero */
-.hero{position:relative;overflow:hidden;background:var(--plum);color:var(--cream);padding:clamp(4rem,12vw,8rem) 0 clamp(4.5rem,12vw,7.5rem)}
-.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
-.hero::before{width:min(70vw,620px);aspect-ratio:1;right:-12%;top:-20%;background:radial-gradient(circle at 35% 35%,var(--gold) 0%,var(--rust) 45%,transparent 70%);opacity:.55}
-.hero::after{width:min(50vw,420px);aspect-ratio:1;left:-10%;bottom:-30%;background:radial-gradient(circle,var(--plum-2) 0%,transparent 70%);opacity:.9}
-.hero .wrap{position:relative;z-index:1}
-.eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-bottom:1rem}
-.hero h1{font-size:clamp(2.8rem,9vw,5.6rem);max-width:12ch;font-weight:800}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero p.lead{font-size:clamp(1.1rem,2.4vw,1.3rem);max-width:36ch;opacity:.92;margin-bottom:2rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
-.hero-note{margin-top:1.4rem;font-size:.95rem;opacity:.8}
-.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--gold) 0 40px,var(--rust) 40px 80px,var(--plum-2) 80px 120px)}
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,248,244,.78);backdrop-filter:saturate(160%) blur(16px);
+    -webkit-backdrop-filter:saturate(160%) blur(16px);
+    border-bottom:1px solid transparent;transition:border-color .3s;
+  }
+  header.site.scrolled{border-bottom-color:var(--line)}
+  .bar{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:17px}
+  .brand-mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent-3));display:grid;place-items:center}
+  nav.links{display:none;gap:28px;font-size:14px;color:var(--ink-2)}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--ink)}
+  @media(min-width:860px){nav.links{display:flex}}
 
-/* Sections */
-section{padding:clamp(3.5rem,9vw,6rem) 0}
-.section-intro{max-width:60ch;color:var(--muted);margin-bottom:2.5rem}
-.grid{display:grid;gap:1.25rem}
-@media (min-width:700px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:1fr 1fr}}
-.card{background:#fff;border-radius:var(--radius);padding:1.75rem;box-shadow:0 1px 0 rgba(42,20,32,.06),0 10px 30px -18px rgba(42,20,32,.35);border-top:5px solid var(--gold)}
-.card:nth-child(2){border-top-color:var(--rust)}
-.card:nth-child(3){border-top-color:var(--plum-2)}
-.card p{color:var(--muted);margin:0}
-.icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--cream);color:var(--rust);margin-bottom:1rem}
-.icon svg{width:24px;height:24px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:999px;font:inherit;font-weight:500;font-size:15px;letter-spacing:-.005em;
+    text-decoration:none;padding:13px 22px;min-height:46px;cursor:pointer;
+    transition:transform .2s ease, background .2s ease, box-shadow .2s ease, border-color .2s;
+    white-space:nowrap;
+  }
+  .btn-dark{background:var(--ink);color:#fff;border:1px solid var(--ink);box-shadow:0 10px 30px -12px rgba(22,19,15,.45)}
+  .btn-dark:hover{transform:translateY(-1px);background:#2a251f}
+  .btn-ghost{background:rgba(255,255,255,.6);color:var(--ink);border:1px solid rgba(22,19,15,.14)}
+  .btn-ghost:hover{border-color:rgba(22,19,15,.3);background:#fff}
+  .btn-sm{padding:9px 16px;min-height:40px;font-size:14px}
+  .btn svg{width:16px;height:16px}
 
-/* About */
-.about{background:var(--plum-2);color:var(--cream)}
-.about .section-intro{color:rgba(251,244,232,.8)}
-.about-art{border-radius:var(--radius);min-height:280px;background:
-  radial-gradient(circle at 30% 30%,var(--gold) 0 18%,transparent 19%),
-  radial-gradient(circle at 70% 65%,var(--rust) 0 24%,transparent 25%),
-  radial-gradient(circle at 75% 20%,var(--gold-2) 0 8%,transparent 9%),
-  linear-gradient(135deg,#4a2438,#2a1420);display:flex;align-items:flex-end;padding:1.5rem}
-.about-art span{font-family:Fraunces,serif;font-size:clamp(2rem,6vw,3.2rem);font-weight:800;font-style:italic;color:var(--cream);line-height:1}
-.about-copy p{color:rgba(251,244,232,.88)}
-@media (min-width:700px){.about .grid-2{align-items:center;gap:3rem}}
+  /* Layout */
+  main{position:relative}
+  section{position:relative;padding:96px 20px}
+  .wrap{max-width:var(--max);margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 18px;
+  }
+  h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.035em;line-height:1.08}
+  h2{font-size:clamp(32px,6vw,48px);font-weight:300;max-width:16ch}
+  .lead{color:var(--ink-2);font-size:17px;max-width:54ch;margin:20px 0 0}
+  .center{text-align:center}
+  .center h2,.center .lead{margin-left:auto;margin-right:auto}
 
-/* Visit */
-.info{background:#fff;border-radius:var(--radius);padding:1.75rem;box-shadow:0 10px 30px -18px rgba(42,20,32,.35)}
-.info dl{margin:0}
-.info dt{font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-top:1.1rem}
-.info dt:first-child{margin-top:0}
-.info dd{margin:.25rem 0 0;font-size:1.1rem}
-.info a{color:var(--plum);font-weight:600}
-.map-card{border-radius:var(--radius);background:
-  linear-gradient(0deg,rgba(42,20,32,.82),rgba(42,20,32,.55)),
-  repeating-linear-gradient(0deg,transparent 0 38px,rgba(232,168,58,.25) 38px 40px),
-  repeating-linear-gradient(90deg,transparent 0 38px,rgba(232,168,58,.25) 38px 40px),
-  var(--plum);color:var(--cream);padding:2rem;display:flex;flex-direction:column;justify-content:center;min-height:260px}
-.pin{width:48px;height:48px;color:var(--gold);margin-bottom:1rem}
+  /* Hero */
+  .hero{padding:96px 20px 88px;text-align:center;overflow:hidden}
+  .hero .pill{
+    display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;
+    background:rgba(255,255,255,.7);border:1px solid var(--line);font-size:13px;color:var(--ink-2);
+    margin-bottom:28px;
+  }
+  .dot{width:6px;height:6px;border-radius:50%;background:#c79a6b}
+  .hero h1{font-size:clamp(46px,11vw,96px);font-weight:300;letter-spacing:-.05em;max-width:12ch;margin:0 auto}
+  .hero h1 em{font-style:normal;font-weight:500}
+  .hero p.sub{font-size:clamp(17px,2.4vw,20px);color:var(--ink-2);max-width:40ch;margin:26px auto 0}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:40px}
+  .hero .meta{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-size:14px;color:var(--muted)}
+  .hero .meta span{display:inline-flex;align-items:center;gap:8px}
+  .hero .meta svg{width:16px;height:16px}
 
-/* Contact */
-.contact{background:var(--gold);color:var(--plum);text-align:center}
-.contact h2{font-size:clamp(2rem,6vw,3.4rem)}
-.contact p{max-width:46ch;margin:0 auto 1.8rem;font-size:1.1rem}
-.big-phone{display:inline-block;font-family:Fraunces,serif;font-weight:800;font-size:clamp(1.8rem,6vw,3rem);color:var(--plum);text-decoration:none;border-bottom:4px solid var(--plum);margin-bottom:1.6rem}
-.btn-plum{background:var(--plum);color:var(--cream)}
-.btn-plum:hover{background:var(--plum-2)}
+  /* Cards / bento */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:30px;position:relative;overflow:hidden;
+  }
+  .icon{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#fbf3ea,#f6e6d6);border:1px solid rgba(199,154,107,.18);
+    margin-bottom:22px;color:var(--ink);
+  }
+  .icon svg{width:20px;height:20px}
+  .card h3{font-size:22px;font-weight:500;letter-spacing:-.025em}
+  .card p{color:var(--ink-2);margin:10px 0 0;font-size:15.5px}
+  .bento{display:grid;gap:16px;margin-top:56px;grid-template-columns:1fr}
+  @media(min-width:760px){
+    .bento{grid-template-columns:repeat(6,1fr)}
+    .bento .w4{grid-column:span 4}
+    .bento .w2{grid-column:span 2}
+    .bento .w3{grid-column:span 3}
+  }
+  .feature{min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(160deg,#fff 40%,#fbf1e6)}
+  .feature .glow{position:absolute;width:320px;height:320px;border-radius:50%;background:var(--accent-2);filter:blur(60px);opacity:.7;top:-120px;right:-80px}
+  .feature h3{font-size:clamp(26px,4vw,34px);font-weight:400;max-width:16ch;position:relative}
+  .feature p{position:relative;max-width:46ch}
+  .feature .link{position:relative;margin-top:22px;display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;text-decoration:none}
+  .feature .link:hover{text-decoration:underline;text-underline-offset:4px}
 
-footer{background:var(--plum);color:rgba(251,244,232,.75);padding:2rem 0;font-size:.9rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
-footer a{color:var(--gold-2)}
+  /* About */
+  .about-grid{display:grid;gap:40px;align-items:center}
+  @media(min-width:860px){.about-grid{grid-template-columns:1.1fr .9fr;gap:72px}}
+  .art{
+    aspect-ratio:4/5;border-radius:28px;border:1px solid var(--line);box-shadow:var(--shadow);
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(60% 50% at 30% 25%, #f6dcc2 0%, transparent 70%),
+      radial-gradient(55% 45% at 75% 70%, #efcfc4 0%, transparent 70%),
+      linear-gradient(180deg,#fffaf4,#f7ece0);
+  }
+  .art::before,.art::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(22,19,15,.07)}
+  .art::before{width:70%;aspect-ratio:1;left:15%;top:18%}
+  .art::after{width:46%;aspect-ratio:1;left:27%;top:30%;background:rgba(255,255,255,.55);backdrop-filter:blur(4px)}
+  .art .tag{
+    position:absolute;left:20px;bottom:20px;right:20px;z-index:2;
+    background:rgba(255,255,255,.82);backdrop-filter:blur(10px);border:1px solid var(--line);
+    border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;font-size:14px;color:var(--ink-2)
+  }
+  .art .tag strong{display:block;color:var(--ink);font-weight:600;font-size:15px}
+  .art .tag svg{width:22px;height:22px;flex:none}
+  .points{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
+  .points li{display:flex;gap:14px;align-items:flex-start;color:var(--ink-2);font-size:15.5px}
+  .points svg{width:20px;height:20px;flex:none;margin-top:2px;color:#a87a4f}
 
-/* Mobile floating call */
-.fab{position:fixed;right:1rem;bottom:1rem;z-index:60;box-shadow:0 10px 25px -8px rgba(0,0,0,.5)}
-@media (min-width:820px){.fab{display:none}}
+  /* Visit */
+  .visit{display:grid;gap:16px;margin-top:56px}
+  @media(min-width:860px){.visit{grid-template-columns:1fr 1fr}}
+  .row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+  .row:first-of-type{border-top:0;padding-top:0}
+  .row svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--ink-2)}
+  .row .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .row .v{font-size:17px;margin-top:4px}
+  .row a.v{text-decoration:none}
+  .row a.v:hover{text-decoration:underline;text-underline-offset:4px}
+  .map{
+    min-height:320px;display:flex;flex-direction:column;justify-content:space-between;
+    background:
+      linear-gradient(rgba(22,19,15,.045) 1px, transparent 1px) 0 0/28px 28px,
+      linear-gradient(90deg, rgba(22,19,15,.045) 1px, transparent 1px) 0 0/28px 28px,
+      linear-gradient(160deg,#fff,#fbf1e6);
+  }
+  .pin{
+    width:64px;height:64px;border-radius:50%;margin:30px auto;display:grid;place-items:center;
+    background:#fff;border:1px solid var(--line);box-shadow:0 0 0 14px rgba(233,201,166,.28),0 0 0 32px rgba(233,201,166,.14),var(--shadow)
+  }
+  .pin svg{width:24px;height:24px}
+  .map .addr{font-size:22px;letter-spacing:-.02em;font-weight:400;line-height:1.3}
+  .map .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+  /* Contact */
+  .contact{
+    text-align:center;padding:72px 28px;border-radius:32px;
+    background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.7));
+  }
+  .contact .glow{position:absolute;width:520px;height:520px;border-radius:50%;background:var(--accent-2);filter:blur(90px);opacity:.55;left:50%;top:-260px;transform:translateX(-50%)}
+  .contact > *{position:relative}
+  .contact h2{margin:0 auto;max-width:14ch}
+  .contact .phone{display:inline-block;margin-top:28px;font-size:clamp(28px,6vw,44px);font-weight:300;letter-spacing:-.03em;text-decoration:none}
+  .contact .phone:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+  .contact .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+
+  footer{padding:48px 20px 64px;color:var(--muted);font-size:13.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;border-top:1px solid var(--line);padding-top:28px}
+
+  /* Mobile call bar */
+  .callbar{
+    position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:40;
+    display:flex;gap:8px;padding:8px;border-radius:999px;background:rgba(255,255,255,.9);
+    backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .callbar .btn{flex:1}
+  @media(min-width:760px){.callbar{display:none}}
+  @media(max-width:759px){footer{padding-bottom:110px}}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn{transition:none}
+  }
+  @media(max-width:480px){
+    section{padding:76px 18px}
+    .hero{padding:72px 18px 72px}
+    .card{padding:24px}
+    .hero .ctas .btn{width:100%}
+  }
 </style>
 </head>
 <body>
 
-<div class="preview" id="preview" role="note">
+<div class="notice" id="notice" role="region" aria-label="Preview notice">
   Free redesign preview by an independent web designer. Not the official Soul Street website.
-  <button type="button" aria-label="Dismiss this notice" onclick="document.getElementById('preview').remove()">&times;</button>
+  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('notice').hidden=true">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
 </div>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap nav">
-    <a href="#top" class="logo" aria-label="Soul Street, back to top">Soul<span>Street</span></a>
-    <nav aria-label="Main">
-      <ul class="links">
-        <li><a href="#food">Eat with us</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#visit">Visit</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+<header class="site" id="top">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Soul Street, back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16130f" stroke-width="1.6" stroke-linecap="round"><path d="M4 18c4-8 12-4 16-12"/></svg>
+      </span>
+      Soul Street
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#dine">Dine with us</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="tel:+442033400627" aria-label="Call Soul Street on 020 3340 0627">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span>Call</span>
+    <a class="btn btn-dark btn-sm" href="tel:+442033400627" aria-label="Call Soul Street on +44 20 3340 0627">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      Call
     </a>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wash" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>
     <div class="wrap">
-      <span class="eyebrow">Restaurant &middot; Main Road, Sidcup</span>
-      <h1 id="hero-title">Good food with <em>soul</em>, right on Main Road.</h1>
-      <p class="lead">Soul Street is a neighbourhood restaurant in the heart of Sidcup. Pick up the phone, book your table and come hungry.</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="tel:+442033400627">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-          Book a table: 020 3340 0627
+      <div class="pill reveal"><span class="dot" aria-hidden="true"></span>Restaurant on Main Road, Sidcup</div>
+      <h1 id="hero-title" class="reveal d1">Good food, <em>right here</em> on Main Road.</h1>
+      <p class="sub reveal d2">Soul Street is your neighbourhood restaurant in Sidcup. Give us a ring to book a table.</p>
+      <div class="ctas reveal d3">
+        <a class="btn btn-dark" href="tel:+442033400627">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call to book a table
         </a>
+        <a class="btn btn-ghost" href="#visit">Find us</a>
       </div>
-      <p class="hero-note">87 Main Road, Sidcup, DA14 6ND</p>
+      <div class="meta reveal d3">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          87 Main Road, Sidcup DA14 6ND
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          020 3340 0627
+        </span>
+      </div>
     </div>
   </section>
-  <div class="stripe" aria-hidden="true"></div>
 
-  <section id="food" aria-labelledby="food-title">
+  <section id="dine" aria-labelledby="dine-title">
     <div class="wrap">
-      <h2 id="food-title">Eat with us</h2>
-      <p class="section-intro">Whether it's a quick bite, a catch-up with friends or a proper night out, give us a ring and we'll talk you through what's cooking today.</p>
-      <div class="grid grid-3">
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg></div>
-          <h3>Sit down &amp; dine</h3>
-          <p>Pull up a chair and let us look after you. Booking ahead by phone is the easiest way to make sure there's a table waiting.</p>
+      <div class="center">
+        <span class="eyebrow reveal">Dine with us</span>
+        <h2 id="dine-title" class="reveal d1">Everything you need, one call away.</h2>
+        <p class="lead reveal d2">The quickest way to plan your visit is to speak to the team directly. They can tell you what's cooking, when they're open and whether there's a table free.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card feature w4 reveal">
+          <div class="glow" aria-hidden="true"></div>
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v6M7 3v6M17 3c-1.7 0-3 2.2-3 5s1.3 4 3 4v9"/></svg>
+          </div>
+          <h3>Sit down and eat in</h3>
+          <p>Pull up a chair on Main Road and let the kitchen look after you. Ring ahead to reserve, especially at busier times.</p>
+          <a class="link" href="tel:+442033400627">Reserve by phone
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </article>
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
-          <h3>Bring the crew</h3>
-          <p>Planning something for a bigger group? Call us first so we can chat through numbers and dates with you.</p>
-        </article>
-        <article class="card">
-          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+
+        <article class="card w2 reveal d1">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          </div>
           <h3>Ask about the menu</h3>
-          <p>Want to know what's on today, or have a dietary requirement? The team will happily answer your questions over the phone.</p>
+          <p>Want to know what's on today, or have a dietary question? Call and ask; the team will happily talk you through it.</p>
+        </article>
+
+        <article class="card w3 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.5A5 5 0 0 1 21 19"/></svg>
+          </div>
+          <h3>Tables for groups</h3>
+          <p>Planning a get-together with family or friends? Get in touch early and talk through what you have in mind.</p>
+        </article>
+
+        <article class="card w3 reveal d1">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Check today's hours</h3>
+          <p>Opening times can change with the seasons and holidays, so a quick call before you set off is always worthwhile.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="about" id="about" aria-labelledby="about-title">
-    <div class="wrap grid grid-2">
-      <div class="about-art" aria-hidden="true"><span>Sidcup&rsquo;s<br>Soul Street</span></div>
-      <div class="about-copy">
-        <h2 id="about-title">A local spot on Main Road</h2>
-        <p>Soul Street sits at 87 Main Road in Sidcup, easy to find whether you're local or just passing through.</p>
-        <p>We think eating out should feel relaxed and welcoming: good food, a warm atmosphere and people who are glad to see you.</p>
-        <p>The quickest way to reach us is by phone. Call to book, check today's opening times or ask anything at all.</p>
+  <section id="about" aria-labelledby="about-title">
+    <div class="wash" aria-hidden="true"><span class="c" style="top:10%;transform:translateX(-90%)"></span></div>
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow reveal">About</span>
+        <h2 id="about-title" class="reveal d1">A local table in the heart of Sidcup.</h2>
+        <p class="lead reveal d2">Soul Street sits on Main Road, an easy stop whether you live nearby, work locally or are passing through. It's the kind of place you can drop into for a relaxed meal and come back to again.</p>
+        <ul class="points reveal d3">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>
+            Right on Main Road, Sidcup, DA14 6ND
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>
+            Bookings and enquiries handled personally by phone
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>
+            A friendly neighbourhood spot for any day of the week you're out
+          </li>
+        </ul>
+      </div>
+      <div class="art reveal d1" role="img" aria-label="Decorative illustration">
+        <div class="tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><strong>Soul Street</strong>87 Main Road, Sidcup</div>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="visit" aria-labelledby="visit-title">
     <div class="wrap">
-      <h2 id="visit-title">Hours &amp; location</h2>
-      <p class="section-intro">Opening times can change, so please give us a quick call before you set off.</p>
-      <div class="grid grid-2">
-        <div class="info">
-          <dl>
-            <dt>Address</dt>
-            <dd>87 Main Road<br>Sidcup<br>DA14 6ND</dd>
-            <dt>Opening hours</dt>
-            <dd>Please call to check today's opening times.</dd>
-            <dt>Phone</dt>
-            <dd><a href="tel:+442033400627">020 3340 0627</a></dd>
-          </dl>
+      <div class="center">
+        <span class="eyebrow reveal">Hours &amp; location</span>
+        <h2 id="visit-title" class="reveal d1">Come and find us.</h2>
+      </div>
+      <div class="visit">
+        <div class="card reveal">
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <div class="k">Opening hours</div>
+              <div class="v">Please call to check today's opening times.</div>
+            </div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <div>
+              <div class="k">Phone</div>
+              <a class="v" href="tel:+442033400627">+44 20 3340 0627</a>
+            </div>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div>
+              <div class="k">Address</div>
+              <address class="v" style="font-style:normal">87 Main Road<br>Sidcup<br>DA14 6ND</address>
+            </div>
+          </div>
         </div>
-        <div class="map-card">
-          <svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <h3>Find us on Main Road</h3>
-          <p>87 Main Road, Sidcup, DA14 6ND</p>
-          <div><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">Get directions<span class="sr-only" style="position:absolute;left:-9999px"> (opens Google Maps in a new tab)</span></a></div>
+
+        <div class="card map reveal d1">
+          <div class="pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <div>
+            <span class="eyebrow">Directions</span>
+            <p class="addr" style="margin:0">Soul Street<br>87 Main Road, Sidcup DA14 6ND</p>
+            <div class="actions">
+              <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">Open in Google Maps</a>
+              <a class="btn btn-ghost" href="tel:+442033400627">Call for directions</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact" aria-labelledby="contact-title">
+  <section id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 id="contact-title">Hungry? Give us a ring.</h2>
-      <p>For bookings, opening times, group enquiries or questions about the menu, call Soul Street directly.</p>
-      <a class="big-phone" href="tel:+442033400627">020 3340 0627</a>
-      <div><a class="btn btn-plum" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">87 Main Road, Sidcup, DA14 6ND</a></div>
+      <div class="card contact reveal">
+        <div class="glow" aria-hidden="true"></div>
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Book a table or just say hello.</h2>
+        <p class="lead" style="margin-left:auto;margin-right:auto">For reservations, menu questions or opening times, the team is a phone call away.</p>
+        <a class="phone" href="tel:+442033400627">020 3340 0627</a>
+        <div class="ctas">
+          <a class="btn btn-dark" href="tel:+442033400627">Call Soul Street</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
     </div>
   </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; <span id="yr">2026</span> Soul Street &middot; 87 Main Road, Sidcup, DA14 6ND</span>
-    <span><a href="tel:+442033400627">020 3340 0627</a></span>
+    <span>&copy; <span id="yr">2026</span> Soul Street &middot; 87 Main Road, Sidcup DA14 6ND</span>
+    <a href="tel:+442033400627" style="text-decoration:none">+44 20 3340 0627</a>
   </div>
 </footer>
 
-<a class="btn btn-gold fab" href="tel:+442033400627" aria-label="Call Soul Street now">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-  Call to book
-</a>
+<div class="callbar" aria-label="Quick actions">
+  <a class="btn btn-dark" href="tel:+442033400627">Call to book</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Soul+Street%2C+87+Main+Road%2C+Sidcup%2C+DA14+6ND" target="_blank" rel="noopener">Directions</a>
+</div>
 
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+  (function(){
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    var h = document.querySelector('header.site');
+    var onScroll = function(){ h.classList.toggle('scrolled', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
 </body>
 </html>

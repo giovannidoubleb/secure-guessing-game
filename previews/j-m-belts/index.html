@@ -2,26 +2,23 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>J&amp;M Belts | Car Repair, 72 Bridge Road, Grays RM17 6BZ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J&amp;M Belts | Car Repair, 72 Bridge Road, Grays RM17</title>
 <meta name="description" content="J&amp;M Belts, 72 Bridge Road, Grays, RM17 6BZ. Call 01375 375924 or 01375 373975, or email sales@jmbelts.com.">
-<link rel="canonical" href="https://www.jmbelts.com/">
-<meta name="theme-color" content="#16181b">
+<meta name="theme-color" content="#f7f9fb">
 <meta property="og:type" content="website">
-<meta property="og:title" content="J&amp;M Belts | Grays, Essex">
-<meta property="og:description" content="Local car repair business on Bridge Road, Grays. Call 01375 375924 or 01375 373975.">
-<meta property="og:url" content="https://www.jmbelts.com/">
+<meta property="og:title" content="J&amp;M Belts, Grays">
+<meta property="og:description" content="Car repair in Grays. Find us at 72 Bridge Road, RM17 6BZ, or call 01375 375924.">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="J&amp;M Belts">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AutoRepair",
   "name": "J&M Belts",
-  "url": "https://www.jmbelts.com/",
   "telephone": ["+44 1375 375924", "+44 1375 373975"],
   "email": "sales@jmbelts.com",
   "address": {
@@ -35,180 +32,179 @@
 </script>
 <style>
 :root{
-  --ink:#16181b;
-  --ink-2:#22262b;
-  --steel:#3a4048;
-  --mute:#5c636d;
-  --line:#e3e5e8;
-  --paper:#f6f6f4;
-  --white:#ffffff;
-  --amber:#f2a516;
-  --amber-dark:#c98200;
-  --radius:10px;
-  --head:"Barlow Condensed", "Arial Narrow", sans-serif;
-  --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg:#f8f9fb;
+  --ink:#0f1115;
+  --ink-2:#3d434d;
+  --muted:#6b727d;
+  --line:rgba(15,17,21,.08);
+  --card:#ffffff;
+  --accent:#cfe0f0;
+  --accent-2:#e4ecf5;
+  --radius:24px;
+  --shadow:0 1px 2px rgba(15,17,21,.03),0 24px 60px -24px rgba(30,50,80,.14);
 }
-*,*::before,*::after{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper)}
-img{max-width:100%;display:block}
+body{font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-weight:400;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0 0 .5em;letter-spacing:.01em;text-transform:uppercase}
-h2{font-size:clamp(2rem,5vw,2.9rem)}
-h3{font-size:1.5rem}
-p{margin:0 0 1em}
-.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:var(--ink);padding:.6rem 1rem;z-index:100;font-weight:600}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:999px;z-index:100}
 .skip:focus{left:1rem;top:1rem}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
 
-/* Preview banner */
-.preview{background:#0d0e10;color:#cfd3d8;font-size:.8125rem;line-height:1.4}
-.preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.45rem 0}
-.preview button{flex:none;background:none;border:1px solid #4a5058;color:#e8eaed;border-radius:6px;font:inherit;padding:.15rem .55rem;cursor:pointer}
-.preview button:hover{border-color:var(--amber);color:var(--amber)}
-.preview[hidden]{display:none}
+/* Banner */
+.notice{background:#eef2f6;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--ink-2);text-align:center;padding:.55rem 2.75rem;position:relative;line-height:1.4}
+.notice button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);background:none;border:0;width:32px;height:32px;border-radius:999px;cursor:pointer;color:var(--ink-2);display:grid;place-items:center}
+.notice button:hover{background:rgba(15,17,21,.06)}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(22,24,27,.97);backdrop-filter:saturate(140%) blur(6px);color:var(--white);border-bottom:3px solid var(--amber)}
-.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
-.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
-.brand-mark{width:38px;height:38px;border-radius:50%;border:4px solid var(--amber);position:relative;flex:none}
-.brand-mark::after{content:"";position:absolute;inset:6px;border-radius:50%;border:3px dashed #8a9099}
-.brand-name{font-family:var(--head);font-weight:800;font-size:1.6rem;letter-spacing:.03em;text-transform:uppercase}
-.nav{display:none;gap:1.5rem;font-size:.9375rem}
-.nav a{text-decoration:none;color:#d6d9dd}
-.nav a:hover{color:var(--amber)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:600;text-decoration:none;border-radius:var(--radius);padding:.8rem 1.3rem;line-height:1.1;transition:background .15s,transform .15s}
-.btn-amber{background:var(--amber);color:var(--ink)}
-.btn-amber:hover{background:#ffb72e;transform:translateY(-1px)}
-.btn-ghost{border:2px solid rgba(255,255,255,.35);color:var(--white)}
-.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
-.btn svg{width:18px;height:18px;flex:none}
-.call-btn{padding:.6rem 1rem;font-size:.95rem}
-.call-btn .long{display:none}
-@media (min-width:860px){.nav{display:flex}.call-btn .long{display:inline}.call-btn .short{display:none}}
+header.site{position:sticky;top:0;z-index:50;background:rgba(248,249,251,.78);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+.brand{font-weight:600;letter-spacing:-.02em;font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.mark{width:28px;height:28px;border-radius:999px;border:1.5px solid var(--ink);display:grid;place-items:center}
+nav.links{display:none;gap:2rem;font-size:.9rem;color:var(--ink-2)}
+nav.links a{text-decoration:none}
+nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:500;font-size:.95rem;text-decoration:none;padding:.85rem 1.4rem;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;white-space:nowrap;min-height:44px}
+.btn-dark{background:var(--ink);color:#fff;box-shadow:0 10px 30px -12px rgba(15,17,21,.45)}
+.btn-dark:hover{transform:translateY(-1px);background:#23262d}
+.btn-ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid rgba(15,17,21,.14)}
+.btn-ghost:hover{background:#fff;transform:translateY(-1px)}
+.btn-sm{padding:.55rem 1rem;font-size:.87rem}
+.btn svg{width:16px;height:16px}
+
+/* Washes */
+.wash{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:0}
 
 /* Hero */
-.hero{position:relative;overflow:hidden;background:var(--ink);color:var(--white);padding:4.5rem 0 5rem}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(circle at 85% 30%, rgba(242,165,22,.18), transparent 45%),
-  linear-gradient(160deg,#1d2024 0%,#121315 100%)}
-.belt{position:absolute;border-radius:50%;pointer-events:none}
-.belt-1{width:420px;height:420px;right:-120px;top:-60px;border:26px solid #2a2e34;box-shadow:inset 0 0 0 4px #33383f}
-.belt-1::after{content:"";position:absolute;inset:-26px;border-radius:50%;border:26px dashed rgba(242,165,22,.25)}
-.belt-2{width:200px;height:200px;right:180px;bottom:-70px;border:18px solid #2a2e34}
-@media (max-width:700px){.belt-1{width:280px;height:280px;right:-140px;top:-40px;opacity:.6}.belt-2{display:none}}
-.hero .wrap{position:relative}
-.eyebrow{display:inline-block;font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
-.hero h1{font-size:clamp(2.8rem,10vw,5.6rem);font-weight:800;max-width:12ch;margin-bottom:.35em}
-.hero h1 span{color:var(--amber)}
-.hero p.lead{font-size:1.15rem;color:#c7cbd1;max-width:52ch;margin-bottom:2rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
-.hero-actions .btn-amber{font-size:1.1rem;padding:1rem 1.6rem}
-.hero-meta{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;color:#aab0b8;font-size:.9375rem}
-.hero-meta a{color:#e3e6ea;text-decoration-color:rgba(242,165,22,.6);text-underline-offset:3px}
+.hero{position:relative;text-align:center;padding:6.5rem 0 5.5rem;overflow:hidden}
+.hero .wash.a{width:520px;height:520px;background:var(--accent);top:-180px;left:50%;transform:translateX(-70%);opacity:.75}
+.hero .wash.b{width:420px;height:420px;background:#e8e2d6;top:40px;left:50%;transform:translateX(5%);opacity:.55}
+.hero .inner{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.eyebrow{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.pill-eyebrow{background:rgba(255,255,255,.75);border:1px solid var(--line);padding:.4rem .9rem;border-radius:999px;margin-bottom:1.75rem}
+h1{font-weight:300;font-size:clamp(2.5rem,9vw,4.75rem);line-height:1.04;letter-spacing:-.045em}
+h1 em{font-style:normal;color:var(--muted)}
+.sub{margin:1.5rem auto 0;max-width:30rem;color:var(--ink-2);font-size:1.075rem}
+.cta{margin-top:2.5rem;display:flex;flex-direction:column;gap:.75rem;align-items:center}
+.hero-meta{margin-top:3rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.5rem;font-size:.85rem;color:var(--muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:.4rem}
+.hero-meta svg{width:15px;height:15px}
 
 /* Sections */
-section{padding:4.5rem 0}
-.section-head{max-width:640px;margin-bottom:2.5rem}
-.section-head p{color:var(--mute)}
-.kicker{display:block;font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark);margin-bottom:.6rem}
+section{position:relative;padding:5rem 0}
+.head{text-align:center;max-width:600px;margin:0 auto 3rem}
+h2{font-weight:400;font-size:clamp(1.9rem,6vw,2.9rem);letter-spacing:-.035em;line-height:1.1;margin-top:.75rem}
+.head p{margin-top:1rem;color:var(--ink-2)}
 
-/* Services */
-.cards{display:grid;gap:1.2rem;grid-template-columns:1fr}
-@media (min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
-.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;position:relative}
-.card::before{content:"";position:absolute;left:0;top:1.7rem;width:4px;height:2.2rem;background:var(--amber);border-radius:0 4px 4px 0}
-.card-icon{width:46px;height:46px;border-radius:10px;background:var(--ink);color:var(--amber);display:grid;place-items:center;margin-bottom:1rem}
-.card-icon svg{width:24px;height:24px}
-.card p{color:var(--steel);margin:0}
-.note{margin-top:1.8rem;font-size:.95rem;color:var(--mute)}
-.note a{color:var(--ink);font-weight:600}
+/* Bento */
+.bento{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.75rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.card h3{font-weight:500;font-size:1.2rem;letter-spacing:-.02em;margin:1.1rem 0 .4rem}
+.card p{color:var(--ink-2);font-size:.95rem}
+.icon{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(180deg,#fff,#f3f6fa);display:grid;place-items:center}
+.icon svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.card.feature{background:linear-gradient(160deg,#ffffff 0%,#f1f6fb 100%)}
+.card.feature::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--accent);filter:blur(60px);opacity:.55;right:-80px;bottom:-110px}
+.card.feature > *{position:relative;z-index:1}
+.card .link{display:inline-flex;align-items:center;gap:.35rem;margin-top:1.25rem;font-size:.9rem;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(15,17,21,.2);padding-bottom:2px}
+.card .link:hover{border-color:var(--ink)}
 
 /* About */
-.about{background:var(--white);border-block:1px solid var(--line)}
-.about-grid{display:grid;gap:2.5rem;align-items:center}
-@media (min-width:860px){.about-grid{grid-template-columns:1.1fr .9fr}}
-.about-art{aspect-ratio:4/3;border-radius:var(--radius);background:
-  repeating-linear-gradient(135deg,#1d2024 0 18px,#22262b 18px 36px);
-  position:relative;overflow:hidden}
-.about-art::before{content:"";position:absolute;width:62%;aspect-ratio:1;left:-8%;top:16%;border-radius:50%;border:22px solid #33383f}
-.about-art::after{content:"";position:absolute;width:38%;aspect-ratio:1;right:6%;top:8%;border-radius:50%;border:16px solid var(--amber)}
-.about-art span{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-family:var(--head);font-size:1.4rem;text-transform:uppercase;letter-spacing:.04em}
-.ticks{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.6rem}
-.ticks li{padding-left:1.8rem;position:relative}
-.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;border:3px solid var(--amber)}
+.about{overflow:hidden}
+.about .wash{width:460px;height:460px;background:var(--accent-2);left:-160px;top:20%;opacity:.9}
+.about-grid{position:relative;z-index:1;display:grid;gap:1rem}
+.about-copy{padding:2rem}
+.about-copy p{color:var(--ink-2);margin-top:1rem;font-size:1.02rem}
+.about-copy p:first-of-type{margin-top:1.25rem}
+.points{list-style:none;display:grid;gap:.85rem}
+.points li{display:flex;gap:.85rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.points svg{flex:none;width:20px;height:20px;margin-top:2px;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 
 /* Visit */
-.visit-grid{display:grid;gap:1.2rem}
-@media (min-width:860px){.visit-grid{grid-template-columns:1fr 1fr}}
-.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem}
-.panel dl{margin:0}
-.panel dt{font-weight:600;font-size:.8125rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:1.1rem}
-.panel dt:first-child{margin-top:0}
-.panel dd{margin:.2rem 0 0;font-size:1.1rem}
-.panel dd a{text-underline-offset:3px}
-.map-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:280px;border-radius:var(--radius);padding:1.8rem;color:#fff;text-decoration:none;position:relative;overflow:hidden;background:
-  linear-gradient(0deg,rgba(13,14,16,.88),rgba(13,14,16,.25)),
-  repeating-linear-gradient(0deg,transparent 0 46px,rgba(255,255,255,.06) 46px 48px),
-  repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.06) 46px 48px),
-  linear-gradient(135deg,#2b3036,#1a1c20)}
-.map-card::before{content:"";position:absolute;width:26px;height:26px;left:50%;top:38%;transform:translate(-50%,-50%) rotate(-45deg);background:var(--amber);border-radius:50% 50% 50% 0;box-shadow:0 0 0 10px rgba(242,165,22,.18)}
-.map-card strong{font-family:var(--head);font-size:1.8rem;text-transform:uppercase;letter-spacing:.03em}
-.map-card span{color:#d5d8dc}
-.map-card:hover strong{color:var(--amber)}
+.visit-grid{display:grid;gap:1rem}
+.dl{display:grid;gap:1.25rem;margin-top:1.25rem}
+.dl dt{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.dl dd{margin-top:.3rem;font-size:1.05rem}
+.dl dd a{text-decoration:none;border-bottom:1px solid rgba(15,17,21,.15)}
+.dl dd a:hover{border-color:var(--ink)}
+.map-card{min-height:280px;display:flex;flex-direction:column;justify-content:flex-end;background:
+  radial-gradient(circle at 30% 30%,rgba(207,224,240,.9),transparent 55%),
+  radial-gradient(circle at 75% 70%,rgba(232,226,214,.8),transparent 50%),
+  #f6f8fb}
+.map-lines{position:absolute;inset:0;opacity:.5}
+.pin{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center}
+.pin svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.4}
+.map-card .bottom{position:relative;z-index:1}
 
 /* Contact */
-.contact{background:var(--ink);color:var(--white)}
-.contact .kicker{color:var(--amber)}
-.contact .section-head p{color:#b4bac2}
-.contact-grid{display:grid;gap:1rem}
-@media (min-width:720px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
-.contact-tile{display:block;text-decoration:none;background:var(--ink-2);border:1px solid #30353c;border-radius:var(--radius);padding:1.5rem;transition:border-color .15s,transform .15s}
-.contact-tile:hover{border-color:var(--amber);transform:translateY(-2px)}
-.contact-tile small{display:block;font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:#9aa1aa;margin-bottom:.35rem}
-.contact-tile b{font-family:var(--head);font-size:1.65rem;font-weight:700;letter-spacing:.02em;word-break:break-word}
+.contact{text-align:center;overflow:hidden}
+.contact .wash{width:560px;height:400px;background:var(--accent);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.6}
+.contact-card{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:3rem 1.5rem}
+.contact-card .cta{margin-top:2rem}
+.contact-list{margin-top:2rem;display:grid;gap:.5rem;font-size:.95rem;color:var(--ink-2)}
+.contact-list a{text-decoration:none;border-bottom:1px solid rgba(15,17,21,.15)}
 
-footer{background:#0d0e10;color:#8d949d;font-size:.875rem;padding:2rem 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;justify-content:space-between}
-footer a{color:#c4c9cf}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.foot{display:flex;flex-direction:column;gap:.5rem;align-items:center;text-align:center}
 
-/* Mobile call bar */
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:var(--amber);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
-.callbar a{flex:1;text-align:center;padding:.95rem .5rem;font-weight:600;color:var(--ink);text-decoration:none}
-.callbar a + a{border-left:1px solid rgba(0,0,0,.15)}
-@media (min-width:860px){.callbar{display:none}}
-@media (max-width:859px){body{padding-bottom:56px}}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn{transition:none}
+}
+
+@media (min-width:640px){
+  .cta{flex-direction:row;justify-content:center}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .card{padding:2rem}
+}
+@media (min-width:900px){
+  nav.links{display:flex}
+  .hero{padding:9rem 0 7rem}
+  section{padding:7rem 0}
+  .bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(220px,auto)}
+  .bento .span-2{grid-column:span 2}
+  .bento .tall{grid-row:span 2}
+  .about-grid{grid-template-columns:1.3fr 1fr}
+  .visit-grid{grid-template-columns:1fr 1.2fr}
+  .about-copy{padding:2.75rem}
+  .contact-card{padding:4rem 3rem}
+}
 </style>
 </head>
 <body>
 
-<div class="preview" id="preview" role="region" aria-label="Preview notice">
-  <div class="wrap">
-    <span>Free redesign preview by an independent web designer. Not the official J&amp;M Belts website.</span>
-    <button type="button" id="preview-close" aria-label="Dismiss notice">✕</button>
-  </div>
+<div class="notice" id="notice" role="region" aria-label="Preview notice">
+  Free redesign preview by an independent web designer. Not the official J&amp;M Belts website.
+  <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('notice').remove()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
 </div>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="J&amp;M Belts, back to top">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-name">J&amp;M Belts</span>
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="brand" aria-label="J&amp;M Belts, home">
+      <span class="mark" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="12" r="3"/><circle cx="17" cy="12" r="3"/><path d="M7 9h10M7 15h10"/></svg>
+      </span>
+      J&amp;M Belts
     </a>
-    <nav class="nav" aria-label="Main">
+    <nav class="links" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#about">About</a>
-      <a href="#visit">Find us</a>
+      <a href="#visit">Visit</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-amber call-btn" href="tel:+441375375924" aria-label="Call J&amp;M Belts on 01375 375924">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span class="short">Call</span><span class="long">01375 375924</span>
+    <a class="btn btn-dark btn-sm" href="tel:+441375375924" aria-label="Call J&amp;M Belts on 01375 375924">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></svg>
+      Call
     </a>
   </div>
 </header>
@@ -216,124 +212,165 @@ footer a{color:#c4c9cf}
 <main id="main">
 
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <span class="belt belt-1" aria-hidden="true"></span>
-    <span class="belt belt-2" aria-hidden="true"></span>
-    <div class="wrap">
-      <span class="eyebrow">Bridge Road · Grays · Essex</span>
-      <h1 id="hero-title">J&amp;M <span>Belts</span></h1>
-      <p class="lead">A local motor business on Bridge Road in Grays. Pick up the phone and talk to the people who will actually be looking after your vehicle.</p>
-      <div class="hero-actions">
-        <a class="btn btn-amber" href="tel:+441375375924">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    <div class="wash a" aria-hidden="true"></div>
+    <div class="wash b" aria-hidden="true"></div>
+    <div class="wrap inner">
+      <span class="eyebrow pill-eyebrow reveal">Bridge Road &middot; Grays</span>
+      <h1 id="hero-title" class="reveal">Straightforward car repair, <em>right here in Grays.</em></h1>
+      <p class="sub reveal">Talk to a real person at J&amp;M Belts about your vehicle, a part or a belt you need.</p>
+      <div class="cta reveal">
+        <a class="btn btn-dark" href="tel:+441375375924">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z"/></svg>
           Call 01375 375924
         </a>
         <a class="btn btn-ghost" href="#visit">Find us</a>
       </div>
-      <div class="hero-meta">
-        <span>Also on <a href="tel:+441375373975">01375 373975</a></span>
-        <span><a href="mailto:sales@jmbelts.com">sales@jmbelts.com</a></span>
+      <div class="hero-meta reveal">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          72 Bridge Road, RM17 6BZ
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          sales@jmbelts.com
+        </span>
       </div>
     </div>
   </section>
 
   <section id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">How we can help</span>
-        <h2 id="services-title">What to call us about</h2>
-        <p>Every job is different, so the quickest way to find out whether we can help is a short phone call. Here’s how to get things moving.</p>
+      <div class="head reveal">
+        <span class="eyebrow">How we can help</span>
+        <h2 id="services-title">Keeping you moving</h2>
+        <p>Every job starts with a conversation. Tell us what you need and we will let you know how we can help.</p>
       </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></svg>
+
+      <div class="bento">
+        <article class="card feature span-2 reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
           </div>
-          <h3>Vehicle repairs</h3>
-          <p>Tell us what your car is doing and we’ll let you know whether it’s something we can take on and what the next step is.</p>
+          <h3>Car repair</h3>
+          <p>Something not quite right with your car? Give us a call, describe the problem, and we will talk you through the next steps and arrange a time for you to bring it in.</p>
+          <a class="link" href="tel:+441375375924">Discuss your car
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </article>
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="4"/><circle cx="18" cy="12" r="3"/><path d="M7 8h11M7 16h11"/></svg>
+
+        <article class="card tall reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="7" cy="12" r="3.5"/><circle cx="17" cy="12" r="3.5"/><path d="M7 8.5h10M7 15.5h10"/></svg>
           </div>
-          <h3>Belt enquiries</h3>
-          <p>Looking for a belt or have a question about one? Ring us or email the sales address with as much detail as you have.</p>
+          <h3>Belts</h3>
+          <p>It is in our name. If you are looking for a belt, get in touch with the details you have, such as the vehicle, the machine or an old part number, and we will look into it for you.</p>
+          <a class="link" href="mailto:sales@jmbelts.com?subject=Belt%20enquiry">Send a belt enquiry
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </article>
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
           </div>
-          <h3>Honest advice</h3>
-          <p>Not sure what you need? Describe the problem in plain words and we’ll talk it through with you before anything goes ahead.</p>
+          <h3>Sales enquiries</h3>
+          <p>Prefer to write it down? Email our sales team and include as much detail as you can.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          </div>
+          <h3>Local and easy to reach</h3>
+          <p>On Bridge Road in Grays, a short trip for drivers across Thurrock.</p>
         </article>
       </div>
-      <p class="note">For anything specific, please <a href="tel:+441375375924">call 01375 375924</a> or <a href="mailto:sales@jmbelts.com">email sales@jmbelts.com</a> to confirm before you visit.</p>
     </div>
   </section>
 
   <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wash" aria-hidden="true"></div>
     <div class="wrap about-grid">
-      <div>
-        <span class="kicker">About us</span>
-        <h2 id="about-title">Local, straightforward, on Bridge Road</h2>
-        <p>J&amp;M Belts is an independent motor business based at 72 Bridge Road in Grays. We’re a local firm, which means you can call, speak to a real person and get a straight answer.</p>
-        <p>Whether you’re in Grays itself or elsewhere in Thurrock, we’re easy to reach by phone or email, and you’re welcome to call ahead before dropping in.</p>
-        <ul class="ticks">
-          <li>Two phone lines, so you can get through</li>
-          <li>Email enquiries welcome at sales@jmbelts.com</li>
-          <li>Easy to find on Bridge Road, Grays</li>
-        </ul>
+      <div class="card about-copy reveal">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">A local business on Bridge Road</h2>
+        <p>J&amp;M Belts is based at 72 Bridge Road in Grays. We keep things simple: pick up the phone, tell us what you need, and get a clear answer from people who know the trade.</p>
+        <p>Whether it is your car or a belt you are trying to track down, we would rather talk it through properly than leave you guessing.</p>
       </div>
-      <div class="about-art" role="img" aria-label="Decorative illustration of drive belt pulleys">
-        <span>Grays · RM17</span>
+      <div class="card reveal">
+        <span class="eyebrow">Working with us</span>
+        <ul class="points" style="margin-top:1.25rem">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Two phone lines, so it is easier to get through</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Email enquiries welcome at any time</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A real address you can visit in Grays</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Clear conversations before any work begins</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section id="visit" aria-labelledby="visit-title">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Hours &amp; location</span>
-        <h2 id="visit-title">Find us</h2>
+      <div class="head reveal">
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2 id="visit-title">Come and see us</h2>
       </div>
       <div class="visit-grid">
-        <div class="panel">
-          <dl>
-            <dt>Address</dt>
-            <dd>72 Bridge Road<br>Grays<br>RM17 6BZ</dd>
-            <dt>Opening hours</dt>
-            <dd>Please give us a ring to check our current opening times before you visit.</dd>
-            <dt>Phone</dt>
-            <dd><a href="tel:+441375375924">01375 375924</a> · <a href="tel:+441375373975">01375 373975</a></dd>
+        <div class="card reveal">
+          <dl class="dl">
+            <div>
+              <dt>Address</dt>
+              <dd>72 Bridge Road<br>Grays<br>RM17 6BZ</dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>Please call ahead to check we are open before you visit.</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+441375375924">01375 375924</a><br><a href="tel:+441375373975">01375 373975</a></dd>
+            </div>
           </dl>
         </div>
-        <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=72+Bridge+Road%2C+Grays%2C+RM17+6BZ" target="_blank" rel="noopener">
-          <strong>Get directions →</strong>
-          <span>Open 72 Bridge Road, Grays RM17 6BZ in Google Maps</span>
-        </a>
+        <div class="card map-card reveal">
+          <svg class="map-lines" viewBox="0 0 400 300" preserveAspectRatio="none" fill="none" stroke="rgba(15,17,21,.12)" stroke-width="1" aria-hidden="true">
+            <path d="M0 210 C 120 180, 220 240, 400 190"/>
+            <path d="M0 90 C 140 120, 260 60, 400 100"/>
+            <path d="M140 0 C 160 100, 120 200, 170 300"/>
+            <path d="M290 0 C 270 120, 320 200, 300 300"/>
+          </svg>
+          <div class="pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          </div>
+          <div class="bottom">
+            <span class="eyebrow">Bridge Road, Grays</span>
+            <p style="margin:.35rem 0 1.25rem;color:var(--ink-2)">Open the address in Google Maps for directions.</p>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=72%20Bridge%20Road%2C%20Grays%2C%20RM17%206BZ" target="_blank" rel="noopener">
+              Get directions
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wash" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Contact</span>
-        <h2 id="contact-title">Get in touch</h2>
-        <p>Calling is usually the quickest way to get an answer. If it’s easier to put things in writing, drop us an email.</p>
-      </div>
-      <div class="contact-grid">
-        <a class="contact-tile" href="tel:+441375375924">
-          <small>Call</small>
-          <b>01375 375924</b>
-        </a>
-        <a class="contact-tile" href="tel:+441375373975">
-          <small>Or call</small>
-          <b>01375 373975</b>
-        </a>
-        <a class="contact-tile" href="mailto:sales@jmbelts.com">
-          <small>Email</small>
-          <b>sales@jmbelts.com</b>
-        </a>
+      <div class="card contact-card reveal">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Let&rsquo;s talk about what you need</h2>
+        <p style="margin-top:1rem;color:var(--ink-2)">The quickest way to reach us is by phone. For detailed enquiries, email works well too.</p>
+        <div class="cta">
+          <a class="btn btn-dark" href="tel:+441375375924">Call 01375 375924</a>
+          <a class="btn btn-ghost" href="mailto:sales@jmbelts.com">Email us</a>
+        </div>
+        <div class="contact-list">
+          <span>Also on <a href="tel:+441375373975">01375 373975</a></span>
+          <span><a href="mailto:sales@jmbelts.com">sales@jmbelts.com</a></span>
+          <span>72 Bridge Road, Grays, RM17 6BZ</span>
+        </div>
       </div>
     </div>
   </section>
@@ -341,23 +378,21 @@ footer a{color:#c4c9cf}
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> J&amp;M Belts · 72 Bridge Road, Grays, RM17 6BZ</span>
-    <span><a href="tel:+441375375924">01375 375924</a> · <a href="mailto:sales@jmbelts.com">sales@jmbelts.com</a></span>
+  <div class="wrap foot">
+    <span>&copy; <span id="yr">2026</span> J&amp;M Belts &middot; 72 Bridge Road, Grays, RM17 6BZ</span>
+    <span>Redesign preview. Not the official J&amp;M Belts website.</span>
   </div>
 </footer>
 
-<nav class="callbar" aria-label="Quick contact">
-  <a href="tel:+441375375924">Call us</a>
-  <a href="https://www.google.com/maps/search/?api=1&amp;query=72+Bridge+Road%2C+Grays%2C+RM17+6BZ" target="_blank" rel="noopener">Directions</a>
-</nav>
-
 <script>
+document.getElementById('yr').textContent=new Date().getFullYear();
 (function(){
-  var b=document.getElementById('preview'),c=document.getElementById('preview-close');
-  try{if(sessionStorage.getItem('previewDismissed')==='1'){b.hidden=true;}}catch(e){}
-  c.addEventListener('click',function(){b.hidden=true;try{sessionStorage.setItem('previewDismissed','1');}catch(e){}});
-  document.getElementById('year').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
