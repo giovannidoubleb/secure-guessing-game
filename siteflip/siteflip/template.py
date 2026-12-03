@@ -92,3 +92,90 @@ def build(business: dict, facts: dict | None = None, designer: str = "an indepen
     for k, v in rep.items():
         out = out.replace(k, v)
     return out
+
+
+# --- "mono" style: monochrome, frosted pill nav, dark hero with silk wave ---------------
+MONO = (Path(__file__).parent / "templates" / "mono.html").read_text(encoding="utf-8")
+
+SERVICES = {  # type: [(title, short label, [3 bullets]) x3]
+    "food": [("Eat in", "Fresh daily", ["Made to order", "Friendly service", "Relaxed setting"]),
+             ("Takeaway", "Call ahead", ["Order by phone", "Quick collection", "Local favourites"]),
+             ("Events", "Ask us", ["Group bookings", "Special occasions", "Catering on request"])],
+    "beauty": [("Hair", "Cut & style", ["Cuts and styling", "Colour", "Treatments"]),
+               ("Beauty", "Treat yourself", ["Relaxing treatments", "Skin and nails", "Special occasions"]),
+               ("Bookings", "Call to book", ["Flexible times", "Walk-ins welcome", "Gift ideas"])],
+    "health": [("Appointments", "Call to book", ["New patients welcome", "Friendly team", "Clear advice"]),
+               ("Care", "Professional", ["Check-ups", "Treatments", "Aftercare"]),
+               ("Local", "Easy to reach", ["Close to home", "Phone support", "Helpful staff"])],
+    "car": [("Servicing", "Keep it running", ["Regular servicing", "Oil and filters", "Health checks"]),
+            ("Repairs", "Fixed properly", ["Diagnostics", "Brakes and clutches", "Everyday faults"]),
+            ("MOT prep", "Get test-ready", ["Pre-MOT checks", "Fixes explained", "Fair advice"])],
+    "trade": [("Quotes", "Free to ask", ["Tell us the job", "Clear pricing", "No pressure"]),
+              ("The work", "Done right", ["Quality materials", "Tidy and reliable", "On time"]),
+              ("Aftercare", "We're local", ["Easy to reach", "Advice after", "Repeat customers"])],
+    "kids": [("Care", "Warm & safe", ["Caring staff", "Safe setting", "Daily updates"]),
+             ("Play & learn", "Every day", ["Creative play", "Outdoor time", "Early learning"]),
+             ("Visit us", "Look around", ["Book a visit", "Meet the team", "Ask anything"])],
+    "office": [("Advice", "Clear & honest", ["Plain English", "Friendly team", "Practical help"]),
+               ("Services", "Tailored", ["Personal clients", "Small businesses", "Ongoing support"]),
+               ("Get started", "Free chat", ["Call or email", "Quick response", "No obligation"])],
+    "shop": [("In store", "Come and browse", ["Great range", "Friendly advice", "Local stock"]),
+             ("Orders", "Ask us", ["Special orders", "Reserve by phone", "Gift ideas"]),
+             ("Visit", "Easy to find", ["Central location", "Helpful staff", "Regular customers"])],
+    "stay": [("Rooms", "Comfortable", ["Clean and quiet", "Comfy beds", "Warm welcome"]),
+             ("Location", "Handy", ["Explore the area", "Local tips", "Easy access"]),
+             ("Bookings", "Call or email", ["Direct bookings", "Flexible stays", "Ask about groups"])],
+}
+
+
+def build_mono(business: dict, facts: dict | None = None, designer: str = "an independent web designer") -> str:
+    facts = facts or {}
+    e = html.escape
+    name = business["name"]
+    email = business.get("email") or ""
+    phone = (business.get("phone") or facts.get("phone") or "").split(";")[0].strip()
+    tel = re.sub(r"[^\d+]", "", phone)
+    pretty = re.sub(r"^\+44\s?", "0", phone)
+    addr = business.get("address") or ""
+    parts = [p.strip() for p in addr.split(",") if p.strip()]
+    town = business.get("town") or (parts[-2] if len(parts) >= 2 else (parts[-1] if parts else "your area"))
+    k = kind(business.get("category"))
+    _, label, tag, _ = TYPES[k]
+    svc = "".join(
+        f'<div class="c{" hi" if i == 1 else ""}"><h3>{e(t)}</h3><div class="big">{e(lbl)}</div><ul>'
+        + "".join(f"<li>{e(x)}</li>" for x in bl)
+        + f'</ul><a class="btn" href="tel:{tel}">{"Call us" if i != 2 else "Get in touch"}</a></div>'
+        for i, (t, lbl, bl) in enumerate(SERVICES[k]))
+    why_items = [("Local", f"Based in {town}", f"We know {town} and the people who live here."),
+                 ("Easy", "Quick to reach", f"Call {pretty} or email us and we'll get back to you." if phone else "Email us and we'll get back to you."),
+                 ("Honest", "No nonsense", "Clear answers and friendly service, every time.")]
+    why = "".join(
+        f'<div class="c{" hi" if i == 1 else ""}"><div class="q">✓</div><p class="t">{e(body)}</p>'
+        f'<div class="who"><div class="av">{e(t[0])}</div><div><b>{e(t)}</b><small>{e(sub)}</small></div></div></div>'
+        for i, (t, sub, body) in enumerate(why_items))
+    contact = " or ".join(x for x in (f"call us on {pretty}" if phone else "", f"email {email}" if email else "") if x)
+    faq = [("How do I get in touch?", (contact[:1].upper() + contact[1:] + ".") if contact else "Pop in and see us."),
+           ("Where are you?", f"You'll find us at {addr}." if addr else "We're local; get in touch for directions."),
+           ("What are your opening hours?", "Hours can change, so give us a quick call before you visit."),
+           ("Can I get a quote or book?", "Yes. Just call or email with what you need and we'll get back to you."),
+           ("Which areas do you cover?", f"We look after customers across {town} and the surrounding area.")]
+    faq_html = "".join(f"<details><summary>{e(q)}<i></i></summary><p>{e(a)}</p></details>" for q, a in faq)
+    ld = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": name}
+    ld.update({kk: v for kk, v in (("telephone", phone), ("email", email), ("address", addr)) if v})
+    fld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+    desc = (facts.get("description") or "").strip()
+    rep = {"{{NAME}}": e(name), "{{LABEL}}": e(label), "{{TAG}}": e(tag), "{{TEL}}": tel, "{{PHONE}}": e(pretty or "us"),
+           "{{ADDR}}": e(addr or "Give us a call for directions."), "{{EMAIL}}": e(email), "{{TOWN}}": e(town),
+           "{{MAP}}": "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", e(f"{name} {addr}")),
+           "{{H1}}": " ".join(f"<span>{e(w)}</span>" for w in name.split()), "{{INITIAL}}": e(name.strip()[:1].upper()),
+           "{{SERVICES}}": svc, "{{WHY}}": why, "{{FAQ}}": faq_html, "{{DESIGNER}}": e(designer),
+           "{{ABOUT}}": e(desc) if 30 < len(desc) < 300 else f"{e(name)}: {e(tag)}",
+           "{{LD}}": json.dumps(ld).replace("</", "<\\/"), "{{FLD}}": json.dumps(fld).replace("</", "<\\/")}
+    out = MONO
+    for kk, v in rep.items():
+        out = out.replace(kk, v)
+    if not tel:
+        out = re.sub(r'href="tel:"', f'href="mailto:{e(email)}"', out)
+        out = re.sub(r'Call\s*(&rarr;|→)', r'Email us \1', out)
+    return out
