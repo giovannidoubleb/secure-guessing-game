@@ -1,7 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Siteflip</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
+#map{height:320px;border-radius:16px;border:1px solid var(--line);margin-bottom:14px;z-index:0}.pin{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 6px #0005;background:#9aa0a6;transition:.3s}.pin.p{background:#ff8a1a;animation:pp 1.2s ease-out}.pin.s{background:#22b866}@keyframes pp{0%{transform:scale(2.4)}100%{transform:none}}
 :root{--bg:#f6f5f2;--card:#fff;--ink:#17191c;--mut:#6b7078;--line:#e6e3dd;--acc:#5b7cfa;--ok:#1f9d6b;--bad:#d9534f;--warn:#c98a12}
 @media(prefers-color-scheme:dark){:root{--bg:#111214;--card:#1a1c1f;--ink:#ececec;--mut:#9aa0a6;--line:#2b2e33;--acc:#8ea5ff}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif}
@@ -59,7 +61,7 @@ button:hover{transform:translateY(-1px)}button.sec{background:transparent;color:
 <div>
 <div class="steps"><div class="st" data-s="find">Find</div><div class="st" data-s="check">Check sites</div><div class="st" data-s="build">Build</div><div class="st" data-s="publish">Publish</div><div class="st" data-s="write">Write &amp; send</div></div>
 <div class="stats"><div class="stat"><b id="sC">0</b><span>checked</span></div><div class="stat"><b id="sP">0</b><span>picked</span></div><div class="stat"><b id="sB">0</b><span>built</span></div><div class="stat"><b id="sS">0</b><span>emailed</span></div></div>
-<div id="errs"></div><p class="msg" id="msg">Type how many websites you want and press Start.</p>
+<div id="map"></div><div id="errs"></div><p class="msg" id="msg">Type how many websites you want and press Start.</p>
 <div class="box" style="padding:12px 16px"><div class="tick" id="tick"><div class="empty">Live website checks will appear here</div></div></div>
 <div class="grid" id="grid"></div>
 <div class="box calls" id="calls" style="display:none;margin-top:14px"><h3 style="margin-top:0">Call list</h3><table id="ct"></table><button class="sec" id="copy">Copy call list</button></div>
@@ -72,6 +74,11 @@ const keep=["count","location","miles","subject","text"];
 keep.forEach(k=>{try{const v=localStorage.getItem("sf_"+k);if(v!==null)$(k).value=v}catch(e){}});
 fetch("/api/config").then(r=>r.json()).then(c=>{if(!$("location").value)$("location").value=c.location||"";
  const n=[];if(c.missing.length)n.push("To send for real, finish setup: "+c.missing.join(", "));if(!c.publish)n.push("Set up publishing in siteflip.yaml so the website links work for the people you email.");$("cfgnote").textContent=n.join(" · ")});
+let map=null,pins={};
+function initMap(lat,lon){if(!window.L)return;if(!map){map=L.map("map",{zoomControl:true}).setView([lat,lon],11);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(map)}else map.setView([lat,lon],11);Object.values(pins).forEach(m=>m.remove());pins={}}
+function pin(e,cls){if(!map||e.lat==null)return;const ic=L.divIcon({className:"",html:`<div class="pin ${cls}"></div>`,iconSize:[14,14]});
+ if(pins[e.id])pins[e.id].setIcon(ic);else pins[e.id]=L.marker([e.lat,e.lon],{icon:ic,title:e.name}).addTo(map).bindTooltip(esc(e.name))}
+function setPin(id,cls){const m=pins[id];if(m)m.setIcon(L.divIcon({className:"",html:`<div class="pin ${cls}"></div>`,iconSize:[14,14]}))}
 function stat(){$("sC").textContent=C.c;$("sP").textContent=C.p;$("sB").textContent=C.b;$("sS").textContent=C.s}
 function step(s){const i=ORDER.indexOf(s);document.querySelectorAll(".st").forEach(el=>{const j=ORDER.indexOf(el.dataset.s);el.className="st"+(j<i?" done":j===i?" on":"")})}
 function type(el,text){let i=0;(function t(){el.textContent=text.slice(0,i);i+=4;if(i<=text.length+4)setTimeout(t,12)})()}
@@ -79,14 +86,15 @@ function card(e){const d=document.createElement("div");d.className="biz";d.id="b
  d.innerHTML=`<div class="top"><h3>${esc(e.name)}</h3><div class="iss">${esc((e.issues||[]).join(" · "))}</div></div><div class="shot"><div class="lbl">Waiting to build</div></div><div class="mail"></div><span class="badge">Queued</span>`;$("grid").appendChild(d)}
 function handle(e){
  if(e.t==="step"){step(e.step);$("msg").textContent=e.msg}
+ else if(e.t==="center"){initMap(e.lat,e.lon)}
  else if(e.t==="found"){$("msg").textContent=`Found ${e.n} businesses on the map (${e.new} new). Checking their websites...`}
  else if(e.t==="check"){C.c++;if(C.c===1)$("tick").innerHTML="";const r=document.createElement("div");r.className="ti";
   r.innerHTML=`<span class="n">${esc(e.name)}</span><span class="bar"><i style="width:${e.score||0}%"></i></span><span class="chip ${e.ok?"y":"n"}">${e.ok?"needs a site":esc(e.why)}</span>`;
-  $("tick").prepend(r);if($("tick").children.length>30)$("tick").lastChild.remove();if(e.ok){C.p++;card(e)}}
+  $("tick").prepend(r);if($("tick").children.length>30)$("tick").lastChild.remove();pin(e,e.ok?"p":"");if(e.ok){C.p++;card(e)}}
  else if(e.t==="building"){const s=document.querySelector(`#b${e.id} .shot .lbl`);if(s)s.textContent="Building website";document.querySelector(`#b${e.id} .badge`).textContent="Building"}
  else if(e.t==="built"){C.b++;const sh=document.querySelector(`#b${e.id} .shot`);sh.innerHTML=`<iframe loading="lazy" src="/site/${e.slug}/"></iframe>`;sh.onclick=()=>open("/site/"+e.slug+"/");sh.style.cursor="pointer";document.querySelector(`#b${e.id} .badge`).textContent="Website ready"}
  else if(e.t==="email"){const m=document.querySelector(`#b${e.id} .mail`);m.innerHTML=`<b>To: ${esc(e.to)}<br>Subject: ${esc(e.subject)}</b><br><br><span></span>`;type(m.querySelector("span"),e.body)}
- else if(e.t==="sent"){const b=document.querySelector(`#b${e.id} .badge`);b.textContent=e.status==="sent"?"Sent ✓":e.status==="draft"?"Ready (not sent)":"Failed";if(e.status==="sent"){b.classList.add("sent");C.s++}}
+ else if(e.t==="sent"){const b=document.querySelector(`#b${e.id} .badge`);b.textContent=e.status==="sent"?"Sent ✓":e.status==="draft"?"Ready (not sent)":"Failed";if(e.status==="sent"){b.classList.add("sent");C.s++;setPin(e.id,"s")}}
  else if(e.t==="done"){calls=e.calls;$("calls").style.display="";$("ct").innerHTML=e.calls.map(c=>`<tr><td>${esc(c.name)}</td><td>${c.phone?`<a href="tel:${esc(c.phone.replace(/\s/g,""))}">${esc(c.phone)}</a>`:"no number"}</td><td>${esc(c.status)}</td></tr>`).join("")}
  else if(e.t==="error"){$("errs").insertAdjacentHTML("beforeend",`<div class="err">${esc(e.msg)}</div>`)}
  else if(e.t==="warn"){$("errs").insertAdjacentHTML("beforeend",`<div class="wrn">${esc(e.msg)}</div>`)}

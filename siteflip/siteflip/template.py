@@ -128,6 +128,10 @@ SERVICES = {  # type: [(title, short label, [3 bullets]) x3]
 }
 
 
+ACC = {"food": "#ff6a1a", "beauty": "#ff5c9a", "health": "#3d9bff", "car": "#ffb800", "trade": "#ff7a1a",
+       "kids": "#3fcf7f", "office": "#7b8cff", "shop": "#ff4f8b", "stay": "#2fcfa8"}
+
+
 def build_mono(business: dict, facts: dict | None = None, designer: str = "an independent web designer") -> str:
     facts = facts or {}
     e = html.escape
@@ -167,6 +171,9 @@ def build_mono(business: dict, facts: dict | None = None, designer: str = "an in
     desc = (facts.get("description") or "").strip()
     rep = {"{{NAME}}": e(name), "{{LABEL}}": e(label), "{{TAG}}": e(tag), "{{TEL}}": tel, "{{PHONE}}": e(pretty or "us"),
            "{{ADDR}}": e(addr or "Give us a call for directions."), "{{EMAIL}}": e(email), "{{TOWN}}": e(town),
+           "{{ACC}}": ACC.get(k, "#ffb800"),
+           "{{MARQ}}": "".join(f"<span>{e(t)}</span>" for t, _, _ in SERVICES[k]) + f"<span>{e(town)}</span>",
+           "{{SCRIPT}}": " ".join(f"<span>{e(w)}</span>" for w in re.sub(r"\s*\(.*?\)|\b(Ltd\.?|Limited|LLP|PLC)\b", "", name, flags=re.I).split()),
            "{{MAP}}": "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", e(f"{name} {addr}")),
            "{{H1}}": " ".join(f"<span>{e(w)}</span>" for w in name.split()), "{{INITIAL}}": e(name.strip()[:1].upper()),
            "{{SERVICES}}": svc, "{{WHY}}": why, "{{FAQ}}": faq_html, "{{DESIGNER}}": e(designer),

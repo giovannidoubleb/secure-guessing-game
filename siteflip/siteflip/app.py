@@ -198,7 +198,7 @@ def _run(cfg_path: str, p: dict, job: Job) -> None:
                 b = db.business(b["id"])
             ok = bool(b["email"]) and b["email"].lower() not in emailed and (b["score"] or 0) >= min_score and b["status"] not in DONE
             top = sorted(b["findings"] or [], key=lambda f: -f["points"])[:2]
-            job.emit("check", id=b["id"], name=b["name"], score=b["score"], ok=ok,
+            job.emit("check", id=b["id"], name=b["name"], score=b["score"], ok=ok, lat=b["lat"], lon=b["lon"],
                      issues=[f["plain"] for f in top], why="" if ok else ("no email" if not b["email"] else "site is fine"))
             if ok:
                 picked.append(b)
