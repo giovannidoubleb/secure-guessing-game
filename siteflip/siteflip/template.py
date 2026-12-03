@@ -132,7 +132,28 @@ ACC = {"food": "#ff6a1a", "beauty": "#ff5c9a", "health": "#3d9bff", "car": "#ffb
        "kids": "#3fcf7f", "office": "#7b8cff", "shop": "#ff4f8b", "stay": "#2fcfa8"}
 
 
-def build_mono(business: dict, facts: dict | None = None, designer: str = "an independent web designer") -> str:
+IMG = [(r"car_parts|motorsport|pick-a-part|parts", "parts"), (r"weld|metal", "weld"), (r"supermarket|grocer|convenience|bazaar", "grocery"),
+       (r"health_food|nutrition|vitamin|healthy", "health"), (r"cafe|coffee|bakery|restaurant|fast_food|bistro|deli", "cafe"), (r"pub|bar\b|brew", "pub"),
+       (r"car_repair|mot|garage|tyre|auto", "garage"), (r"shop:car\b|car_sales", "cars"),
+       (r"hairdresser|barber|hair", "hair"), (r"beauty|nail|aesthetic|spa|sunbed", "beauty"), (r"tattoo|pierc", "tattoo"),
+       (r"dentist|dental", "dentist"), (r"veterinary|vet", "vet"), (r"plumber|heating", "plumber"),
+       (r"joiner|carpenter|builder|construction|projects", "joiner"), (r"gardener|landscap|fencing", "garden"),
+       (r"accountant|office|lawyer|insurance", "office"), (r"estate_agent|letting", "house"), (r"hotel|guest_house|lodge|b&b", "hotel"),
+       (r"carpet|flooring", "carpet"), (r"furniture|bed", "furniture"), (r"gold|jewel", "gold"), (r"knit|wool|yarn|fabric", "yarn"),
+       (r"supermarket|grocer|convenience|bazaar", "grocery"), (r"health_food|nutrition|vitamin", "health"), (r"gift|twit", "gift"),
+       (r"locksmith|lock", "keys"), (r"travel", "travel"), (r"weld|metal", "weld"), (r"egg|farm", "eggs"), (r"mall|arcade", "shops"),
+       (r"newsagent|news", "news")]
+TYPE_IMG = {"food": "cafe", "beauty": "beauty", "health": "dentist", "car": "garage", "trade": "joiner", "kids": "garden",
+            "office": "office", "shop": "shops", "stay": "hotel"}
+SNOWJS = """(function(){const h=document.getElementById('top'),c=h.querySelector('.snow');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const x=c.getContext('2d');let W,H,F=[];
+function rs(){W=c.width=h.offsetWidth;H=c.height=h.offsetHeight}rs();addEventListener('resize',rs);for(let i=0;i<70;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.4+.6,s:Math.random()*.6+.3,d:Math.random()*6});
+(function f(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const p of F){p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.4;if(p.y>H){p.y=-4;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(f)})()})();"""
+
+
+def build_mono(business: dict, facts: dict | None = None, designer: str = "an independent web designer",
+               img_base: str = "../_img/", xmas: bool | None = None) -> str:
+    if xmas is None:
+        xmas = bool(re.search(r"christmas|xmas|festive|santa", f"{business.get('name')} {business.get('category') or ''}", re.I))
     facts = facts or {}
     e = html.escape
     name = business["name"]
@@ -163,6 +184,8 @@ def build_mono(business: dict, facts: dict | None = None, designer: str = "an in
            ("What are your opening hours?", "Hours can change, so give us a quick call before you visit."),
            ("Can I get a quote or book?", "Yes. Just call or email with what you need and we'll get back to you."),
            ("Which areas do you cover?", f"We look after customers across {town} and the surrounding area.")]
+    if xmas:
+        faq.insert(2, ("Are you open over Christmas?", "Festive opening hours can change, so give us a quick call to check before you visit."))
     faq_html = "".join(f"<details><summary>{e(q)}<i></i></summary><p>{e(a)}</p></details>" for q, a in faq)
     ld = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": name}
     ld.update({kk: v for kk, v in (("telephone", phone), ("email", email), ("address", addr)) if v})
@@ -172,7 +195,11 @@ def build_mono(business: dict, facts: dict | None = None, designer: str = "an in
     rep = {"{{NAME}}": e(name), "{{LABEL}}": e(label), "{{TAG}}": e(tag), "{{TEL}}": tel, "{{PHONE}}": e(pretty or "us"),
            "{{ADDR}}": e(addr or "Give us a call for directions."), "{{EMAIL}}": e(email), "{{TOWN}}": e(town),
            "{{ACC}}": ACC.get(k, "#ffb800"),
-           "{{MARQ}}": "".join(f"<span>{e(t)}</span>" for t, _, _ in SERVICES[k]) + f"<span>{e(town)}</span>",
+           "{{IMG}}": img_base + next((v for pat, v in IMG if re.search(pat, f"{business.get('category') or ''} {name}", re.I)), TYPE_IMG.get(k, "shops")) + ".jpg",
+           "{{SNOW}}": '<canvas class="snow" aria-hidden="true"></canvas>' if xmas else "",
+           "{{XMAS}}": f'<div class="xmas">🎄 Merry Christmas from {e(name)}</div>' if xmas else "",
+           "{{SNOWJS}}": SNOWJS if xmas else "",
+           "{{MARQ}}": "".join(f"<span>{e(t)}</span>" for t, _, _ in SERVICES[k]) + f"<span>{e(town)}</span>" + ("<span>Merry Christmas</span>" if xmas else ""),
            "{{SCRIPT}}": " ".join(f"<span>{e(w)}</span>" for w in re.sub(r"\s*\(.*?\)|\b(Ltd\.?|Limited|LLP|PLC)\b", "", name, flags=re.I).split()),
            "{{MAP}}": "https://www.google.com/maps/search/?api=1&query=" + re.sub(r"\s+", "+", e(f"{name} {addr}")),
            "{{H1}}": " ".join(f"<span>{e(w)}</span>" for w in name.split()), "{{INITIAL}}": e(name.strip()[:1].upper()),
