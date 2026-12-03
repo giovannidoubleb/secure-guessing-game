@@ -28,6 +28,14 @@ pipeline:
   # Cloudflare Pages...). Each site goes at <preview_base_url>/<slug>/
   preview_base_url: ""  # e.g. https://previews.yourstudio.com
 
+# --- Publishing (so the website links in your emails work) ----------------
+# The app copies each site into a PUBLIC GitHub repo you've cloned, pushes it, and links
+# to it via rawcdn.githack.com. Leave empty to use pipeline.preview_base_url instead.
+publish:
+  git_dir: ""            # e.g. ~/code/my-previews  (a local clone you can push to)
+  github: ""             # e.g. yourname/my-previews
+  subdir: previews
+
 # --- Claude ----------------------------------------------------------------
 brain:
   backend: auto         # auto | cli (your Claude plan via `claude` CLI) | api (ANTHROPIC_API_KEY)

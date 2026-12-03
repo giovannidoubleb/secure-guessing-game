@@ -17,6 +17,7 @@ from .report import write_report
 HELP = """Siteflip: finds local businesses with bad websites, builds them a better one,
 emails them about it, and follows up until there's a meeting.
 
+  siteflip app                  open the visual app in your browser (easiest)
   siteflip init                 create siteflip.yaml + .env to fill in
   siteflip try <url> [--name]   audit one site, build its new site, draft the email
   siteflip discover             find businesses near search.location (OpenStreetMap)
@@ -37,6 +38,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("-c", "--config", default="siteflip.yaml")
     sub = ap.add_subparsers(dest="cmd")
     sub.add_parser("init")
+    ap_ = sub.add_parser("app"); ap_.add_argument("--port", type=int, default=8765); ap_.add_argument("--no-browser", action="store_true")
     t = sub.add_parser("try"); t.add_argument("url"); t.add_argument("--name"); t.add_argument("--no-build", action="store_true")
     sub.add_parser("discover")
     a = sub.add_parser("audit"); a.add_argument("--limit", type=int)
@@ -52,6 +54,9 @@ def main(argv: list[str] | None = None) -> None:
         return
     if args.cmd == "init":
         return _init(Path(args.config))
+    if args.cmd == "app":
+        from .app import serve
+        return serve(args.config, args.port, not args.no_browser)
 
     cfg = config_mod.load(args.config)
     if not cfg["_exists"]:

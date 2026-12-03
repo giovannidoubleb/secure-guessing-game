@@ -41,7 +41,8 @@ def _me(cfg: dict) -> str:
             f"Booking link: {me.get('booking_link') or 'none; ask for a good time to call'}.")
 
 
-def first_email(brain: Brain, cfg: dict, business: dict, findings: list[dict], preview: str | None) -> dict:
+def first_email(brain: Brain, cfg: dict, business: dict, findings: list[dict], preview: str | None,
+                extra: str = "") -> dict:
     top = sorted(findings, key=lambda f: -f["points"])[:3]
     probs = "\n".join(f"- {f['plain']}" for f in top)
     preview_line = (f"I already built them a free redesign preview at: {preview}\n"
@@ -59,7 +60,9 @@ What I found on their current website ({business.get('website') or 'they have no
 
 Mention one or two of the findings in plain words, show the preview, say in one natural
 sentence that I'm happy to work with any budget, and end with a low-pressure
-question (e.g. whether they'd like it to go live). {STYLE}"""
+question (e.g. whether they'd like it to go live).
+{('What the sender wants included in the email: ' + extra) if extra else ''}
+{STYLE}"""
     return brain.json("You write short, honest, personal cold emails for a local web designer.",
                       prompt, EMAIL_SCHEMA, max_tokens=4000)
 

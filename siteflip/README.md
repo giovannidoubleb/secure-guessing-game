@@ -56,6 +56,12 @@ siteflip init               # creates siteflip.yaml and .env
 
 ## Use it
 
+**Easiest: the app.** Run `siteflip app` and your browser opens. Type how many websites you
+want and what the email should say, press Start, and watch it find businesses, check their
+sites, build new ones, write the emails and (if you tick "Send") send them. At the end you get
+a call list with phone numbers. Sites come from a free template unless you tick "Use AI".
+
+
 ```bash
 # Try it on one business first: audit, build the new site, draft the email
 siteflip try https://some-local-business.com --name "Joe's Plumbing"

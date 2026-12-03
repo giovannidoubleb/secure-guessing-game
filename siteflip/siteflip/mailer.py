@@ -24,7 +24,7 @@ def footer(cfg: dict) -> str:
             "Not interested? Reply \"no thanks\" and I won't email again.")
 
 
-def send(cfg: dict, to: str, subject: str, body: str, in_reply_to: str | None = None) -> str:
+def send(cfg: dict, to: str, subject: str, body: str, in_reply_to: str | None = None, html: str | None = None) -> str:
     me, smtp = cfg["me"], cfg["sending"]["smtp"]
     msg = EmailMessage()
     domain = me["email"].split("@")[-1]
@@ -38,6 +38,8 @@ def send(cfg: dict, to: str, subject: str, body: str, in_reply_to: str | None = 
         msg["In-Reply-To"] = in_reply_to
         msg["References"] = in_reply_to
     msg.set_content(body + footer(cfg))
+    if html:
+        msg.add_alternative(html, subtype="html")
 
     user = smtp.get("username") or me["email"]
     pw = os.environ["SITEFLIP_SMTP_PASSWORD"]

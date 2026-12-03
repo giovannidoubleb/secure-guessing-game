@@ -47,3 +47,9 @@ sending:
     port: 993
     username: ""
     folder: INBOX
+
+# So the website links in your emails work: a public GitHub repo you cloned and can push to.
+publish:
+  git_dir: "~/secure-guessing-game"
+  github: "giovannidoubleb/secure-guessing-game"
+  subdir: previews

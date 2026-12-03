@@ -10,7 +10,7 @@ import requests
 
 UA = {"User-Agent": "siteflip/0.1 (local business finder)"}
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 
 # Default mix of business types that usually buy websites.
 DEFAULT_FILTERS = [
@@ -78,22 +78,43 @@ def _address(tags: dict) -> str:
     return ", ".join(p for p in parts if p)
 
 
-def find_businesses(location: str, radius_km: float, categories: list[str], limit: int) -> list[dict]:
-    lat, lon = geocode(location)
-    q = build_query(lat, lon, int(radius_km * 1000), categories)
-    data = None
-    for url in OVERPASS:
+def _overpass(q: str) -> dict | None:
+    for url in OVERPASS * 2:
         try:
             r = requests.post(url, data={"data": q}, headers=UA, timeout=200)
             r.raise_for_status()
-            data = r.json()
-            break
+            return r.json()
         except (requests.RequestException, ValueError):
             time.sleep(2)
-    if data is None:
+    return None
+
+
+def find_businesses(location: str, radius_km: float, categories: list[str], limit: int) -> list[dict]:
+    lat, lon = geocode(location)
+    if radius_km <= 8:
+        data = _overpass(build_query(lat, lon, int(radius_km * 1000), categories))
+        elements = data.get("elements", []) if data else None
+    else:  # big areas time out in one go, so search in tiles (nearest tiles first)
+        filters = [CATEGORY_FILTERS.get(c, f'["shop"="{c}"]') for c in categories] if categories else DEFAULT_FILTERS
+        dlat, dlon = radius_km / 111, radius_km / (111 * math.cos(math.radians(lat)))
+        n = max(2, math.ceil(radius_km / 12))
+        tiles = sorted(((i, j) for i in range(n) for j in range(n)), key=lambda t: (t[0] - (n - 1) / 2) ** 2 + (t[1] - (n - 1) / 2) ** 2)
+        elements, got = [], False
+        for i, j in tiles:
+            s, w = lat - dlat + 2 * dlat * i / n, lon - dlon + 2 * dlon * j / n
+            bb = f"{s},{w},{s + 2 * dlat / n},{w + 2 * dlon / n}"
+            parts = "".join(f'nwr({bb})["name"]{f};' for f in filters)
+            data = _overpass(f"[out:json][timeout:120];({parts});out center tags;")
+            if data:
+                got = True
+                elements += data.get("elements", [])
+            if len(elements) >= limit:
+                break
+        elements = elements if got else None
+    if elements is None:
         raise RuntimeError("OpenStreetMap (Overpass) didn't answer; try again in a few minutes.")
     out = []
-    for el in data.get("elements", []):
+    for el in elements:
         t = el.get("tags", {})
         name = t.get("name")
         if not name:

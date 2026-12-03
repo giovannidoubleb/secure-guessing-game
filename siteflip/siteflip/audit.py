@@ -72,6 +72,8 @@ def audit(business: dict) -> tuple[int, list[dict], dict]:
         return 95, [_finding(95, "down", "website doesn't load at all right now")], facts
 
     findings: list[dict] = []
+    if r.status_code in (401, 403, 429, 503):  # bot protection: we can't see the real page, so don't judge it
+        return 0, [], facts
     if r.status_code >= 400:
         findings.append(_finding(60, "error", f"homepage returns an error page (HTTP {r.status_code})"))
 
