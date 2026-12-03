@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tony's Family Pizzeria | Hand-Tossed New York Style Pizza in Austin, TX</title>
+<meta name="description" content="Tony's Family Pizzeria on Oak Street in Austin, TX: family-owned, serving hand-tossed New York style pizza, calzones, garlic knots and fresh salads. Catering for parties, offices and little league teams. Call (512) 555-0147.">
+<meta name="theme-color" content="#b3261e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tony's Family Pizzeria | New York Style Pizza in Austin">
+<meta property="og:description" content="Family-owned pizzeria serving hand-tossed New York style pizza, calzones, garlic knots and fresh salads. Catering available. Call ahead for pickup.">
+<meta property="og:locale" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Tony's Family Pizzeria",
+  "servesCuisine": ["Pizza", "Italian"],
+  "telephone": "+1-512-555-0147",
+  "email": "tonyspizza@example-mail.net",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "418 Oak Street",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:00", "closes": "23:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "20:00"}
+  ]
+}
+</script>
+<style>
+:root{
+  --red:#b3261e;
+  --red-dark:#8a1c16;
+  --cream:#fbf5ea;
+  --cream-2:#f3e8d4;
+  --ink:#231a14;
+  --muted:#5e5048;
+  --basil:#2f6b3a;
+  --gold:#e8a33d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(35,26,20,.12);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--cream)}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(1.9rem,5vw,2.75rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+
+/* Preview banner */
+.preview{background:var(--ink);color:#f5ece0;font-size:.85rem;line-height:1.4}
+.preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.45rem 0}
+.preview button{background:none;border:0;color:inherit;font-size:1.25rem;line-height:1;cursor:pointer;padding:.2rem .5rem;border-radius:6px}
+.preview button:hover{background:rgba(255,255,255,.12)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,245,234,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid rgba(35,26,20,.1)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--ink)}
+.brand-mark{width:42px;height:42px;border-radius:50%;background:
+  radial-gradient(circle at 35% 35%,var(--red) 0 9%,transparent 10%),
+  radial-gradient(circle at 65% 60%,var(--red) 0 9%,transparent 10%),
+  radial-gradient(circle at 40% 70%,var(--basil) 0 7%,transparent 8%),
+  radial-gradient(circle,var(--gold) 0 62%,#d48a2a 63% 100%);flex:none;box-shadow:inset 0 0 0 3px #c47a22}
+.brand-name{font-family:"Alfa Slab One",Georgia,serif;font-size:1.15rem;line-height:1.05}
+.brand-name small{display:block;font-family:"Work Sans",sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.nav{display:none;gap:1.5rem}
+.nav a{color:var(--ink);text-decoration:none;font-weight:500}
+.nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:inherit;font-weight:700;text-decoration:none;border:0;border-radius:999px;padding:.8rem 1.4rem;cursor:pointer;transition:transform .15s,background .15s;min-height:48px}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.btn svg{width:18px;height:18px;flex:none}
+.call-btn{padding:.6rem 1.05rem;font-size:.95rem}
+.call-btn .num{display:none}
+@media (min-width:860px){.nav{display:flex}.call-btn .num{display:inline}.call-btn .lbl{display:none}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 90% 10%,rgba(232,163,61,.35),transparent 40%),
+  radial-gradient(circle at 0% 100%,rgba(47,107,58,.18),transparent 45%),
+  var(--cream)}
+.hero .wrap{display:grid;gap:2.5rem;padding:3.5rem 0 4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--cream-2);color:var(--red-dark);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.4rem,8vw,4.4rem);color:var(--ink)}
+.hero h1 span{color:var(--red)}
+.hero .lead{font-size:1.2rem;color:var(--muted);max-width:34ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;align-items:center}
+.hero-actions .sub{font-size:.95rem;color:var(--muted)}
+.hero-art{position:relative;aspect-ratio:1;max-width:440px;width:100%;justify-self:center}
+.pie{position:absolute;inset:0;border-radius:50%;background:
+  radial-gradient(circle at 30% 30%,var(--red) 0 6%,transparent 6.5%),
+  radial-gradient(circle at 62% 24%,var(--red) 0 6%,transparent 6.5%),
+  radial-gradient(circle at 72% 55%,var(--red) 0 6%,transparent 6.5%),
+  radial-gradient(circle at 40% 62%,var(--red) 0 6%,transparent 6.5%),
+  radial-gradient(circle at 55% 80%,var(--red) 0 6%,transparent 6.5%),
+  radial-gradient(circle at 25% 52%,var(--basil) 0 3.5%,transparent 4%),
+  radial-gradient(circle at 50% 42%,var(--basil) 0 3.5%,transparent 4%),
+  radial-gradient(circle at 80% 38%,var(--basil) 0 3.5%,transparent 4%),
+  radial-gradient(circle at 36% 82%,var(--basil) 0 3.5%,transparent 4%),
+  radial-gradient(circle,#f6d27a 0 74%,#e0ac52 76%,#c98a3a 84%,#b5752c 100%);
+  box-shadow:var(--shadow),inset 0 0 40px rgba(120,60,10,.25)}
+.pie::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 59deg,rgba(120,60,10,.35) 59deg 60deg,transparent 60deg 119deg,rgba(120,60,10,.35) 119deg 120deg,transparent 120deg 179deg,rgba(120,60,10,.35) 179deg 180deg,transparent 180deg 239deg,rgba(120,60,10,.35) 239deg 240deg,transparent 240deg 299deg,rgba(120,60,10,.35) 299deg 300deg,transparent 300deg 359deg,rgba(120,60,10,.35) 359deg 360deg);mask:radial-gradient(circle,#000 0 74%,transparent 75%);-webkit-mask:radial-gradient(circle,#000 0 74%,transparent 75%)}
+.badge{position:absolute;right:-4%;bottom:6%;background:var(--red);color:#fff;border-radius:50%;width:34%;aspect-ratio:1;display:grid;place-items:center;text-align:center;font-family:"Alfa Slab One",serif;font-size:clamp(.85rem,2.4vw,1.1rem);line-height:1.1;transform:rotate(-10deg);box-shadow:var(--shadow);padding:.5rem}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:5rem 0 5.5rem}}
+
+/* Checker strip */
+.checker{height:18px;background:repeating-conic-gradient(var(--red) 0 25%,var(--cream) 0 50%) 0 0/18px 18px}
+
+/* Sections */
+section{padding:4.5rem 0}
+.section-head{max-width:640px;margin-bottom:2.5rem}
+.section-head p{color:var(--muted);font-size:1.1rem}
+
+/* Menu */
+.menu{background:#fff}
+.menu-grid{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media (min-width:600px){.menu-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:980px){.menu-grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--cream);border-radius:var(--radius);padding:1.6rem;border:1px solid rgba(35,26,20,.08);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;margin-bottom:1rem}
+.icon svg{width:28px;height:28px}
+.card:nth-child(2) .icon{background:var(--gold);color:var(--ink)}
+.card:nth-child(3) .icon{background:var(--ink)}
+.card:nth-child(4) .icon{background:var(--basil)}
+.card p{color:var(--muted);margin:0}
+.menu-note{margin-top:2rem;padding:1.1rem 1.4rem;background:var(--cream-2);border-left:5px solid var(--red);border-radius:8px}
+.menu-note a{font-weight:700}
+
+/* Catering */
+.catering{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.catering::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.07)}
+.catering .wrap{display:grid;gap:2rem;align-items:center;position:relative}
+.catering h2{color:#fff}
+.catering p{color:#fbe3df}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:1.25rem 0 0}
+.chips li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.55rem 1rem;border-radius:999px;font-weight:600}
+.catering .btn{background:#fff;color:var(--red-dark)}
+.catering .btn:hover{background:var(--cream)}
+@media (min-width:860px){.catering .wrap{grid-template-columns:1.4fr 1fr}.catering .cta-col{justify-self:end}}
+
+/* About */
+.about .wrap{display:grid;gap:2.5rem;align-items:center}
+.about-art{border-radius:var(--radius);min-height:260px;background:
+  linear-gradient(135deg,rgba(35,26,20,.0),rgba(35,26,20,.15)),
+  repeating-conic-gradient(var(--red) 0 25%,#fff 0 50%) 0 0/48px 48px;position:relative;box-shadow:var(--shadow)}
+.about-art::after{content:"Family\A Owned";white-space:pre;position:absolute;inset:18% 14%;background:var(--cream);border-radius:var(--radius);display:grid;place-items:center;text-align:center;font-family:"Alfa Slab One",serif;font-size:clamp(1.6rem,4.5vw,2.4rem);line-height:1.1;color:var(--red);box-shadow:var(--shadow)}
+.about ul{padding-left:1.2rem;margin:0}
+.about li{margin-bottom:.4rem}
+@media (min-width:860px){.about .wrap{grid-template-columns:.9fr 1.1fr}}
+
+/* Visit */
+.visit{background:var(--cream-2)}
+.visit-grid{display:grid;gap:1.5rem}
+@media (min-width:860px){.visit-grid{grid-template-columns:1fr 1fr}}
+.panel{background:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:0 2px 10px rgba(35,26,20,.06)}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding:.75rem 0;border-bottom:1px dashed rgba(35,26,20,.18)}
+.hours td{text-align:right;font-weight:600}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.hours tr.today th,.hours tr.today td{color:var(--red)}
+.status{display:inline-block;margin-top:1rem;font-weight:700;font-size:.95rem}
+.addr{font-size:1.25rem;font-weight:600;margin-bottom:1.2rem}
+.panel .btn{margin:.3rem .4rem .3rem 0}
+.map-art{margin-top:1.4rem;height:140px;border-radius:10px;background:
+  linear-gradient(90deg,transparent 47%,#fff 47% 53%,transparent 53%),
+  linear-gradient(0deg,transparent 40%,#fff 40% 46%,transparent 46%),
+  linear-gradient(20deg,transparent 70%,#fff 70% 73%,transparent 73%),
+  #dfe8d6;position:relative}
+.map-art::after{content:"";position:absolute;left:50%;top:43%;width:26px;height:26px;background:var(--red);border-radius:50% 50% 50% 0;transform:translate(-50%,-100%) rotate(-45deg);box-shadow:0 4px 8px rgba(0,0,0,.25)}
+
+/* Contact */
+.contact .wrap{display:grid;gap:2.5rem}
+@media (min-width:860px){.contact .wrap{grid-template-columns:.9fr 1.1fr}}
+.contact-list{list-style:none;padding:0;margin:1.5rem 0 0}
+.contact-list li{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:1rem}
+.contact-list svg{width:22px;height:22px;color:var(--red);flex:none;margin-top:.2rem}
+.contact-list a{color:var(--ink);font-weight:600;word-break:break-word}
+form{background:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow);display:grid;gap:1rem}
+.row{display:grid;gap:1rem}
+@media (min-width:600px){.row{grid-template-columns:1fr 1fr}}
+label{font-weight:600;font-size:.95rem;display:block;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:.75rem .9rem;border:1.5px solid #d5c8b6;border-radius:10px;background:var(--cream);color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+.form-note{font-size:.88rem;color:var(--muted);margin:0}
+
+/* Footer */
+footer{background:var(--ink);color:#d9cdbf;padding:2.5rem 0 6rem;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+footer .brand-name{color:#fff}
+
+/* Mobile sticky call bar */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(35,26,20,.96)}
+.mobile-bar .btn{min-height:50px;padding:.6rem}
+.mobile-bar .btn-ghost{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+@media (min-width:860px){.mobile-bar{display:none}footer{padding-bottom:2.5rem}}
+</style>
+</head>
+<body>
+
+<div class="preview" id="preview" role="region" aria-label="Preview notice">
+  <div class="wrap">
+    <span>Free redesign preview by Your Studio. Not the official Tony's Family Pizzeria website.</span>
+    <button type="button" aria-label="Dismiss notice" onclick="document.getElementById('preview').remove()">&times;</button>
+  </div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tony's Family Pizzeria, home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Tony's<small>Family Pizzeria</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#catering">Catering</a>
+      <a href="#about">About</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red call-btn" href="tel:+15125550147" aria-label="Call Tony's Family Pizzeria at (512) 555-0147">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="lbl">Call</span><span class="num">(512) 555-0147</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Oak Street · Austin, TX</span>
+        <h1 id="hero-title">Hand-tossed <span>New York style</span> pizza, made by family.</h1>
+        <p class="lead">Big foldable slices, golden calzones, garlic knots and fresh salads from a family-owned pizzeria right here in Austin.</p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="tel:+15125550147">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call to Order Pickup
+          </a>
+          <span class="sub">or <a href="#menu">see what we make</a></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="pie"></div>
+        <div class="badge">Call ahead<br>for pickup</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="checker" aria-hidden="true"></div>
+
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="menu-title">What's coming out of the oven</h2>
+        <p>Simple, classic pizzeria favorites, done the New York way.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 20h20L12 2z"/><circle cx="10" cy="14" r="1.3" fill="currentColor"/><circle cx="14" cy="16" r="1.3" fill="currentColor"/><circle cx="12" cy="10" r="1.3" fill="currentColor"/></svg></div>
+          <h3>New York Style Pizza</h3>
+          <p>Hand-tossed dough stretched thin with a chewy, crisp-edged crust. The classic big slice you can fold.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15a9 9 0 0 1 18 0z"/><path d="M3 15c1 1.5 2 1.5 3 0s2-1.5 3 0 2 1.5 3 0 2-1.5 3 0 2 1.5 3 0 2-1.5 3 0"/></svg></div>
+          <h3>Calzones</h3>
+          <p>Folded, sealed and baked until golden, with the good stuff tucked inside.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7c-3 0-4 3-2 5s6 2 8 0 1-5-2-5"/><path d="M10 12c2 2 6 3 8 1"/><circle cx="17" cy="6" r="2"/></svg></div>
+          <h3>Garlic Knots</h3>
+          <p>Soft, twisted knots of pizza dough. The side order nobody regrets.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M12 12c0-4 2-7 6-8-1 4-3 6-6 8z"/><path d="M12 12c0-3-2-5-5-6 0 3 2 5 5 6z"/></svg></div>
+          <h3>Fresh Salads</h3>
+          <p>Crisp, fresh salads to round out the table, or to keep things light.</p>
+        </article>
+      </div>
+      <p class="menu-note"><strong>Ordering pickup?</strong> Give us a call ahead at <a href="tel:+15125550147">(512) 555-0147</a> and we'll have it ready for you.</p>
+    </div>
+  </section>
+
+  <section class="catering" id="catering" aria-labelledby="catering-title">
+    <div class="wrap">
+      <div>
+        <h2 id="catering-title">Feeding a crowd? We cater.</h2>
+        <p>From birthday parties to office lunches to the whole team after the game, we'll bring the pizza so you can enjoy the day.</p>
+        <ul class="chips" aria-label="Catering occasions">
+          <li>Parties</li>
+          <li>Office lunches</li>
+          <li>Little league teams</li>
+        </ul>
+      </div>
+      <div class="cta-col">
+        <a class="btn" href="#contact" data-topic="Catering">Ask About Catering</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-art" role="img" aria-label="Red and white checkered pattern with the words Family Owned"></div>
+      <div>
+        <h2 id="about-title">A family pizzeria on Oak Street</h2>
+        <p>Tony's is a family-owned pizzeria in Austin. We keep things straightforward: hand-tossed New York style pizza, calzones, garlic knots and fresh salads, made for the neighborhood.</p>
+        <p>Whether you're grabbing dinner for the family, picking up lunch for the office, or feeding a little league team that just finished a game, we're glad to have you.</p>
+        <ul>
+          <li>Family owned and operated</li>
+          <li>Hand-tossed New York style dough</li>
+          <li>Call-ahead pickup orders</li>
+          <li>Catering for groups big and small</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="visit-title">Hours &amp; location</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Opening hours</h3>
+          <table class="hours">
+            <caption class="skip">Weekly opening hours</caption>
+            <tbody>
+              <tr data-days="1,2,3,4"><th scope="row">Monday – Thursday</th><td>11am – 9pm</td></tr>
+              <tr data-days="5,6"><th scope="row">Friday – Saturday</th><td>11am – 11pm</td></tr>
+              <tr data-days="0"><th scope="row">Sunday</th><td>12pm – 8pm</td></tr>
+            </tbody>
+          </table>
+          <span class="status" id="status" aria-live="polite"></span>
+        </div>
+        <div class="panel">
+          <h3>Find us</h3>
+          <p class="addr">418 Oak Street<br>Austin, TX</p>
+          <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=Tony%27s%20Family%20Pizzeria%2C%20418%20Oak%20Street%2C%20Austin%2C%20TX" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-ghost" href="tel:+15125550147">(512) 555-0147</a>
+          <div class="map-art" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>The fastest way to place a pickup order is to call. For catering questions or anything else, send us a message.</p>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            <div><a href="tel:+15125550147">(512) 555-0147</a><br><small>Call ahead for pickup</small></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <div><a href="mailto:tonyspizza@example-mail.net">tonyspizza@example-mail.net</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            <div>418 Oak Street, Austin, TX</div>
+          </li>
+        </ul>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="row">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="phone">Phone <span style="font-weight:400">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+        </div>
+        <div>
+          <label for="topic">What's it about?</label>
+          <select id="topic" name="topic">
+            <option>General question</option>
+            <option>Catering</option>
+            <option>Party or team order</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="Tell us the date, headcount, or anything else we should know."></textarea>
+        </div>
+        <button class="btn btn-red" type="submit">Send Message</button>
+        <p class="form-note">This opens your email app with your message ready to send to Tony's. For same-day pickup orders, please call.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand-name">Tony's Family Pizzeria</div>
+      <div>418 Oak Street, Austin, TX · <a href="tel:+15125550147">(512) 555-0147</a></div>
+    </div>
+    <div>&copy; <span id="year">2026</span> Tony's Family Pizzeria</div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-red" href="tel:+15125550147">Call Now</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Tony%27s%20Family%20Pizzeria%2C%20418%20Oak%20Street%2C%20Austin%2C%20TX" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Highlight today's hours and show open/closed status (local device time)
+  var hours = {0:[12,20],1:[11,21],2:[11,21],3:[11,21],4:[11,21],5:[11,23],6:[11,23]};
+  var now = new Date(), d = now.getDay(), h = now.getHours() + now.getMinutes()/60;
+  document.querySelectorAll('.hours tr').forEach(function(tr){
+    if (tr.dataset.days.split(',').indexOf(String(d)) > -1) tr.classList.add('today');
+  });
+  var s = document.getElementById('status'), t = hours[d];
+  var fmt = function(x){ return (x > 12 ? x - 12 : x) + (x >= 12 ? 'pm' : 'am'); };
+  s.textContent = (h >= t[0] && h < t[1]) ? 'Open now · until ' + fmt(t[1]) : 'Closed now · today ' + fmt(t[0]) + ' – ' + fmt(t[1]);
+  s.style.color = (h >= t[0] && h < t[1]) ? 'var(--basil)' : 'var(--muted)';
+
+  // Catering button preselects topic
+  document.querySelectorAll('[data-topic]').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('topic').value = a.dataset.topic; });
+  });
+
+  // Contact form -> mailto
+  document.getElementById('contact-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    if (!f.name.value.trim() || !f.message.value.trim()) { (f.name.value.trim() ? f.message : f.name).focus(); return; }
+    var body = f.message.value + '\n\n' + f.name.value + (f.phone.value ? '\n' + f.phone.value : '');
+    location.href = 'mailto:tonyspizza@example-mail.net?subject=' + encodeURIComponent(f.topic.value + ' - from ' + f.name.value) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

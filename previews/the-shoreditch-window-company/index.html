@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Shoreditch Window Company | Window Makers in Gravesend, Kent</title>
+<meta name="description" content="The Shoreditch Window Company is a window construction workshop at A6 West Mill, Gravesend, DA11 0DL. Call 01474 709530 or email enquiries@shoreditchwindows.co.uk to discuss your windows.">
+<meta name="theme-color" content="#fbfbf9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Shoreditch Window Company | Gravesend">
+<meta property="og:description" content="Window construction from our workshop at West Mill, Gravesend. Call 01474 709530 to talk through your project.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="The Shoreditch Window Company">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "The Shoreditch Window Company",
+  "telephone": "+441474709530",
+  "email": "enquiries@shoreditchwindows.co.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "A6 West Mill",
+    "addressLocality": "Gravesend",
+    "postalCode": "DA11 0DL",
+    "addressCountry": "GB"
+  }
+}
+</script>
+<style>
+  :root{
+    --bg:#fbfbf9;
+    --ink:#121417;
+    --ink-2:#3d434b;
+    --muted:#6b727c;
+    --line:rgba(18,20,23,.08);
+    --card:#ffffff;
+    --accent:#cfe3ef;
+    --accent-2:#e6efe9;
+    --accent-ink:#3f6a83;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(18,20,23,.03), 0 12px 40px -12px rgba(30,60,90,.10), 0 40px 80px -40px rgba(30,60,90,.12);
+    --max:1120px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:8px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;z-index:100}
+  .skip:focus{left:12px;top:12px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+  /* Banner */
+  .notice{
+    position:relative;z-index:60;background:#f1f3f2;border-bottom:1px solid var(--line);
+    font-size:12.5px;color:var(--ink-2);text-align:center;padding:8px 44px;line-height:1.45;
+  }
+  .notice button{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:30px;height:30px;border:0;background:transparent;border-radius:50%;
+    cursor:pointer;color:var(--muted);display:grid;place-items:center;
+  }
+  .notice button:hover{background:rgba(0,0,0,.05)}
+  .notice[hidden]{display:none}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,251,249,.78);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s;
+  }
+  header.site.scrolled{border-bottom-color:var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.02em;font-size:15px}
+  .brand-mark{width:30px;height:30px;border-radius:9px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px -6px rgba(30,60,90,.2)}
+  .brand span small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:0}
+  nav.links{display:none;gap:28px;font-size:14px;color:var(--ink-2)}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--ink)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:999px;font:inherit;font-weight:500;font-size:15px;letter-spacing:-.01em;
+    text-decoration:none;padding:14px 24px;min-height:48px;cursor:pointer;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    border:1px solid transparent;white-space:nowrap;
+  }
+  .btn-dark{background:var(--ink);color:#fff;box-shadow:0 10px 24px -10px rgba(18,20,23,.5)}
+  .btn-dark:hover{transform:translateY(-1px);box-shadow:0 14px 30px -12px rgba(18,20,23,.55)}
+  .btn-ghost{background:rgba(255,255,255,.7);color:var(--ink);border-color:rgba(18,20,23,.14)}
+  .btn-ghost:hover{background:#fff;border-color:rgba(18,20,23,.24)}
+  .btn-sm{padding:10px 16px;min-height:42px;font-size:14px}
+
+  /* Washes */
+  .wash{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:0;opacity:.9}
+  .w1{width:520px;height:520px;background:var(--accent);top:-140px;left:50%;transform:translateX(-80%)}
+  .w2{width:420px;height:420px;background:var(--accent-2);top:40px;left:50%;transform:translateX(10%)}
+  .w3{width:360px;height:360px;background:#f3ead9;top:260px;left:50%;transform:translateX(-30%);opacity:.6}
+
+  /* Hero */
+  .hero{position:relative;padding:96px 0 88px;text-align:center;overflow:hidden}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);
+  }
+  .hero .eyebrow{background:rgba(255,255,255,.75);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--accent-ink);opacity:.7}
+  h1{
+    font-weight:300;letter-spacing:-.045em;line-height:1.04;
+    font-size:clamp(42px,10.5vw,88px);margin:26px auto 22px;max-width:14ch;
+  }
+  h1 em{font-style:normal;font-weight:500}
+  .lead{font-size:clamp(17px,2.4vw,19px);color:var(--ink-2);max-width:34ch;margin:0 auto 36px;font-weight:400}
+  .cta{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center}
+  .hero-meta{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font-size:13.5px;color:var(--muted)}
+  .hero-meta span{display:inline-flex;align-items:center;gap:7px}
+
+  /* Window illustration */
+  .pane-art{margin:64px auto 0;max-width:520px;position:relative}
+  .pane-card{
+    background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow);
+    backdrop-filter:blur(6px);
+  }
+  .pane-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:16/10}
+  .pane{
+    border-radius:14px;border:1px solid rgba(63,106,131,.14);
+    background:linear-gradient(150deg,#eef5fa 0%,#dbe9f2 45%,#f6f9fb 46%,#e7f0f5 100%);
+    position:relative;overflow:hidden;
+  }
+  .pane::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.75) 38%,transparent 46%)}
+  .pane:nth-child(2){background:linear-gradient(150deg,#eef4ef 0%,#dde9e1 50%,#f5f8f5 51%,#e9f1eb 100%)}
+  .pane:nth-child(3){background:linear-gradient(150deg,#f6f1e7 0%,#ece3d2 48%,#faf7f1 49%,#f1ebdf 100%)}
+
+  /* Sections */
+  section{position:relative;padding:88px 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 52px}
+  h2{font-weight:400;letter-spacing:-.035em;line-height:1.1;font-size:clamp(32px,6vw,52px);margin:14px 0 16px}
+  .sec-head p{color:var(--ink-2);margin:0;font-size:17px}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:30px 26px;position:relative;overflow:hidden;
+  }
+  .icon{
+    width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+    display:grid;place-items:center;background:linear-gradient(180deg,#fff,#f5f8fa);margin-bottom:22px;color:var(--ink);
+  }
+  .card h3{font-weight:500;font-size:20px;letter-spacing:-.025em;margin:0 0 8px}
+  .card p{margin:0;color:var(--ink-2);font-size:15.5px}
+
+  .bento{display:grid;gap:16px;grid-template-columns:1fr}
+  .bento .feature{
+    background:linear-gradient(160deg,#ffffff 0%,#f4f8fb 100%);
+    min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;
+  }
+  .bento .feature::before{
+    content:"";position:absolute;width:300px;height:300px;right:-90px;top:-110px;border-radius:50%;
+    background:var(--accent);filter:blur(60px);opacity:.7;
+  }
+  .bento .feature > *{position:relative}
+  .bento .feature h3{font-size:26px;font-weight:400;letter-spacing:-.03em}
+  .bento .feature .icon{margin-bottom:auto}
+  .bento .feature .spacer{height:48px}
+
+  /* About */
+  .about-grid{display:grid;gap:16px;grid-template-columns:1fr}
+  .about-copy{padding:38px 28px}
+  .about-copy h2{text-align:left;margin-top:12px}
+  .about-copy p{color:var(--ink-2);font-size:16.5px;margin:0 0 16px}
+  .about-copy p:last-child{margin-bottom:0}
+  .about-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  .about-list li{display:flex;gap:14px;align-items:flex-start;font-size:15.5px;color:var(--ink-2)}
+  .about-list li strong{display:block;color:var(--ink);font-weight:500;font-size:16px;letter-spacing:-.01em}
+  .tick{flex:0 0 28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:#fff;margin-top:1px}
+
+  /* Visit */
+  .visit-grid{display:grid;gap:16px;grid-template-columns:1fr}
+  .info-row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+  .info-row:first-of-type{border-top:0;padding-top:4px}
+  .info-row .label{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:4px}
+  .info-row .val{font-size:17px;letter-spacing:-.01em;color:var(--ink)}
+  .info-row a{text-decoration:none}
+  .info-row a:hover{text-decoration:underline;text-underline-offset:3px}
+  .map-card{
+    min-height:300px;padding:0;display:flex;align-items:flex-end;
+    background:
+      radial-gradient(circle at 58% 46%, rgba(63,106,131,.18) 0 10px, transparent 11px),
+      radial-gradient(circle at 58% 46%, rgba(63,106,131,.08) 0 46px, transparent 47px),
+      linear-gradient(90deg, rgba(18,20,23,.04) 1px, transparent 1px) 0 0/40px 40px,
+      linear-gradient(0deg, rgba(18,20,23,.04) 1px, transparent 1px) 0 0/40px 40px,
+      linear-gradient(160deg,#f4f8fb,#eef3ef);
+  }
+  .map-card .pin{position:absolute;left:58%;top:46%;transform:translate(-50%,-100%);color:var(--accent-ink)}
+  .map-card .map-foot{
+    position:relative;margin:16px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:18px;padding:16px 18px;width:calc(100% - 32px);
+    display:flex;flex-direction:column;gap:12px;
+  }
+  .map-foot strong{font-weight:500;letter-spacing:-.01em}
+  .map-foot span{color:var(--muted);font-size:14px}
+
+  /* Contact */
+  .contact{text-align:center;overflow:hidden}
+  .contact .wash{opacity:.7}
+  .contact-card{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:56px 26px;text-align:center}
+  .contact-card h2{margin-top:14px}
+  .contact-card p{color:var(--ink-2);max-width:42ch;margin:0 auto 32px;font-size:17px}
+  .contact-alt{margin-top:26px;font-size:14.5px;color:var(--muted)}
+  .contact-alt a{color:var(--ink);text-underline-offset:3px}
+
+  footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .foot{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+  .foot a{text-decoration:none}
+  .foot a:hover{color:var(--ink)}
+
+  /* Reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn{transition:none}
+  }
+
+  @media (min-width:640px){
+    .cta{flex-direction:row}
+    .bento{grid-template-columns:1fr 1fr}
+    .bento .feature{grid-column:span 2}
+    .map-card .map-foot{flex-direction:row;align-items:center;justify-content:space-between}
+  }
+  @media (min-width:900px){
+    nav.links{display:flex}
+    .hero{padding:132px 0 110px}
+    section{padding:120px 0}
+    .bento{grid-template-columns:repeat(3,1fr)}
+    .bento .feature{grid-column:span 2;grid-row:span 2;min-height:100%}
+    .card{padding:34px 32px}
+    .about-grid{grid-template-columns:1.25fr 1fr}
+    .about-copy{padding:52px 48px}
+    .visit-grid{grid-template-columns:1fr 1.2fr}
+    .contact-card{padding:72px 56px}
+  }
+</style>
+</head>
+<body>
+
+<div class="notice" id="notice" role="region" aria-label="Preview notice">
+  Free redesign preview by an independent web designer. Not the official The Shoreditch Window Company website.
+  <button type="button" id="notice-close" aria-label="Dismiss notice">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="The Shoreditch Window Company, back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg>
+      </span>
+      <span>The Shoreditch Window Co.<small>Gravesend, Kent</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">What we do</a>
+      <a href="#about">About</a>
+      <a href="#visit">Find us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-dark btn-sm" href="tel:+441474709530" aria-label="Call 01474 709530">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wash w1" aria-hidden="true"></div>
+    <div class="wash w2" aria-hidden="true"></div>
+    <div class="wash w3" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Window makers · West Mill, Gravesend</span>
+      <h1 id="hero-title" class="reveal d1">Windows, <em>made</em> with care.</h1>
+      <p class="lead reveal d2">A window construction workshop in Gravesend. Tell us about your project and we’ll talk it through.</p>
+      <div class="cta reveal d3">
+        <a class="btn btn-dark" href="tel:+441474709530">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call 01474 709530
+        </a>
+        <a class="btn btn-ghost" href="mailto:enquiries@shoreditchwindows.co.uk">Email an enquiry</a>
+      </div>
+      <div class="hero-meta reveal d3">
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          A6 West Mill, DA11 0DL
+        </span>
+        <span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          enquiries@shoreditchwindows.co.uk
+        </span>
+      </div>
+
+      <div class="pane-art reveal" aria-hidden="true">
+        <div class="pane-card">
+          <div class="pane-grid">
+            <div class="pane"></div><div class="pane"></div>
+            <div class="pane"></div><div class="pane"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2 id="services-title">Window construction, start to finish.</h2>
+        <p>We’re a workshop that builds windows. Every property is different, so the best first step is a conversation about yours.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card feature reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg>
+          </div>
+          <div class="spacer"></div>
+          <h3>Windows built in our workshop</h3>
+          <p>Window construction is our trade. We work from our unit at West Mill in Gravesend, where windows are made to suit the openings they’re going into.</p>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l6-6M14 4l6 6-8 8-6-6z"/><path d="M12 6l6 6"/></svg>
+          </div>
+          <h3>Made to measure</h3>
+          <p>Sizes and details are worked out for your property rather than taken off a shelf.</p>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg>
+          </div>
+          <h3>Straight-talking advice</h3>
+          <p>Not sure what you need? Call or email and we’ll help you work out the right approach.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="card about-copy reveal">
+        <span class="eyebrow">About us</span>
+        <h2 id="about-title">A local workshop, not a call centre.</h2>
+        <p>The Shoreditch Window Company is a window construction business based at West Mill in Gravesend, Kent.</p>
+        <p>When you get in touch, you’re speaking to the people who make the windows. That means clear answers about what’s possible for your home or building, and a single point of contact from first enquiry onwards.</p>
+      </div>
+      <div class="card reveal d1">
+        <span class="eyebrow">How it works</span>
+        <ul class="about-list" style="margin-top:22px">
+          <li>
+            <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+            <span><strong>Get in touch</strong>Call 01474 709530 or email us with a few details about your project.</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+            <span><strong>Talk it through</strong>We’ll discuss what you have in mind and what will work for your property.</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>
+            <span><strong>Made in Gravesend</strong>Your windows are constructed at our West Mill workshop.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Hours &amp; location</span>
+        <h2 id="visit-title">Find the workshop.</h2>
+        <p>We’re at West Mill in Gravesend. Please ring ahead before visiting so we can make sure someone is free to see you.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="card reveal">
+          <div class="info-row">
+            <span class="icon" style="margin:0;flex:0 0 46px" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <div>
+              <div class="label">Address</div>
+              <address class="val" style="font-style:normal">A6 West Mill<br>Gravesend<br>DA11 0DL</address>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="icon" style="margin:0;flex:0 0 46px" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <div class="label">Opening hours</div>
+              <div class="val">Please call to check before visiting</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="icon" style="margin:0;flex:0 0 46px" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+            <div>
+              <div class="label">Phone</div>
+              <div class="val"><a href="tel:+441474709530">01474 709530</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card map-card reveal d1">
+          <svg class="pin" width="34" height="34" viewBox="0 0 24 24" fill="#fff" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div class="map-foot">
+            <div>
+              <strong>West Mill, Gravesend</strong><br>
+              <span>A6 West Mill, DA11 0DL</span>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=A6+West+Mill%2C+Gravesend%2C+DA11+0DL" target="_blank" rel="noopener">
+              Open in Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wash w1" aria-hidden="true" style="top:0"></div>
+    <div class="wash w2" aria-hidden="true" style="top:120px"></div>
+    <div class="wrap">
+      <div class="card contact-card reveal">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">Let’s talk about your windows.</h2>
+        <p>The quickest way to reach us is by phone. Prefer to write? Send an email with a few details and we’ll get back to you.</p>
+        <div class="cta">
+          <a class="btn btn-dark" href="tel:+441474709530">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            Call 01474 709530
+          </a>
+          <a class="btn btn-ghost" href="mailto:enquiries@shoreditchwindows.co.uk?subject=Window%20enquiry">Email us</a>
+        </div>
+        <p class="contact-alt">enquiries@shoreditchwindows.co.uk<br>A6 West Mill, Gravesend, DA11 0DL</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>&copy; <span id="yr">2026</span> The Shoreditch Window Company · A6 West Mill, Gravesend, DA11 0DL</div>
+    <div><a href="tel:+441474709530">01474 709530</a> · <a href="mailto:enquiries@shoreditchwindows.co.uk">enquiries@shoreditchwindows.co.uk</a></div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var n=document.getElementById('notice');
+    try{ if(sessionStorage.getItem('noticeClosed')) n.hidden=true; }catch(e){}
+    document.getElementById('notice-close').addEventListener('click',function(){
+      n.hidden=true; try{sessionStorage.setItem('noticeClosed','1')}catch(e){}
+    });
+    var h=document.querySelector('header.site');
+    var onScroll=function(){ h.classList.toggle('scrolled', window.scrollY>8); };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+    document.getElementById('yr').textContent=new Date().getFullYear();
+    var els=document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
+</body>
+</html>

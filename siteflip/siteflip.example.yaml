@@ -1,0 +1,58 @@
+# --- You -------------------------------------------------------------------
+me:
+  name: Your Name
+  business: Your Studio           # shown on the preview banner + email signature
+  website: https://yourstudio.com
+  email: you@yourstudio.com       # the mailbox emails are sent from
+  phone: "(555) 555-0100"
+  physical_address: "123 Main St, Your City, ST 00000"   # required by anti-spam law (CAN-SPAM)
+  booking_link: https://cal.com/you/15min                 # Calendly / Cal.com link for meetings
+  offer: >
+    I design fast, mobile-friendly websites for local businesses, set up Google
+    Business, and handle hosting, so the phone rings more.
+
+# --- Who to look for -------------------------------------------------------
+search:
+  location: "Austin, TX"          # a city, an address, or "30.2672,-97.7431"
+  radius_km: 3
+  # Leave empty for a broad mix, or pick from: restaurant cafe bar dentist doctor vet
+  # salon barber gym auto contractor plumber electrician lawyer accountant realtor hotel retail
+  categories: []
+  max_businesses: 300
+
+# --- Pipeline --------------------------------------------------------------
+pipeline:
+  build_top: 5          # new sites built per run (worst sites first)
+  min_score: 35         # 0-100; sites scoring below this are left alone
+  # Where the built sites will live once you upload out/sites/ (Netlify, GitHub Pages,
+  # Cloudflare Pages...). Each site goes at <preview_base_url>/<slug>/
+  preview_base_url: ""  # e.g. https://previews.yourstudio.com
+
+# --- Publishing (so the website links in your emails work) ----------------
+# The app copies each site into a PUBLIC GitHub repo you've cloned, pushes it, and links
+# to it via rawcdn.githack.com. Leave empty to use pipeline.preview_base_url instead.
+publish:
+  git_dir: ""            # e.g. ~/code/my-previews  (a local clone you can push to)
+  github: ""             # e.g. yourname/my-previews
+  subdir: previews
+
+# --- Claude ----------------------------------------------------------------
+brain:
+  backend: auto         # auto | cli (your Claude plan via `claude` CLI) | api (ANTHROPIC_API_KEY)
+  model: claude-opus-5-5
+  effort: medium        # low | medium | high
+
+# --- Email -----------------------------------------------------------------
+sending:
+  require_approval: true   # nothing goes out until you approve it in `siteflip review`
+  daily_limit: 20          # keep it low on a new mailbox
+  followup_days: [3, 7]    # days after the first email; stops as soon as they reply
+  smtp:
+    host: smtp.gmail.com
+    port: 587
+    username: ""           # defaults to me.email
+  imap:
+    host: imap.gmail.com
+    port: 993
+    username: ""
+    folder: INBOX

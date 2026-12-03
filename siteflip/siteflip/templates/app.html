@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siteflip</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#17191c;--mut:#6b7078;--line:#e6e3dd;--acc:#5b7cfa;--ok:#1f9d6b;--bad:#d9534f;--warn:#c98a12}
+@media(prefers-color-scheme:dark){:root{--bg:#111214;--card:#1a1c1f;--ink:#ececec;--mut:#9aa0a6;--line:#2b2e33;--acc:#8ea5ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif}
+.wrap{display:grid;grid-template-columns:360px 1fr;gap:20px;max-width:1300px;margin:0 auto;padding:20px 16px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+h1{font-size:22px;margin:0 0 2px}.sub{color:var(--mut);font-size:13px;margin:0 0 16px}
+label{display:block;font-size:13px;color:var(--mut);margin:14px 0 6px}
+input,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--ink);font:inherit}
+textarea{min-height:110px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.big{font-size:30px;font-weight:700;text-align:center;padding:8px}
+.tog{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;cursor:pointer}.tog input{width:auto}
+.tog small{display:block;color:var(--mut);font-size:12px}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:13px 20px;cursor:pointer;width:100%;margin-top:18px;background:var(--ink);color:var(--bg);transition:.2s}
+button:hover{transform:translateY(-1px)}button.sec{background:transparent;color:var(--ink);border:1px solid var(--line);margin-top:8px}
+.note{font-size:12px;color:var(--warn);margin-top:10px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.st{flex:1;min-width:90px;text-align:center;font-size:12px;font-weight:600;padding:10px 6px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--mut);transition:.3s}
+.st.on{border-color:var(--acc);color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 18%,transparent);animation:pulse 1.4s infinite}.st.done{color:var(--ok);border-color:var(--ok)}
+@keyframes pulse{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--acc) 6%,transparent)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.msg{font-size:14px;color:var(--mut);margin:0 0 12px;min-height:20px}
+.tick{height:150px;overflow:hidden;position:relative;mask-image:linear-gradient(#000 70%,transparent)}
+.ti{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px solid var(--line);font-size:13px;animation:in .35s}
+.ti .n{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar{width:70px;height:6px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ok),var(--warn),var(--bad))}
+.chip{flex:none;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px}.chip.y{background:color-mix(in srgb,var(--bad) 15%,transparent);color:var(--bad)}.chip.n{background:var(--line);color:var(--mut)}
+@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}
+.biz{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;animation:pop .5s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+.biz .top{padding:14px 16px}.biz h3{margin:0;font-size:16px}.biz .iss{color:var(--bad);font-size:12px;margin-top:4px}
+.shot{height:190px;background:repeating-linear-gradient(45deg,var(--bg),var(--bg) 10px,var(--card) 10px,var(--card) 20px);position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.shot iframe{width:390px;height:844px;border:0;transform:scale(.48);transform-origin:0 0;position:absolute;left:50%;margin-left:-94px;pointer-events:none}
+.shot .lbl{position:absolute;inset:0;display:grid;place-items:center;font-size:13px;color:var(--mut)}.shot .lbl:after{content:"";width:16px;height:16px;border:2px solid var(--mut);border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite;margin-left:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mail{padding:12px 16px;border-top:1px solid var(--line);font-size:12.5px;white-space:pre-wrap;max-height:170px;overflow:auto;color:var(--mut)}.mail b{color:var(--ink)}
+.badge{display:inline-block;margin:0 16px 14px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--line)}.badge.sent{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.calls table{width:100%;border-collapse:collapse;font-size:14px}.calls td{padding:8px 4px;border-bottom:1px solid var(--line)}.calls a{color:var(--acc)}
+.err{background:color-mix(in srgb,var(--bad) 12%,transparent);color:var(--bad);padding:10px 14px;border-radius:12px;font-size:13px;margin-bottom:10px}
+.wrn{color:var(--warn);font-size:12px;margin:4px 0}
+.empty{color:var(--mut);text-align:center;padding:50px 10px}
+</style></head><body>
+<div class="wrap">
+<div><div class="box">
+<h1>Siteflip</h1><p class="sub">Finds local businesses with bad or no websites, builds them a new one and emails them.</p>
+<label>How many websites?</label><input id="count" class="big" type="number" min="1" max="50" value="10">
+<div class="row"><div><label>Near</label><input id="location" placeholder="Dartford, Kent, UK"></div><div><label>Within (miles)</label><input id="miles" type="number" value="10"></div></div>
+<label>Email subject <span style="opacity:.6">({name} = business)</span></label><input id="subject" value="a new website for {name}">
+<label>What do you want in the email?</label>
+<textarea id="text">I'm happy to work with whatever budget suits you, and I can host and look after the site too.</textarea>
+<label class="tog"><input type="checkbox" id="ai"><span>Use AI <small>Nicer custom sites and emails, but uses your Claude credits</small></span></label>
+<label class="tog"><input type="checkbox" id="send"><span>Send emails for real <small>Off = build and write everything so you can check it first</small></span></label>
+<button id="go">Start</button><button class="sec" id="stop">Stop</button>
+<div class="note" id="cfgnote"></div>
+</div></div>
+<div>
+<div class="steps"><div class="st" data-s="find">Find</div><div class="st" data-s="check">Check sites</div><div class="st" data-s="build">Build</div><div class="st" data-s="publish">Publish</div><div class="st" data-s="write">Write &amp; send</div></div>
+<div class="stats"><div class="stat"><b id="sC">0</b><span>checked</span></div><div class="stat"><b id="sP">0</b><span>picked</span></div><div class="stat"><b id="sB">0</b><span>built</span></div><div class="stat"><b id="sS">0</b><span>emailed</span></div></div>
+<div id="errs"></div><p class="msg" id="msg">Type how many websites you want and press Start.</p>
+<div class="box" style="padding:12px 16px"><div class="tick" id="tick"><div class="empty">Live website checks will appear here</div></div></div>
+<div class="grid" id="grid"></div>
+<div class="box calls" id="calls" style="display:none;margin-top:14px"><h3 style="margin-top:0">Call list</h3><table id="ct"></table><button class="sec" id="copy">Copy call list</button></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id), ORDER=["find","check","build","publish","write","done"];
+let since=0, timer=null, C={c:0,p:0,b:0,s:0}, calls=[];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const keep=["count","location","miles","subject","text"];
+keep.forEach(k=>{try{const v=localStorage.getItem("sf_"+k);if(v!==null)$(k).value=v}catch(e){}});
+fetch("/api/config").then(r=>r.json()).then(c=>{if(!$("location").value)$("location").value=c.location||"";
+ const n=[];if(c.missing.length)n.push("To send for real, finish setup: "+c.missing.join(", "));if(!c.publish)n.push("Set up publishing in siteflip.yaml so the website links work for the people you email.");$("cfgnote").textContent=n.join(" · ")});
+function stat(){$("sC").textContent=C.c;$("sP").textContent=C.p;$("sB").textContent=C.b;$("sS").textContent=C.s}
+function step(s){const i=ORDER.indexOf(s);document.querySelectorAll(".st").forEach(el=>{const j=ORDER.indexOf(el.dataset.s);el.className="st"+(j<i?" done":j===i?" on":"")})}
+function type(el,text){let i=0;(function t(){el.textContent=text.slice(0,i);i+=4;if(i<=text.length+4)setTimeout(t,12)})()}
+function card(e){const d=document.createElement("div");d.className="biz";d.id="b"+e.id;
+ d.innerHTML=`<div class="top"><h3>${esc(e.name)}</h3><div class="iss">${esc((e.issues||[]).join(" · "))}</div></div><div class="shot"><div class="lbl">Waiting to build</div></div><div class="mail"></div><span class="badge">Queued</span>`;$("grid").appendChild(d)}
+function handle(e){
+ if(e.t==="step"){step(e.step);$("msg").textContent=e.msg}
+ else if(e.t==="found"){$("msg").textContent=`Found ${e.n} businesses on the map (${e.new} new). Checking their websites...`}
+ else if(e.t==="check"){C.c++;if(C.c===1)$("tick").innerHTML="";const r=document.createElement("div");r.className="ti";
+  r.innerHTML=`<span class="n">${esc(e.name)}</span><span class="bar"><i style="width:${e.score||0}%"></i></span><span class="chip ${e.ok?"y":"n"}">${e.ok?"needs a site":esc(e.why)}</span>`;
+  $("tick").prepend(r);if($("tick").children.length>30)$("tick").lastChild.remove();if(e.ok){C.p++;card(e)}}
+ else if(e.t==="building"){const s=document.querySelector(`#b${e.id} .shot .lbl`);if(s)s.textContent="Building website";document.querySelector(`#b${e.id} .badge`).textContent="Building"}
+ else if(e.t==="built"){C.b++;const sh=document.querySelector(`#b${e.id} .shot`);sh.innerHTML=`<iframe loading="lazy" src="/site/${e.slug}/"></iframe>`;sh.onclick=()=>open("/site/"+e.slug+"/");sh.style.cursor="pointer";document.querySelector(`#b${e.id} .badge`).textContent="Website ready"}
+ else if(e.t==="email"){const m=document.querySelector(`#b${e.id} .mail`);m.innerHTML=`<b>To: ${esc(e.to)}<br>Subject: ${esc(e.subject)}</b><br><br><span></span>`;type(m.querySelector("span"),e.body)}
+ else if(e.t==="sent"){const b=document.querySelector(`#b${e.id} .badge`);b.textContent=e.status==="sent"?"Sent ✓":e.status==="draft"?"Ready (not sent)":"Failed";if(e.status==="sent"){b.classList.add("sent");C.s++}}
+ else if(e.t==="done"){calls=e.calls;$("calls").style.display="";$("ct").innerHTML=e.calls.map(c=>`<tr><td>${esc(c.name)}</td><td>${c.phone?`<a href="tel:${esc(c.phone.replace(/\s/g,""))}">${esc(c.phone)}</a>`:"no number"}</td><td>${esc(c.status)}</td></tr>`).join("")}
+ else if(e.t==="error"){$("errs").insertAdjacentHTML("beforeend",`<div class="err">${esc(e.msg)}</div>`)}
+ else if(e.t==="warn"){$("errs").insertAdjacentHTML("beforeend",`<div class="wrn">${esc(e.msg)}</div>`)}
+ stat()}
+async function poll(){const r=await fetch("/api/events?since="+since).then(r=>r.json()).catch(()=>null);if(!r)return;
+ r.events.forEach(e=>{since=e.i+1;handle(e)});if(!r.running&&r.events.some(e=>e.t==="end")){clearInterval(timer);$("go").disabled=false;$("go").textContent="Start again"}}
+$("go").onclick=async()=>{keep.forEach(k=>{try{localStorage.setItem("sf_"+k,$(k).value)}catch(e){}});
+ if($("send").checked&&!confirm(`Send real emails to ${$("count").value} businesses?`))return;
+ since=0;C={c:0,p:0,b:0,s:0};stat();$("grid").innerHTML="";$("errs").innerHTML="";$("calls").style.display="none";$("tick").innerHTML='<div class="empty">Starting...</div>';
+ const body={count:+$("count").value,location:$("location").value,miles:+$("miles").value,subject:$("subject").value,text:$("text").value,ai:$("ai").checked,send:$("send").checked};
+ const r=await fetch("/api/start",{method:"POST",body:JSON.stringify(body)});if(!r.ok){alert("Already running");return}
+ $("go").disabled=true;$("go").textContent="Working...";timer=setInterval(poll,600)};
+$("stop").onclick=()=>fetch("/api/stop",{method:"POST"});
+$("copy").onclick=()=>navigator.clipboard.writeText(calls.map(c=>`${c.name} - ${c.phone||"no number"}`).join("\n"));
+</script></body></html>
