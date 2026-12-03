@@ -38,6 +38,8 @@ CHAINS = re.compile(
     r"post office|santander|barclays|hsbc|lloyds|natwest|halifax|nationwide|tsb|bupa|mydentist|vets4pets|medivet|"
     r"premier inn|travelodge|holiday inn|hilton|marriott|ibis|whsmith|waterstones|pizza express|zizzi|prezzo|"
     r"harvester|toby carvery|beefeater|greene king|wagamama|pret|caffe nero|five guys|burger king|papa john|"
+    r"hobbs|jewells|supercuts|dune london|rigby|procook|newbie|menkind|garage clothing|american golf|scs\b|easy bathrooms|"
+    r"rowland hall|chisholm|flying tiger|lego|bodycare|morleys|poundstretcher|ecobat|park vets|easipetcare|ivc|"
     r"puregym|well pharmacy|lloyds pharmacy|superdrug|the gym|anytime fitness|kwik fit|tui\b|next\b|deichmann|footasylum|safestore|tapi|bannatyne", re.I)
 DONE = ("contacted", "emailed", "replied", "meeting", "closed", "unsubscribed", "not_interested")
 
@@ -160,6 +162,10 @@ def _run(cfg_path: str, p: dict, job: Job) -> None:
     pool = [b for b in db.businesses(order="id") if b["status"] not in DONE and not CHAINS.search(b["name"])
             and (b["website"] or (b["email"] and not A.is_free_webmail(b["email"])))
             and b["lat"] is not None and dist(b) <= (radius_km / 111) ** 2]
+    from collections import Counter
+    dom = lambda e: (e or "").lower().rsplit("@", 1)[-1]
+    many = {k for k, v in Counter(dom(b["email"]) for b in db.businesses(order="id") if b["email"]).items() if v >= 2}
+    pool = [b for b in pool if dom(b["email"]) not in many]
     emailed = {r[0].lower() for r in db.conn.execute("SELECT to_addr FROM messages WHERE status='sent'")}
     pool = [b for b in pool if not (b["email"] and b["email"].lower() in emailed)]
     pool.sort(key=dist)
@@ -171,7 +177,8 @@ def _run(cfg_path: str, p: dict, job: Job) -> None:
         i += 32
         todo = []
         for b in batch:
-            if b["score"] is not None:  # already checked on an earlier run
+            stale = any(f["key"] in ("error", "parked", "down") for f in (b["findings"] or []))
+            if b["score"] is not None and not stale:  # already checked on an earlier run
                 todo.append((b, None))
             else:
                 todo.append((b, ex.submit(A.audit, b)))

@@ -112,7 +112,7 @@ def audit(business: dict) -> tuple[int, list[dict], dict]:
     if not desc or not (desc.get("content") or "").strip():
         findings.append(_finding(5, "no_description", "has no Google description"))
 
-    if any(p in low for p in PARKED):
+    if any(p in low for p in PARKED) and words < 300:
         findings.append(_finding(35, "parked", "looks unfinished (\"under construction\" / placeholder page)"))
     if any(b in final.lower() for b in FREE_BUILDERS):
         findings.append(_finding(10, "free_builder", "is on a free builder address instead of its own domain"))
