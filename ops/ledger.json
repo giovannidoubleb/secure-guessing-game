@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-05",
+  "revenue_collected_gbp": 0,
+  "invoices_outstanding_gbp": 0,
+  "expenses_gbp": 0,
+  "customers": [],
+  "funnel": {
+    "businesses_emailed": 141,
+    "follow_ups_sent": 49,
+    "hard_bounces": 25,
+    "delivered_est": 116,
+    "replies": 1,
+    "positive_replies": 0,
+    "declined": 1,
+    "calls_made": 0,
+    "deals_won": 0
+  },
+  "learnings": [
+    "OSM email data is stale: ~18% hard bounce. Verify MX + prefer leads with recent activity.",
+    "btconnect.com blocks our cold mail (11 blocked). Skip BT addresses, phone them instead.",
+    "0 positive replies from 116 delivered anonymous emails. Add real sender identity, a clear price and 'pay when live' offer.",
+    "Phone is likely the best channel for no-website businesses; call list exists but 0 calls logged."
+  ]
+}
