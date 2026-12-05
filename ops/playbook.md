@@ -15,6 +15,7 @@
 - Skip `btconnect.com` addresses (BT blocks our cold emails) and any domain with no MX record.
 - Max 50 new cold emails/day from the Gmail account. Pause if bounces > 5% of a batch.
 - One follow-up max, 4+ days after the first email.
+- Every cold email opens with "I'm Giovanni Bolla Bolla, an independent web designer." and signs off "Thanks" then "Giovanni Bolla Bolla". Trade under own name only (no separate trading name), so no postal address is legally needed.
 
 ## Reply templates (keep the footer and "Thanks" sign-off)
 **Interested / "how much?"**
@@ -27,7 +28,7 @@
 > Makes sense, lots of my clients started that way. The site doesn't replace Facebook; it just means people who Google you see your hours, number and a map straight away, without needing an account. Happy to leave it there if it's not for you.
 
 **"Who are you / is this a scam?"**
-> Fair question. I'm an independent web designer [OWNER NAME, TRADING NAME]. There's nothing to pay upfront; you only pay once the site is live and you're happy with it, by bank transfer or card on an invoice.
+> Fair question. I'm Giovanni Bolla Bolla, an independent web designer working under my own name. There's nothing to pay upfront; you only pay once the site is live and you're happy with it, by bank transfer or card on an invoice.
 
 **"Already have someone / a site"**
 > No problem at all, thanks for letting me know. I won't email again.

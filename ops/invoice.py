@@ -7,7 +7,7 @@ import datetime, html, json, pathlib, sys
 
 HERE = pathlib.Path(__file__).parent
 SELLER = HERE / "seller.json"
-TEMPLATE = {"name": "YOUR NAME", "trading_as": "YOUR TRADING NAME", "address": "YOUR POSTAL ADDRESS",
+TEMPLATE = {"name": "Giovanni Bolla Bolla", "trading_as": "", "address": "",
             "email": "zevonvaltheir@gmail.com", "bank_name": "", "sort_code": "", "account_number": "",
             "payment_link": "", "vat_registered": False}
 
@@ -29,7 +29,7 @@ def main():
     doc = f"""<!doctype html><meta charset=utf-8><title>{num}</title>
 <body style="font-family:Arial,sans-serif;max-width:720px;margin:40px auto;color:#222">
 <h1 style="margin:0">Invoice</h1><p>{num}<br>Date: {today:%d %B %Y}<br>Due: {today + datetime.timedelta(days=7):%d %B %Y}</p>
-<p><b>From</b><br>{e(s['name'])} trading as {e(s['trading_as'])}<br>{e(s['address'])}<br>{e(s['email'])}</p>
+<p><b>From</b><br>{e(s['name'])}{(' trading as ' + e(s['trading_as'])) if s.get('trading_as') else ''}<br>{(e(s['address']) + '<br>') if s.get('address') else ''}{e(s['email'])}</p>
 <p><b>To</b><br>{e(cust)}<br>{e(cemail)}</p>
 <table style="width:100%;border-collapse:collapse" border=1 cellpadding=8>{rows}
 <tr><td><b>Total</b>{'' if s.get('vat_registered') else ' (not VAT registered, no VAT charged)'}</td><td style='text-align:right'><b>£{total:,.2f}</b></td></tr></table>
